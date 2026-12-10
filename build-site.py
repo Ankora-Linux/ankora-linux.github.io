@@ -582,38 +582,44 @@ def shot(lang, src, alt, w, h, lazy=True, caption=None):
             f'width="{w}" height="{h}"{l} alt="{e(alt)}">{cap}</figure>')
 
 
+HERO_SHOWCASE = {
+    "tr": (
+        "Xfce, AyazDE ve KDE Plasma 6 masaüstü ortamlarını gösteren üç ekranlı Ankora Linux 5.0 görünümü",
+        "Ankora Linux 5.0 Çoklu Masaüstü",
+        "Aynı ISO içinde Xfce, AyazDE ve KDE Plasma 6",
+    ),
+    "en": (
+        "Three monitors displaying Xfce, AyazDE, and KDE Plasma 6 desktops in Ankora Linux 5.0",
+        "Ankora Linux 5.0 Multi-Desktop",
+        "Xfce, AyazDE, and KDE Plasma 6 in one ISO",
+    ),
+    "de": (
+        "Drei Monitore mit Xfce, AyazDE und KDE Plasma 6 unter Ankora Linux 5.0",
+        "Ankora Linux 5.0 Multi-Desktop",
+        "Xfce, AyazDE und KDE Plasma 6 in einem ISO",
+    ),
+    "es": (
+        "Tres monitores mostrando los escritorios Xfce, AyazDE y KDE Plasma 6 en Ankora Linux 5.0",
+        "Ankora Linux 5.0 Multiescritorio",
+        "Xfce, AyazDE y KDE Plasma 6 en una sola ISO",
+    ),
+    "ru": (
+        "Три монитора с рабочими столами Xfce, AyazDE и KDE Plasma 6 в Ankora Linux 5.0",
+        "Ankora Linux 5.0: три рабочих стола",
+        "Xfce, AyazDE и KDE Plasma 6 в одном ISO-образе",
+    ),
+}
+
+
 def showcase(lang):
-    t = T[lang]
-    tabs = []
-    panels = []
-    for i, (num, label, theme_key, img, alt, cap_title, cap_meta) in enumerate(t["shot_tabs"]):
-        active = i == 0
-        sel = "true" if active else "false"
-        tabidx = "0" if active else "-1"
-        hid = "" if active else " hidden"
-        tid = f"shot-tab-{num}"
-        pid = f"shot-panel-{num}"
-        tabs.append(
-            f'<button class="shot-tab" type="button" role="tab" id="{tid}" '
-            f'aria-selected="{sel}" aria-controls="{pid}" tabindex="{tabidx}" '
-            f'data-shot-tab="{num}" data-face-theme="{theme_key}">'
-            f'<span class="num">{e(num)}</span><span>{e(label)}</span></button>'
-        )
-        panels.append(
-            f'<div class="shot-panel" id="{pid}" role="tabpanel" aria-labelledby="{tid}" '
-            f'data-shot-panel="{num}"{hid}>'
-            f'<figure class="shot"><img src="{asset(lang, "assets/img/" + img)}" '
-            f'width="1280" height="800" alt="{e(alt)}">'
-            f'<figcaption class="shot-caption"><strong>{e(cap_title)}</strong><span>{e(cap_meta)}</span></figcaption>'
-            f'</figure></div>'
-        )
+    alt, cap_title, cap_meta = HERO_SHOWCASE[lang]
     return (
-        '<div class="showcase">'
-        '<div class="shot-tabs" role="tablist" aria-label="AyazDE 5.0">\n          '
-        + "\n          ".join(tabs)
-        + "\n        </div>\n        "
-        + "\n        ".join(panels)
-        + "\n      </div>"
+        '<div class="showcase showcase-hero">'
+        f'<figure class="shot shot-hero"><img src="{asset(lang, "assets/img/ankora-masaustuler.png")}" '
+        f'width="2400" height="940" alt="{e(alt)}">'
+        f'<figcaption class="shot-caption"><strong>{e(cap_title)}</strong><span>{e(cap_meta)}</span></figcaption>'
+        '</figure>'
+        '</div>'
     )
 
 
