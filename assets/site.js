@@ -269,12 +269,50 @@
       if (pkgEmpty) pkgEmpty.hidden = shown > 0;
     }
     pkgSearch.addEventListener("input", filterPkgs);
-    srcBtns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        activeSrc = btn.getAttribute("data-pkg-source") || "all";
-        srcBtns.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
-        filterPkgs();
+      srcBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeSrc = btn.getAttribute("data-pkg-source") || "all";
+          srcBtns.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+          filterPkgs();
+        });
       });
-    });
+    }
+
+  /* ------------------------------------------------------------------ Dogrudan ISO Indirme (Otomatik Son Surum) */
+  var dlLinks = doc.querySelectorAll("a[data-ankora-iso-dl]");
+  if (dlLinks.length && window.fetch) {
+    var CACHE_KEY = "ankora_latest_iso_v1";
+    var applyIsoUrl = function (isoUrl) {
+      if (!isoUrl) return;
+      dlLinks.forEach(function (a) { a.setAttribute("href", isoUrl); });
+    };
+    try {
+      var cachedRaw = sessionStorage.getItem(CACHE_KEY);
+      if (cachedRaw) {
+        var cached = JSON.parse(cachedRaw);
+        if (cached && cached.url && Date.now() - (cached.ts || 0) < 600000) {
+          applyIsoUrl(cached.url);
+          return;
+        }
+      }
+    } catch (e) {}
+    fetch("https://api.github.com/repos/Ankora-Linux/Ankora/releases/latest", {
+      headers: { "Accept": "application/vnd.github+json" }
+    })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (rel) {
+        if (!rel || !Array.isArray(rel.assets)) return;
+        for (var i = 0; i < rel.assets.length; i++) {
+          var asset = rel.assets[i];
+          if (asset && asset.browser_download_url && /\.iso$/i.test(asset.name || "")) {
+            applyIsoUrl(asset.browser_download_url);
+            try {
+              sessionStorage.setItem(CACHE_KEY, JSON.stringify({ url: asset.browser_download_url, ts: Date.now() }));
+            } catch (e) {}
+            break;
+          }
+        }
+      })
+      .catch(function () {});
   }
 })();
