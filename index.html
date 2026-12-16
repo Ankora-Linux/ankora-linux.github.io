@@ -62,7 +62,7 @@
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="index.html"><img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux"><span>Ankora Linux</span></a>
-    <nav class="nav" aria-label="Ana gezinme"><ul><li><a href="index.html" aria-current="page">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li><li><a href="iletisim.html">İletişim</a></li></ul></nav>
+    <nav class="nav" aria-label="Ana gezinme"><ul><li><a href="index.html" aria-current="page">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="iletisim.html">İletişim</a></li></ul></nav>
     <a class="btn btn-1 head-cta" href="kurulum.html">İndir</a>
     <details class="langmenu"><summary aria-label="Dil" title="Dil"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-globe"></use></svg><span>TR</span></summary><ul class="menu"><li><a href="index.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li><li><a href="en/index.html" hreflang="en" lang="en">English</a></li><li><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="es/index.html" hreflang="es" lang="es">Español</a></li><li><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a></li></ul></details>
     <div class="tools"><button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Yüz / Tema" title="Yüz / Tema"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg><span data-theme-label>Bostan</span></button><div class="tpanel" id="theme-panel" hidden><h4>Site ve Masaüstü Yüzü</h4><div class="trow"><button class="tset" type="button" data-set-theme="bostan" aria-pressed="false">Bostan</button><button class="tset" type="button" data-set-theme="bakir" aria-pressed="false">Bakır</button><button class="tset" type="button" data-set-theme="civata" aria-pressed="false">Cıvata</button><button class="tset" type="button" data-set-theme="arduvaz" aria-pressed="false">Arduvaz</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="false">Sistem</button></div></div></div>
@@ -90,73 +90,120 @@
         </div>
       </div>
       <div class="showcase showcase-hero"><figure class="shot shot-hero"><img src="assets/img/ankora-masaustuler.png" width="2400" height="940" alt="Xfce, AyazDE ve KDE Plasma 6 masaüstü ortamlarını gösteren üç ekranlı Ankora Linux 5.0.6 görünümü"><figcaption class="shot-caption"><strong>Ankora Linux 5.0.6 Çoklu Masaüstü</strong><span>Aynı ISO içinde Xfce, AyazDE ve KDE Plasma 6</span></figcaption></figure></div>
+      <div class="ayaz-sim-wrap">
+        <div class="ayaz-sim-toolbar">
+          <span class="ayaz-sim-toolbar-title"><strong>AyazDE 5.0 Canlı Önizleme</strong> · <span id="sim-face-name">Yüz 3 · Bostan (Varsayılan)</span></span>
+          <div class="chip-row" role="group" aria-label="AyazDE yüz seçici">
+            <button type="button" class="chip" data-sim-face-btn="bostan" aria-pressed="true">Yüz 3: Bostan</button>
+            <button type="button" class="chip" data-sim-face-btn="bakir" aria-pressed="false">Yüz 2: Bakır</button>
+            <button type="button" class="chip" data-sim-face-btn="civata" aria-pressed="false">Yüz 8: Cıvata</button>
+            <button type="button" class="chip" data-sim-face-btn="arduvaz" aria-pressed="false">Yüz 1: Arduvaz</button>
+          </div>
+        </div>
 
-      <div class="ayaz-sim" aria-label="Etkileşimli AyazDE masaüstü vitrini">
-        <div class="ayaz-sim-bar">
-          <span><strong>AyazDE 5.0 Canlı Vitrin</strong> (<span id="sim-face-name">Yüz 3: Bostan</span>)</span>
-          <div class="ayaz-sim-island" aria-label="Dinamik Ada durumu">
-            <span>Dinamik Ada</span>
-            <span>RAM ~750 MB</span>
-            <span>ZRAM Etkin</span>
-          </div>
-          <span>Devuan 6 · Linux 6.12 LTS</span>
-        </div>
-        <div class="ayaz-sim-stage">
-          <div class="ayaz-sim-side" role="group" aria-label="Örnek masaüstü uygulamaları">
-            <button type="button" class="ayaz-sim-app" data-sim-app="guide" aria-pressed="true">Sistem Rehberi</button>
-            <button type="button" class="ayaz-sim-app" data-sim-app="store" aria-pressed="false">Yazılım Mağazası</button>
-            <button type="button" class="ayaz-sim-app" data-sim-app="ai" aria-pressed="false">Ankora AI</button>
-            <button type="button" class="ayaz-sim-app" data-sim-app="settings" aria-pressed="false">Donanım ve Güç</button>
-          </div>
-          <div class="ayaz-sim-win">
-            <div class="ayaz-sim-whead"><span>AyazDE Pencere Kabuğu (/usr/bin/ayaz-de)</span><span>Tauri 2.0 + Rust</span></div>
-            <div class="ayaz-sim-wbody" data-sim-panel="guide">
-              <h3>Etkileşimli Sistem Yardımcı Rehberi</h3>
-              <p>Windows'tan geçiş sözlüğü, ilk 5 dakika kontrol listesi, kısayollar ve okul tahtası kalibrasyonu tek pencerede.</p>
-              <ul class="ayaz-sim-list">
-                <li><strong>Başlat Menüsü:</strong> Uygulama Menüsü (Super)</li>
-                <li><strong>Denetim Masası:</strong> Sistem Ayarları</li>
-                <li><strong>.exe Uygulamalar:</strong> Mağaza, WebApp, Bottles</li>
-                <li><strong>Okul Tahtası:</strong> FAZ 1/2/3 tek tık kalibrasyon</li>
-              </ul>
+        <div class="ayaz-sim" id="ayaz-sim" data-sim-face="bostan" aria-label="Etkileşimli AyazDE masaüstü önizlemesi">
+          <div class="ayaz-sim-topbar">
+            <div class="ayaz-sim-top-left">
+              <strong>Ankora</strong>
+              <div class="ayaz-sim-ws" aria-hidden="true"><span class="is-active">1</span><span>2</span><span>3</span></div>
             </div>
-            <div class="ayaz-sim-wbody" data-sim-panel="store" hidden>
-              <h3>561+ Paketli Yazılım Mağazası</h3>
-              <p>Devuan APT, Flathub, Pardus araçları, WebApp (WhatsApp dahil) ve Oyun uyumluluğu tek çatı altında.</p>
-              <ul class="ayaz-sim-list">
-                <li><strong>Milli ve Okul:</strong> Fatih Kalem 2, MEB Sertifikası, Pardus USB</li>
-                <li><strong>Geliştirici ve AI:</strong> OpenBot, OpenCode, T3 Code, VS Code</li>
-                <li><strong>WebApp:</strong> WhatsApp, Claude, ChatGPT</li>
-                <li><strong>Oyun:</strong> Bottles, Heroic, Steam uyumluluğu</li>
-              </ul>
+            <div class="ayaz-sim-top-center">
+              <span>16:48 · Çar 16 Ara</span>
             </div>
-            <div class="ayaz-sim-wbody" data-sim-panel="ai" hidden>
-              <h3>Beyaz Liste Denetimli Ankora AI</h3>
-              <p>Yerel Ollama (GPU/RAM uyumlu model seçimi) veya bulut uçlarla güvenli sistem yardımı.</p>
-              <ul class="ayaz-sim-list">
-                <li><strong>33 Sabit Komut:</strong> Rust çekirdeğinde doğrulanır</li>
-                <li><strong>18 Ajan Eylemi:</strong> 60 sn tek kullanımlık jeton</li>
-                <li><strong>59 Yasaklı İkili:</strong> Yetkisiz erişim engellenir</li>
-                <li><strong>Onay Kapısı:</strong> Her sistem değişikliği pkexec ile</li>
-              </ul>
+            <div class="ayaz-sim-top-right">
+              <span>CPU %8 · RAM 740 MB · Pil %100</span>
             </div>
-            <div class="ayaz-sim-wbody" data-sim-panel="settings" hidden>
-              <h3>Akıllı Donanım ve Gerçek Dizüstü Güç Yönetimi</h3>
-              <p>Eski bilgisayar, modern dizüstü ve akıllı tahtalar için donanım düzeyinde yönetim.</p>
-              <ul class="ayaz-sim-list">
-                <li><strong>Donanım Parlaklığı:</strong> /sys/class/backlight kontrolü</li>
-                <li><strong>Pil Koruma:</strong> %80 şarj sınırı ve TLP profilleri</li>
-                <li><strong>Sürücüler:</strong> NVIDIA/PRIME, Wi-Fi/BT firmware tarama</li>
-                <li><strong>Bellek Kalkanı:</strong> Eco RAM+ (ZRAM) ve earlyoom</li>
-              </ul>
+            <div class="ayaz-sim-island" aria-label="Dinamik Ada durumu">
+              <span>Ankora</span>
+              <span>·</span>
+              <span>CPU %8</span>
+              <span>·</span>
+              <span>RAM 740 MB</span>
+              <span>·</span>
+              <span>14°C</span>
             </div>
           </div>
-        </div>
-        <div class="ayaz-sim-dock" role="group" aria-label="AyazDE yüz seçici">
-          <button type="button" class="chip" data-sim-face="bostan" aria-pressed="true">Yüz 3: Bostan</button>
-          <button type="button" class="chip" data-sim-face="bakir" aria-pressed="false">Yüz 2: Bakır</button>
-          <button type="button" class="chip" data-sim-face="civata" aria-pressed="false">Yüz 8: Cıvata</button>
-          <button type="button" class="chip" data-sim-face="arduvaz" aria-pressed="false">Yüz 1: Arduvaz</button>
+
+          <div class="ayaz-sim-desktop">
+            <div class="ayaz-sim-icons" role="group" aria-label="Masaüstü kısayolları">
+              <button type="button" class="ayaz-sim-dicon" data-sim-app="guide" aria-pressed="true">
+                <span class="ayaz-sim-dicon-glyph">R</span>
+                <span>Sistem Rehberi</span>
+              </button>
+              <button type="button" class="ayaz-sim-dicon" data-sim-app="store" aria-pressed="false">
+                <span class="ayaz-sim-dicon-glyph">M</span>
+                <span>Mağaza</span>
+              </button>
+              <button type="button" class="ayaz-sim-dicon" data-sim-app="ai" aria-pressed="false">
+                <span class="ayaz-sim-dicon-glyph">AI</span>
+                <span>Ankora AI</span>
+              </button>
+              <button type="button" class="ayaz-sim-dicon" data-sim-app="settings" aria-pressed="false">
+                <span class="ayaz-sim-dicon-glyph">A</span>
+                <span>Donanım &amp; Güç</span>
+              </button>
+            </div>
+
+            <div class="ayaz-sim-win">
+              <div class="ayaz-sim-whead">
+                <span id="sim-win-title">Sistem Rehberi · AyazDE</span>
+                <div class="ayaz-sim-wctrls" aria-hidden="true"><span>−</span><span>□</span><span>×</span></div>
+              </div>
+
+              <div class="ayaz-sim-wbody" data-sim-panel="guide">
+                <h3>Etkileşimli Sistem Rehberi</h3>
+                <p>Windows'tan geçiş sözlüğü, ilk 5 dakika adımları ve okul tahtası kalibrasyonu tek pencerede.</p>
+                <div class="ayaz-sim-grid">
+                  <div class="ayaz-sim-item"><strong>Başlat Menüsü</strong><span>Uygulama Menüsü (Super)</span></div>
+                  <div class="ayaz-sim-item"><strong>Denetim Masası</strong><span>Sistem Ayarları</span></div>
+                  <div class="ayaz-sim-item"><strong>.exe Uygulamalar</strong><span>Mağaza, WebApp, Bottles</span></div>
+                  <div class="ayaz-sim-item"><strong>Okul Tahtası</strong><span>FAZ 1/2/3 tek tık kalibrasyon</span></div>
+                </div>
+              </div>
+
+              <div class="ayaz-sim-wbody" data-sim-panel="store" hidden>
+                <h3>Yazılım Mağazası (561+ Paket)</h3>
+                <p>Devuan APT, Flathub, Pardus araçları, WebApp ve Oyun uyumluluğu tek çatı altında.</p>
+                <div class="ayaz-sim-grid">
+                  <div class="ayaz-sim-item"><strong>OpenBot &amp; OpenCode</strong><span>Geliştirici ve AI araçları</span><span class="ayaz-sim-pill">Hazır</span></div>
+                  <div class="ayaz-sim-item"><strong>Fatih Kalem 2 &amp; MEB</strong><span>Okul ve tahta paketleri</span><span class="ayaz-sim-pill">Kurulu</span></div>
+                  <div class="ayaz-sim-item"><strong>WhatsApp &amp; Claude</strong><span>Masaüstü WebApp kısayolu</span><span class="ayaz-sim-pill">WebApp</span></div>
+                  <div class="ayaz-sim-item"><strong>Pardus USB Araçları</strong><span>Disk Kalıbı ve Biçimlendirici</span><span class="ayaz-sim-pill">APT</span></div>
+                </div>
+              </div>
+
+              <div class="ayaz-sim-wbody" data-sim-panel="ai" hidden>
+                <h3>Beyaz Liste Denetimli Ankora AI</h3>
+                <p>Yerel Ollama (GPU/RAM uyumlu model seçimi) veya bulut uçlarla kontrollü sistem yardımı.</p>
+                <div class="ayaz-sim-grid">
+                  <div class="ayaz-sim-item"><strong>33 Sabit Komut</strong><span>Rust çekirdeğinde doğrulanır</span></div>
+                  <div class="ayaz-sim-item"><strong>18 Ajan Eylemi</strong><span>60 sn tek kullanımlık jeton</span></div>
+                  <div class="ayaz-sim-item"><strong>59 Yasaklı İkili</strong><span>Yetkisiz erişim engellenir</span></div>
+                  <div class="ayaz-sim-item"><strong>Onay Kapısı</strong><span>Her sistem değişikliği pkexec ile</span></div>
+                </div>
+              </div>
+
+              <div class="ayaz-sim-wbody" data-sim-panel="settings" hidden>
+                <h3>Donanım ve Dizüstü Güç Yönetimi</h3>
+                <p>Eski bilgisayar, modern dizüstü ve akıllı tahtalar için donanım düzeyinde ayarlar.</p>
+                <div class="ayaz-sim-grid">
+                  <div class="ayaz-sim-item"><strong>Donanım Parlaklığı</strong><span>/sys/class/backlight (%80)</span></div>
+                  <div class="ayaz-sim-item"><strong>Pil Koruma</strong><span>%80 şarj sınırı ve TLP profili</span></div>
+                  <div class="ayaz-sim-item"><strong>Sürücüler</strong><span>NVIDIA/PRIME ve Wi-Fi tarama</span></div>
+                  <div class="ayaz-sim-item"><strong>Bellek Kalkanı</strong><span>Eco RAM+ (ZRAM) ve earlyoom</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ayaz-sim-bottom">
+            <div class="ayaz-sim-dock" role="group" aria-label="AyazDE görev çubuğu">
+              <button type="button" class="ayaz-sim-dock-btn" data-sim-app="guide" aria-pressed="true">Sistem Rehberi</button>
+              <button type="button" class="ayaz-sim-dock-btn" data-sim-app="store" aria-pressed="false">Yazılım Mağazası</button>
+              <button type="button" class="ayaz-sim-dock-btn" data-sim-app="ai" aria-pressed="false">Ankora AI</button>
+              <button type="button" class="ayaz-sim-dock-btn" data-sim-app="settings" aria-pressed="false">Donanım &amp; Güç</button>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -166,35 +213,54 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Sayılarla Ankora Linux 5.0.6</h2>
-        <p class="lede">Modern bilgisayarlar, eski cihazlar ve akıllı tahtalar için tek, hafif ve doğrulanmış açık kaynak sistem.</p>
+        <p class="lede">Gerçek sürüm, paket ve indirme verileriyle Ankora Linux özeti.</p>
       </div>
       <div class="bento-stats">
         <div class="bento-card bento-accent">
-          <div class="bento-top"><span class="bento-badge">PKG</span></div>
+          <div class="bento-top"><span class="bento-tag">Paket</span></div>
           <div><div class="bento-num">561+</div><div class="bento-label">Doğrulanmış Mağaza Paketi</div></div>
         </div>
         <div class="bento-card bento-dark">
-          <div class="bento-top"><span class="bento-badge">ISO</span></div>
+          <div class="bento-top"><span class="bento-tag">İndirme</span></div>
           <div><div class="bento-num" data-ankora-downloads>1.046+</div><div class="bento-label">Toplam İndirme Sayısı (GitHub)</div></div>
         </div>
         <div class="bento-card bento-wide">
-          <div class="bento-top"><span class="bento-badge">RAM</span><a class="bento-link" href="ozellikler.html">Detaylı Bilgi &gt;</a></div>
+          <div class="bento-top"><span class="bento-tag">Bellek</span><a class="bento-link" href="ozellikler.html">Detaylı Bilgi &gt;</a></div>
           <p class="bento-desc">Ankora Linux <strong>yüksek performanslı</strong>, hızlı ve öngörülebilir bir çalışma deneyimi sunar. Boşta ~750 MB bellek hedefi ve ZRAM ile eski cihazlarda da akıcıdır.</p>
         </div>
         <div class="bento-card">
-          <div class="bento-top"><span class="bento-badge">APP</span></div>
+          <div class="bento-top"><span class="bento-tag">Uygulama</span></div>
           <div><div class="bento-num">20+</div><div class="bento-label">Yerleşik AyazDE Uygulaması</div></div>
         </div>
         <div class="bento-card bento-accent bento-wide">
-          <div class="bento-top"><span class="bento-badge">SEC</span><a class="bento-link" href="guvenlik.html">Detaylı Bilgi &gt;</a></div>
+          <div class="bento-top"><span class="bento-tag">Güvenlik</span><a class="bento-link" href="guvenlik.html">Detaylı Bilgi &gt;</a></div>
           <p class="bento-desc">Ankora Linux <strong>beyaz liste denetimli</strong> ve yalıtımlı bir mimari sunar. Rust çekirdek, pkexec onayı ve WebKit bwrap sandbox ile güvenilir kullanım.</p>
         </div>
         <div class="bento-card bento-dark">
-          <div class="bento-top"><span class="bento-badge">FAZ</span></div>
+          <div class="bento-top"><span class="bento-tag">Okul / Tahta</span></div>
           <div><div class="bento-num">FAZ 1/2/3</div><div class="bento-label">Etkileşimli Tahta ve MEB Uyumu</div></div>
         </div>
       </div>
       <p class="bento-note">İndirme sayısı GitHub Releases API üzerinden canlı toplanır. <a href="hakkimizda.html">Tarihçe, Vizyon ve Sponsorluk</a> · <a href="bilgi-bankasi.html">Bilgi Bankası</a> · <a href="haberler.html">Haberler</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="haberler">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Son Haberler ve Duyurular</h2>
+        <p class="lede">Sürüm notları, okul tahtası güncellemeleri ve topluluk duyuruları.</p>
+      </div>
+      <div id="home-news-list" class="news-grid" aria-live="polite">
+        <article class="news-card">
+          <div class="news-meta"><span class="news-tag">Sürüm</span><time>2026-12-13</time></div>
+          <h3>Ankora Linux 5.0.6 yayımlandı</h3>
+          <p>Devuan 6 Excalibur ve Linux 6.12 LTS tabanlı 5.0.6 güncellemesi; AyazDE iyileştirmeleri, 561 doğrulanmış paket ve güncel ISO ile yayında.</p>
+        </article>
+      </div>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn btn-2" href="haberler.html">Tüm Haberler</a>
+      </div>
     </div>
   </section>
 
