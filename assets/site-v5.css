@@ -1,20 +1,71 @@
-/* Ankora Linux 5.0.6 ek bilesen stilleri: Bento istatistik, Cozumler, Haberler, Bilgi Bankasi */
+/* Ankora Linux 5.0.6 modern UI stilleri: Hero pill, Bento istatistik, Cozumler, Haberler, Bilgi Bankasi */
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px;
+  margin-bottom: 18px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(15, 118, 110, 0.22);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.hero-pill-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--accent);
+  opacity: 0.55;
+}
+
+.showcase-hero {
+  margin-top: 36px;
+}
+.showcase-hero .shot-hero {
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+.showcase-hero .shot-caption {
+  padding: 14px 20px;
+  background: var(--panel);
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+
 .bento-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  gap: 18px;
 }
 .bento-card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--r);
+  border-radius: 16px;
   padding: 24px;
-  box-shadow: var(--shadow);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 14px;
-  min-height: 168px;
+  min-height: 172px;
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+.bento-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--line-strong);
 }
 .bento-wide { grid-column: span 2; }
 .bento-accent {
@@ -56,12 +107,12 @@
   letter-spacing: -0.02em;
 }
 .bento-label { font-size: 14px; color: var(--ink-2); margin-top: 4px; }
-.bento-desc { font-size: 16px; line-height: 1.5; color: var(--ink); }
+.bento-desc { font-size: 16px; line-height: 1.55; color: var(--ink); }
 .bento-link { font-size: 14px; font-weight: 600; text-decoration: none; color: var(--accent); white-space: nowrap; }
 .bento-link:hover { text-decoration: underline; }
-.bento-note { margin-top: 14px; font-size: 13px; color: var(--ink-3); }
+.bento-note { margin-top: 16px; font-size: 13.5px; color: var(--ink-3); }
 
-/* Cozumler (3 sutun sade kartlar) */
+/* Cozumler (3 sutun modern kartlar) */
 .solutions-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -71,12 +122,17 @@
 .solution-card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--r);
-  padding: 24px;
-  box-shadow: var(--shadow);
+  border-radius: 16px;
+  padding: 26px;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
   display: flex;
   flex-direction: column;
   gap: 10px;
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+.solution-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--line-strong);
 }
 .solution-card h3 {
   font-size: 18px;
@@ -85,7 +141,7 @@
 }
 .solution-card p {
   font-size: 14.5px;
-  line-height: 1.55;
+  line-height: 1.6;
   color: var(--ink-2);
   margin: 0;
 }
@@ -95,22 +151,27 @@
 .news-card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--r);
-  padding: 22px;
+  border-radius: 16px;
+  padding: 24px;
   display: flex;
   flex-direction: column;
   gap: 10px;
-  box-shadow: var(--shadow);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+.news-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--line-strong);
 }
 .news-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-family: var(--fm); font-size: 12px; color: var(--ink-3); }
-.news-tag { display: inline-block; padding: 2px 8px; border-radius: var(--r-pill); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.news-tag { display: inline-block; padding: 3px 10px; border-radius: var(--r-pill); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
 .news-card h3 { font-size: 18px; color: var(--ink); margin: 0; }
-.news-card p { font-size: 14px; color: var(--ink-2); margin: 0; line-height: 1.55; }
-.kb-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; margin-bottom: 16px; }
+.news-card p { font-size: 14.5px; color: var(--ink-2); margin: 0; line-height: 1.6; }
+.kb-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04); }
 .kb-card h3 { margin: 0 0 8px; font-size: 18px; color: var(--ink); }
 .kb-card p { margin: 0 0 12px; color: var(--ink-2); }
 .timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-.timeline li { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent-btn); border-radius: var(--r-s); padding: 16px 20px; }
+.timeline li { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent-btn); border-radius: 12px; padding: 16px 20px; }
 .timeline strong { display: block; color: var(--ink); margin-bottom: 4px; }
 .timeline span { font-size: 14px; color: var(--ink-2); }
 
