@@ -1,54 +1,494 @@
-/* Ankora Linux 5.0.6 sade ve modern sayfa stilleri */
-.hero-clean {
-  background: var(--surface);
-  padding-block: clamp(44px, 6vw, 72px) clamp(40px, 5vw, 64px);
-  border-bottom: 1px solid var(--line);
+/* Ankora Linux 5.0.7 web sitesi stilleri */
+:root {
+  --ref-dark: #111317;
+  --ref-dark-2: #181b21;
+  --ref-dark-card: #1c1e24;
+  --ref-gold: #f5b700;
+  --ref-gold-hover: #e0a800;
+  --ref-gold-ink: #111317;
+  --ref-amber-text: #b45309;
 }
 
-.hero-kicker {
+/* Ust menu (koyu, tek satir, net kontrast) */
+.site-head {
+  background: var(--ref-dark);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+.site-head .brand {
+  color: #ffffff;
+}
+
+.site-head .nav a {
+  color: #cbd5e1;
+}
+
+.site-head .nav a:hover,
+.site-head .nav a[aria-current="page"] {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.site-head .head-cta {
+  background: var(--ref-gold);
+  border-color: var(--ref-gold);
+  color: var(--ref-gold-ink);
+  font-weight: 600;
+  border-radius: 999px;
+  padding-inline: 18px;
+}
+
+.site-head .head-cta:hover {
+  background: var(--ref-gold-hover);
+  border-color: var(--ref-gold-hover);
+}
+
+.site-head .langmenu summary {
+  color: #e2e8f0;
+  border-color: rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.site-head .menu-btn {
+  color: #f8fafc;
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Koyu Hero Alani */
+.hero-dark {
+  background: var(--ref-dark);
+  color: #f8fafc;
+  padding-block: clamp(56px, 7vw, 96px) clamp(48px, 6vw, 72px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-dark .hero-kicker {
   font-family: var(--fm);
   font-size: 13px;
   font-weight: 500;
-  color: var(--ink-3);
-  margin-bottom: 14px;
+  color: #94a3b8;
+  margin-bottom: 16px;
 }
 
-.hero-kicker strong {
-  color: var(--accent);
-  font-weight: 600;
+.hero-dark .hero-kicker strong {
+  color: var(--ref-gold);
 }
 
-.hero-clean h1 {
-  max-width: 18ch;
+.hero-dark h1 {
+  color: #ffffff;
+  max-width: 19ch;
   margin-inline: auto;
+  font-size: clamp(2.3rem, 4.6vw, 3.5rem);
+  line-height: 1.12;
+}
+
+.hero-accent {
+  color: var(--ref-gold);
+}
+
+.hero-dark .lede {
+  color: #cbd5e1;
+  max-width: 60ch;
+  margin-inline: auto;
+  margin-top: 18px;
+}
+
+.btn-hero-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 10px;
+  border: 1px solid rgba(245, 183, 0, 0.55);
+  background: rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.btn-hero-outline:hover {
+  background: rgba(245, 183, 0, 0.12);
+  border-color: var(--ref-gold);
+}
+
+.btn-hero-ghost {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #e2e8f0;
+  font-weight: 500;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.btn-hero-ghost:hover {
+  background: rgba(255, 255, 255, 0.07);
 }
 
 .showcase-hero {
-  margin-top: 36px;
+  margin-top: 40px;
 }
 
 .showcase-hero .shot-hero {
   border-radius: 14px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: var(--ref-dark-2);
   overflow: hidden;
 }
 
 .showcase-hero .shot-caption {
   padding: 12px 20px;
-  background: var(--panel);
-  border-top: 1px solid var(--line);
+  background: var(--ref-dark-2);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
   font-size: 13.5px;
+  color: #cbd5e1;
+}
+
+/* Beyaz Ekosistem ve Hizli Erisim Seridi */
+.eco-strip {
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+  padding-block: 28px 32px;
+}
+
+.eco-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 32px;
+  font-size: 14px;
+  font-weight: 600;
   color: var(--ink-2);
 }
 
-/* Bento istatistik kartlari */
+.eco-logos span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.quick-dock {
+  max-width: 820px;
+  margin: 22px auto 0;
+  background: var(--ref-dark);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.quick-dock a {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #f8fafc;
+  border: 1px solid transparent;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.quick-dock a:hover,
+.quick-dock a.is-active {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(245, 183, 0, 0.45);
+}
+
+.quick-dock small {
+  font-family: var(--fm);
+  font-size: 10.5px;
+  color: var(--ref-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.quick-dock strong {
+  font-size: 13.5px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+/* Haberler Bolumu */
+.news-head-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.accent-word {
+  color: var(--ref-amber-text);
+}
+
+.news-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.news-tab {
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-family: var(--fb);
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.news-tab:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.news-tab[aria-pressed="true"] {
+  background: var(--ref-gold);
+  border-color: var(--ref-gold);
+  color: var(--ref-gold-ink);
+  font-weight: 600;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.news-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.news-card:hover {
+  border-color: var(--line-strong);
+}
+
+.news-thumb {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  object-fit: cover;
+  background: var(--ref-dark-2);
+  border-bottom: 1px solid var(--line);
+}
+
+.news-body {
+  padding: 18px 18px 14px;
+  flex: 1;
+}
+
+.news-body h3 {
+  font-size: 16px;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 0;
+}
+
+.news-body p {
+  font-size: 13.5px;
+  color: var(--ink-2);
+  margin: 8px 0 0;
+  line-height: 1.5;
+}
+
+.news-card-foot {
+  padding: 0 18px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.news-meta-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.news-cat-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ref-amber-text);
+}
+
+.news-date-label {
+  font-family: var(--fm);
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+.news-arrow-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 16px;
+  flex: none;
+}
+
+.news-arrow-btn:hover {
+  border-color: var(--ink);
+  background: var(--panel);
+}
+
+/* Sari Cozumler Bandi */
+.solutions-band {
+  background: var(--ref-gold);
+  color: var(--ref-gold-ink);
+  padding-block: clamp(56px, 6.5vw, 84px);
+}
+
+.solutions-pill {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: rgba(17, 19, 23, 0.10);
+  color: var(--ref-gold-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.solutions-band h2 {
+  color: var(--ref-gold-ink);
+}
+
+.solutions-band .lede {
+  color: #27272a;
+  margin-inline: auto;
+}
+
+.solutions-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 34px;
+}
+
+.sol-dark-card {
+  background: var(--ref-dark-card);
+  color: #f8fafc;
+  border-radius: 14px;
+  padding: 24px 18px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-height: 140px;
+}
+
+.sol-dark-card:hover {
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.sol-dark-card strong {
+  font-family: var(--fd);
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.sol-dark-card span {
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.45;
+}
+
+/* Kullanim Senaryolari Kartlari */
+.usecase-pill {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 12.5px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.usecase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.usecase-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.usecase-card h3 {
+  font-size: 18px;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.usecase-sub {
+  font-size: 13px;
+  color: var(--ink-3);
+  margin-bottom: 12px;
+}
+
+.usecase-card p {
+  font-size: 14.5px;
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+
+.usecase-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.usecase-stat {
+  font-family: var(--fm);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ref-amber-text);
+}
+
+/* Bento & KB & Timeline */
 .bento-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -64,223 +504,48 @@
   flex-direction: column;
   justify-content: space-between;
   gap: 14px;
-  min-height: 168px;
-  transition: border-color 150ms ease;
-}
-
-.bento-card:hover {
-  border-color: var(--line-strong);
+  min-height: 160px;
 }
 
 .bento-wide { grid-column: span 2; }
-
-.bento-accent {
-  background: var(--accent-soft);
-  border-color: rgba(15, 118, 110, 0.22);
-}
-
-.bento-accent .bento-tag,
-.bento-accent .bento-num {
-  color: var(--accent);
-}
-
-.bento-dark {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: #f8fafc;
-}
-
-.bento-dark .bento-label,
-.bento-dark .bento-desc,
-.bento-dark .bento-tag {
-  color: #cbd5e1;
-}
-
-.bento-dark .bento-num {
-  color: #ffffff;
-}
-
-.bento-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.bento-tag {
-  font-family: var(--fm);
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--ink-3);
-}
-
-.bento-num {
-  font-family: var(--fd);
-  font-size: clamp(28px, 3vw, 38px);
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.025em;
-  color: var(--ink);
-}
-
-.bento-label {
-  font-size: 14px;
-  color: var(--ink-2);
-  margin-top: 4px;
-}
-
-.bento-desc {
-  font-size: 15.5px;
-  line-height: 1.6;
-  color: var(--ink);
-}
-
-.bento-link {
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none;
-  color: var(--accent);
-  white-space: nowrap;
-}
-
-.bento-link:hover { text-decoration: underline; }
+.bento-dark { background: var(--ref-dark); border-color: var(--ref-dark); color: #f8fafc; }
+.bento-dark .bento-label, .bento-dark .bento-desc, .bento-dark .bento-tag { color: #cbd5e1; }
+.bento-dark .bento-num { color: #ffffff; }
+.bento-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.bento-tag { font-family: var(--fm); font-size: 12px; font-weight: 500; color: var(--ink-3); }
+.bento-num { font-family: var(--fd); font-size: clamp(28px, 3vw, 38px); font-weight: 700; line-height: 1.1; color: var(--ink); }
+.bento-label { font-size: 14px; color: var(--ink-2); margin-top: 4px; }
+.bento-desc { font-size: 15px; line-height: 1.6; color: var(--ink); }
+.bento-link { font-size: 14px; font-weight: 600; text-decoration: none; color: var(--ref-amber-text); }
 .bento-note { margin-top: 16px; font-size: 13.5px; color: var(--ink-3); }
-
-/* Haberler ve filtre sekmeleri */
-.news-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
-}
-
-.news-tab {
-  min-height: 36px;
-  padding: 0 14px;
-  border-radius: var(--r-s);
-  border: 1px solid var(--line);
-  background: var(--surface);
-  color: var(--ink-2);
-  font-family: var(--fb);
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
-}
-
-.news-tab:hover {
-  border-color: var(--line-strong);
-  color: var(--ink);
-}
-
-.news-tab[aria-pressed="true"] {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: #ffffff;
-  font-weight: 600;
-}
-
-.news-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 20px;
-}
-
-.news-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 22px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 12px;
-  transition: border-color 150ms ease;
-}
-
-.news-card:hover {
-  border-color: var(--line-strong);
-}
-
-.news-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  font-family: var(--fm);
-  font-size: 12px;
-  color: var(--ink-3);
-}
-
-.news-tag {
-  display: inline-block;
-  padding: 2px 8px;
-  border-radius: 6px;
-  background: var(--panel);
-  color: var(--ink);
-  font-weight: 600;
-}
-
-.news-card h3 { font-size: 17px; color: var(--ink); margin: 0; }
-.news-card p { font-size: 14.5px; color: var(--ink-2); margin: 0; line-height: 1.6; }
-
-.news-foot {
-  padding-top: 10px;
-  border-top: 1px solid var(--line);
-  font-size: 13.5px;
-}
-
-.news-foot a {
-  font-weight: 600;
-  text-decoration: none;
-  color: var(--accent);
-}
-
-.news-foot a:hover {
-  text-decoration: underline;
-}
-
-/* Cozumler */
-.solutions-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 24px;
-}
-
-.solution-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  transition: border-color 150ms ease;
-}
-
-.solution-card:hover {
-  border-color: var(--line-strong);
-}
-
-.solution-card h3 { font-size: 17px; color: var(--ink); margin: 0; }
-.solution-card p { font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0; }
 
 .kb-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; margin-bottom: 16px; }
 .kb-card h3 { margin: 0 0 8px; font-size: 18px; color: var(--ink); }
 .kb-card p { margin: 0 0 12px; color: var(--ink-2); }
 .timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-.timeline li { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent-btn); border-radius: 12px; padding: 16px 20px; }
+.timeline li { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--ref-gold); border-radius: 12px; padding: 16px 20px; }
 .timeline strong { display: block; color: var(--ink); margin-bottom: 4px; }
 .timeline span { font-size: 14px; color: var(--ink-2); }
 
-@media (max-width: 1080px) {
-  .bento-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .news-grid, .solutions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* Koyu Alt Bilgi (Footer) */
+.foot {
+  background: #0d0e11;
+  color: #f8fafc;
 }
 
-@media (max-width: 560px) {
-  .bento-stats, .news-grid, .solutions-grid { grid-template-columns: minmax(0, 1fr); }
+.foot .brand {
+  color: #ffffff;
+}
+
+@media (max-width: 1080px) {
+  .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .solutions-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .usecase-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .quick-dock { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .news-grid, .solutions-row, .usecase-grid, .bento-stats { grid-template-columns: minmax(0, 1fr); }
   .bento-wide { grid-column: span 1; }
 }
