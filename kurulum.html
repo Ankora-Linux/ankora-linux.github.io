@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>İndir ve kur: Ankora Linux 5.0</title>
-<meta name="description" content="Ankora Linux 5.0 kurulumu: temiz ISO yazdırma, 4.7.x sistemlerden .deb ile sürüm içi yükseltme ve yerel Ollama AI kurulumu.">
+<title>İndir ve kur: Ankora Linux 5.0.6</title>
+<meta name="description" content="Ankora Linux 5.0.6 kurulumu: temiz ISO yazdırma, 4.7.x sistemlerden .deb ile sürüm içi yükseltme ve yerel Ollama AI kurulumu.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
@@ -26,220 +26,88 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:locale:alternate" content="en_US">
-<meta property="og:locale:alternate" content="de_DE">
-<meta property="og:locale:alternate" content="es_ES">
-<meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="İndir ve kur: Ankora Linux 5.0">
-<meta property="og:description" content="Ankora Linux 5.0 kurulumu: temiz ISO yazdırma, 4.7.x sistemlerden .deb ile sürüm içi yükseltme ve yerel Ollama AI kurulumu.">
+<meta property="og:title" content="İndir ve kur: Ankora Linux 5.0.6">
+<meta property="og:description" content="Ankora Linux 5.0.6 kurulumu: temiz ISO yazdırma, 4.7.x sistemlerden .deb ile sürüm içi yükseltme ve yerel Ollama AI kurulumu.">
 <meta property="og:url" content="https://ankora-linux.github.io/kurulum.html">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="İndir ve kur: Ankora Linux 5.0">
-<meta name="twitter:description" content="Ankora Linux 5.0 kurulumu: temiz ISO yazdırma, 4.7.x sistemlerden .deb ile sürüm içi yükseltme ve yerel Ollama AI kurulumu.">
-<meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Ana sayfa",
-      "item": "https://ankora-linux.github.io/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "install",
-      "item": "https://ankora-linux.github.io/kurulum.html"
-    }
-  ]
-}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://ankora-linux.github.io/"},{"@type":"ListItem","position":2,"name":"İndir ve kur","item":"https://ankora-linux.github.io/kurulum.html"}]}
 </script>
 </head>
 <body>
 <a class="skip" href="#main">İçeriğe geç</a>
-
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html">
-      <img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
-      <span>Ankora Linux</span>
-    </a>
-    <nav class="nav" aria-label="Ana gezinme">
-      <ul>
-          <li><a href="index.html">Ana sayfa</a></li>
-          <li><a href="ozellikler.html">Özellikler</a></li>
-          <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürümler</a></li>
-          <li><a href="iletisim.html">İletişim</a></li>
-      </ul>
-    </nav>
+    <a class="brand" href="index.html"><img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux"><span>Ankora Linux</span></a>
+    <nav class="nav" aria-label="Ana gezinme"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li><li><a href="iletisim.html">İletişim</a></li></ul></nav>
     <a class="btn btn-1 head-cta" href="kurulum.html">İndir</a>
-    <details class="langmenu">
-      <summary aria-label="Dil" title="Dil">
-        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-globe"></use></svg>
-        <span>TR</span>
-      </summary>
-      <ul class="menu">
-            <li><a href="kurulum.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li>
-            <li><a href="en/install.html" hreflang="en" lang="en">English</a></li>
-            <li><a href="de/installieren.html" hreflang="de" lang="de">Deutsch</a></li>
-            <li><a href="es/instalar.html" hreflang="es" lang="es">Español</a></li>
-            <li><a href="ru/ustanovka.html" hreflang="ru" lang="ru">Русский</a></li>
-      </ul>
-    </details>
-    <div class="tools">
-      <button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Yüz / Tema" title="Yüz / Tema">
-        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg>
-        <span data-theme-label>Bostan</span>
-      </button>
-      <div class="tpanel" id="theme-panel" hidden>
-        <h4>Site ve Masaüstü Yüzü</h4>
-        <div class="trow"><button class="tset" type="button" data-set-theme="bostan" aria-pressed="false">Bostan</button><button class="tset" type="button" data-set-theme="bakir" aria-pressed="false">Bakır</button><button class="tset" type="button" data-set-theme="civata" aria-pressed="false">Cıvata</button><button class="tset" type="button" data-set-theme="arduvaz" aria-pressed="false">Arduvaz</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="false">Sistem</button></div>
-      </div>
-    </div>
-    <button class="menu-btn" type="button" data-menu-btn aria-expanded="false"
-            aria-controls="menu-sheet" aria-label="Menüyü aç">
-      <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg>
-    </button>
+    <details class="langmenu"><summary aria-label="Dil" title="Dil"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-globe"></use></svg><span>TR</span></summary><ul class="menu"><li><a href="kurulum.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li><li><a href="en/install.html" hreflang="en" lang="en">English</a></li><li><a href="de/installieren.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="es/instalar.html" hreflang="es" lang="es">Español</a></li><li><a href="ru/ustanovka.html" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+    <div class="tools"><button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Yüz / Tema" title="Yüz / Tema"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg><span data-theme-label>Bostan</span></button><div class="tpanel" id="theme-panel" hidden><h4>Site ve Masaüstü Yüzü</h4><div class="trow"><button class="tset" type="button" data-set-theme="bostan" aria-pressed="false">Bostan</button><button class="tset" type="button" data-set-theme="bakir" aria-pressed="false">Bakır</button><button class="tset" type="button" data-set-theme="civata" aria-pressed="false">Cıvata</button><button class="tset" type="button" data-set-theme="arduvaz" aria-pressed="false">Arduvaz</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="false">Sistem</button></div></div></div>
+    <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="menu-sheet" aria-label="Menüyü aç"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg></button>
   </div>
-  <div class="sheet" id="menu-sheet">
-    <nav class="wrap" aria-label="Ana gezinme (mobil)">
-      <ul>
-          <li><a href="index.html">Ana sayfa</a></li>
-          <li><a href="ozellikler.html">Özellikler</a></li>
-          <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürümler</a></li>
-          <li><a href="iletisim.html">İletişim</a></li>
-          <li><a href="kurulum.html">İndir</a></li>
-          <li><a href="sss.html">SSS</a></li>
-      </ul>
-    </nav>
-  </div>
+  <div class="sheet" id="menu-sheet"><nav class="wrap" aria-label="Ana gezinme (mobil)"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="hakkimizda.html">Vizyon ve Sponsorluk</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="kurulum.html">İndir</a></li></ul></nav></div>
 </header>
 <main id="main">
   <div class="wrap">
     <div class="page-top">
-      <h1>İndir ve Kur</h1>
-      <p class="lede">Yeni kurulum için ISO imajı, mevcut 4.7.x sistemler için .deb yükseltmesi ve isteğe bağlı yerel Ollama kurulumu.</p>
+      <h1>İndir ve Kur (Ankora Linux 5.0.6)</h1>
+      <p class="lede">Yeni kurulum için güncel 5.0.6 ISO imajı, mevcut 4.7.x / 5.0.x sistemler için .deb yükseltmesi ve isteğe bağlı yerel Ollama kurulumu.</p>
       <div class="btn-row" style="margin-top:24px">
-        <a class="btn btn-1" data-ankora-iso-dl="1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.2/ankora-linux-5.0.2-ayaz-amd64.iso" rel="noopener">Ankora 5.0.2 ISO İndir (1.44 GB)</a>
+        <a class="btn btn-1" data-ankora-iso-dl="1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.6/ankora-linux-5.0.6-ayaz-amd64.iso" rel="noopener">Ankora 5.0.6 ISO İndir</a>
+        <a class="btn btn-2" href="bilgi-bankasi.html">Kurulum ve Geçiş Rehberi</a>
         <a class="btn btn-2" href="https://github.com/Ankora-Linux/Ankora" rel="noopener">Kaynak Kodunu İncele</a>
       </div>
     </div>
   </div>
-
   <section class="section">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Sistem Gereksinimleri</h2>
-      </div>
+      <div class="section-head"><h2>Sistem Gereksinimleri</h2></div>
       <ul class="checklist">
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>64 bit (amd64) işlemci, UEFI veya klasik BIOS desteği</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Canlı oturum için en az 2 GB RAM (günlük kullanım için 4 GB, yerel Ollama için 8 GB+)</span></li>
-        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Kurulum için en az 16 GB disk ve USB bellek (4 GB+)</span></li>
+        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Kurulum için en az 16 GB disk ve USB bellek (8 GB önerilir)</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Açık kaynak Mesa ve doğrulanmış AMD/Intel çekirdek firmware’i</span></li>
       </ul>
     </div>
   </section>
-
   <section class="section panel">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Üç adımda tamamlanır</h2>
-      </div>
+      <div class="section-head"><h2>Üç adımda tamamlanır</h2></div>
       <ol class="steps">
-        <li><h3>Doğrulanmış İmajı İndirin</h3><p>GitHub Releases sayfasından ISO ve SHA256SUMS dosyalarını alın.</p></li>
-        <li><h3>Güvenle Yazdırın</h3><p>sha256sum ile bütünlüğü kontrol edip yalnızca çıkarılabilir USB sürücüye yazın.</p></li>
+        <li><h3>Doğrulanmış İmajı İndirin</h3><p>GitHub Releases sayfasından 5.0.6 ISO ve SHA256SUMS dosyalarını alın.</p></li>
+        <li><h3>Güvenle Yazdırın</h3><p>sha256sum veya PowerShell Get-FileHash ile doğrulayıp yalnızca çıkarılabilir USB sürücüye yazın.</p></li>
         <li><h3>Başlatın ve Kurun</h3><p>Bilgisayarı USB’den başlatıp Türkçe kurulum sihirbazını izleyin.</p></li>
       </ol>
     </div>
   </section>
-
   <section class="section">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Senaryoya göre kurulum komutları</h2>
-      </div>
+      <div class="section-head"><h2>Senaryoya göre kurulum komutları</h2></div>
       <div class="chip-row" role="group" aria-label="Senaryoya göre kurulum komutları">
-        <button type="button" class="chip" data-dl-tab="iso" aria-pressed="true" data-cmd="# GitHub Releases sayfasından ISO ve SHA256SUMS indirip doğrulayın:
+        <button type="button" class="chip" data-dl-tab="iso" aria-pressed="true" data-cmd="# GitHub Releases sayfasından 5.0.6 ISO ve SHA256SUMS indirip doğrulayın:
 sha256sum -c SHA256SUMS --ignore-missing
 lsblk -o NAME,SIZE,TRAN,RM" data-note="Yeni kurulumlar ve 4.6.x (Daedalus) tabanından geçiş için önerilir.">ISO Kurulum</button>
-        <button type="button" class="chip" data-dl-tab="deb" aria-pressed="false" data-cmd="# Mevcut 4.7.x sistemleri Resmî .deb paketiyle 5.0’a geçirin:
+        <button type="button" class="chip" data-dl-tab="win" aria-pressed="false" data-cmd="# Windows PowerShell ile indirilen ISO bütünlüğünü doğrulayın:
+Get-FileHash .\ankora-linux-5.0.6-ayaz-amd64.iso -Algorithm SHA256" data-note="Rufus ile yazdırırken DD Yansıması kipini seçin.">Windows Doğrulama</button>
+        <button type="button" class="chip" data-dl-tab="deb" aria-pressed="false" data-cmd="# Mevcut 4.7.x / 5.0.x sistemleri Resmî .deb paketiyle 5.0.6'ya geçirin:
 sha256sum -c ayaz-de-latest-amd64.deb.sha256
-sudo apt install ./ayaz-de-latest-amd64.deb" data-note="Kurulum hatasında ayaz-update-helper önceki yedeğe otomatik döner.">4.7.x -&gt; 5.0 Yükseltme</button>
+sudo apt install ./ayaz-de-latest-amd64.deb" data-note="Kurulum hatasında ayaz-update-helper önceki yedeğe otomatik döner.">Sürüm İçi Yükseltme</button>
         <button type="button" class="chip" data-dl-tab="ai" aria-pressed="false" data-cmd="# Yerel Ollama kurucusu (8 GB+ RAM önerilir):
 sudo /usr/local/bin/ankora-ollama-install" data-note="Kurulumdan sonra sağ alttaki Ankora AI balonu 127.0.0.1:11434 adresine bağlanır.">Yerel AI (Ollama)</button>
       </div>
-      <div class="code">
-        <pre id="dl-cmd"><code># GitHub Releases sayfasından ISO ve SHA256SUMS indirip doğrulayın:
+      <div class="code"><pre id="dl-cmd"><code># GitHub Releases sayfasından 5.0.6 ISO ve SHA256SUMS indirip doğrulayın:
 sha256sum -c SHA256SUMS --ignore-missing
-lsblk -o NAME,SIZE,TRAN,RM</code></pre>
-        <button class="copy" type="button" data-copy data-done="Kopyalandı">Kopyala</button>
-      </div>
+lsblk -o NAME,SIZE,TRAN,RM</code></pre><button class="copy" type="button" data-copy data-done="Kopyalandı">Kopyala</button></div>
       <p id="dl-note" style="margin-top:12px;font-size:14px;color:var(--ink-2)">Yeni kurulumlar ve 4.6.x (Daedalus) tabanından geçiş için önerilir.</p>
-      <div class="note">
-        <b>Yükseltme Notu</b>
-        <p>4.6.x (Daedalus) tabanından Devuan 6 / Tauri 2.0 tabanlı 5.0 sürümüne geçişte temiz ISO kurulumu gerekir.</p>
-      </div>
+      <div class="note"><b>Yükseltme Notu</b><p>4.6.x (Daedalus) tabanından Devuan 6 / Tauri 2.0 tabanlı 5.0.6 sürümüne geçişte temiz ISO kurulumu gerekir.</p></div>
     </div>
   </section>
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-cols">
-      <div class="foot-about">
-        <a class="brand" href="index.html">
-          <img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
-          <span>Ankora Linux</span>
-        </a>
-        <p>Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0 masaüstü ile gelen Türkçe dağıtım.</p>
-        <div class="soc"><a href="https://www.instagram.com/ankoralinux/" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-instagram"></use></svg></a>
-          <a href="https://x.com/ankoralinux" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-x"></use></svg></a>
-          <a href="https://www.youtube.com/@AnkoraLinux" rel="noopener" aria-label="YouTube" title="YouTube"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-youtube"></use></svg></a>
-        </div>
-      </div>
-      <div>
-        <h2>Dağıtım</h2>
-        <ul>
-          <li><a href="ozellikler.html">Özellikler</a></li>
-          <li><a href="kurulum.html">İndir</a></li>
-          <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürümler</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Yardım</h2>
-        <ul>
-          <li><a href="sss.html">SSS</a></li>
-          <li><a href="iletisim.html">İletişim</a></li>
-          <li><a href="https://ankalab.flarum.cloud" rel="noopener">Ankora Lab forumu</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Kaynak</h2>
-        <ul>
-          <li><a href="https://github.com/Ankora-Linux/Ankora" rel="noopener">GitHub deposu</a></li>
-          <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener">Sürümler</a></li>
-          <li><a href="https://github.com/Ankora-Linux/Ankora/blob/main/LICENSE" rel="noopener">GPL-3.0 lisansı</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-bar">
-      <span>Ankora Linux 5.0 (GPL-3.0)</span>
-      <span><a href="sitemap.xml">Site haritası</a></span>
-    </div>
-  </div>
-</footer>
-
+<footer class="foot"><div class="wrap"><div class="foot-cols"><div class="foot-about"><a class="brand" href="index.html"><img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux"><span>Ankora Linux</span></a><p>Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0 masaüstü ile gelen Türkçe dağıtım.</p></div><div><h2>Dağıtım</h2><ul><li><a href="ozellikler.html">Özellikler</a></li><li><a href="kurulum.html">İndir</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li></ul></div><div><h2>Yardım</h2><ul><li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="hakkimizda.html">Vizyon ve Sponsorluk</a></li><li><a href="sss.html">SSS</a></li><li><a href="iletisim.html">İletişim</a></li><li><a href="https://ankalab.flarum.cloud" rel="noopener">Ankora Lab forumu</a></li></ul></div><div><h2>Kaynak</h2><ul><li><a href="https://github.com/Ankora-Linux/Ankora" rel="noopener">GitHub deposu</a></li><li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener">Sürümler</a></li><li><a href="https://github.com/Ankora-Linux/Ankora/blob/main/LICENSE" rel="noopener">GPL-3.0 lisansı</a></li></ul></div></div><div class="foot-bar"><span>Ankora Linux 5.0.6 (GPL-3.0)</span><span><a href="sitemap.xml">Site haritası</a></span></div></div></footer>
 <script src="assets/site.js" defer></script>
 </body>
 </html>
