@@ -108,15 +108,10 @@
       } else if (!withBody) {
         var foot = doc.createElement("div");
         foot.className = "news-foot";
-        var footLabel = doc.createElement("span");
-        footLabel.textContent = "Haberi oku";
-        var arrow = doc.createElement("a");
-        arrow.className = "news-arrow";
-        arrow.href = "haberler.html";
-        arrow.setAttribute("aria-label", item.title);
-        arrow.textContent = "↗";
-        foot.appendChild(footLabel);
-        foot.appendChild(arrow);
+        var link = doc.createElement("a");
+        link.href = "haberler.html";
+        link.textContent = "Haberi oku →";
+        foot.appendChild(link);
         art.appendChild(foot);
       }
       return art;
@@ -176,19 +171,5 @@
         }
       })
       .catch(function () {});
-  }
-
-  /* Yukari cik dugmesi */
-  var toTopBtn = doc.getElementById("to-top-btn");
-  if (toTopBtn) {
-    var toggleTop = function () {
-      if (window.scrollY > 420) toTopBtn.classList.add("is-visible");
-      else toTopBtn.classList.remove("is-visible");
-    };
-    window.addEventListener("scroll", toggleTop, { passive: true });
-    toTopBtn.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-    toggleTop();
   }
 })();
