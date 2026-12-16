@@ -105,9 +105,25 @@
         det.appendChild(sEl);
         det.appendChild(bEl);
         art.appendChild(det);
+      } else if (!withBody) {
+        var foot = doc.createElement("div");
+        foot.className = "news-foot";
+        var footLabel = doc.createElement("span");
+        footLabel.textContent = "Haberi oku";
+        var arrow = doc.createElement("a");
+        arrow.className = "news-arrow";
+        arrow.href = "haberler.html";
+        arrow.setAttribute("aria-label", item.title);
+        arrow.textContent = "↗";
+        foot.appendChild(footLabel);
+        foot.appendChild(arrow);
+        art.appendChild(foot);
       }
       return art;
     };
+
+    var homeNewsCatBtns = doc.querySelectorAll("[data-home-news-cat]");
+    var activeHomeCat = "all";
 
     var renderNews = function () {
       if (newsList) {
@@ -124,11 +140,13 @@
       }
       if (homeNewsList) {
         homeNewsList.replaceChildren();
-        var limit = Math.min(allNews.length, 3);
-        for (var k = 0; k < limit; k++) {
+        var count = 0;
+        for (var k = 0; k < allNews.length && count < 3; k++) {
           var hItem = allNews[k];
           if (!hItem || typeof hItem.title !== "string") continue;
+          if (activeHomeCat !== "all" && hItem.category !== activeHomeCat) continue;
           homeNewsList.appendChild(buildNewsCard(hItem, false));
+          count++;
         }
       }
     };
@@ -137,6 +155,14 @@
       btn.addEventListener("click", function () {
         activeNewsCat = btn.getAttribute("data-news-cat") || "all";
         newsCatBtns.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+        renderNews();
+      });
+    });
+
+    homeNewsCatBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeHomeCat = btn.getAttribute("data-home-news-cat") || "all";
+        homeNewsCatBtns.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
         renderNews();
       });
     });
@@ -150,5 +176,19 @@
         }
       })
       .catch(function () {});
+  }
+
+  /* Yukari cik dugmesi */
+  var toTopBtn = doc.getElementById("to-top-btn");
+  if (toTopBtn) {
+    var toggleTop = function () {
+      if (window.scrollY > 420) toTopBtn.classList.add("is-visible");
+      else toTopBtn.classList.remove("is-visible");
+    };
+    window.addEventListener("scroll", toggleTop, { passive: true });
+    toTopBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    toggleTop();
   }
 })();

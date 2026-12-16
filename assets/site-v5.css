@@ -1,95 +1,268 @@
-/* Ankora Linux 5.0.6 modern UI stilleri: Hero pill, Bento istatistik, Cozumler, Haberler, Bilgi Bankasi */
+/* Ankora Linux 5.0.6 modern arayuz stilleri */
+.hero-modern {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(900px 420px at 18% 12%, rgba(20, 184, 166, 0.16), transparent 65%),
+    radial-gradient(760px 380px at 85% 20%, rgba(56, 189, 248, 0.12), transparent 65%),
+    linear-gradient(180deg, #070b14 0%, #0f172a 100%);
+  color: #f8fafc;
+  padding-block: clamp(48px, 6vw, 76px) clamp(36px, 5vw, 56px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-modern h1 {
+  color: #ffffff;
+  font-size: clamp(2.35rem, 4.8vw, 3.6rem);
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+
+.hero-accent {
+  color: #2dd4bf;
+}
+
+.hero-modern .lede {
+  color: #cbd5e1;
+  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+}
+
 .hero-pill {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 6px 14px;
-  margin-bottom: 18px;
+  padding: 7px 16px;
+  margin-bottom: 20px;
   border-radius: 999px;
-  background: var(--accent-soft);
-  border: 1px solid rgba(15, 118, 110, 0.22);
-  color: var(--accent);
+  background: rgba(20, 184, 166, 0.12);
+  border: 1px solid rgba(45, 212, 191, 0.3);
+  color: #5eead4;
   font-size: 13px;
   font-weight: 600;
   flex-wrap: wrap;
   justify-content: center;
 }
+
 .hero-pill-dot {
   width: 4px;
   height: 4px;
   border-radius: 999px;
-  background: var(--accent);
-  opacity: 0.55;
+  background: #5eead4;
+  opacity: 0.7;
+}
+
+.btn-hero-primary {
+  background: #14b8a6;
+  color: #042f2e;
+  border: 1px solid #14b8a6;
+  font-weight: 700;
+}
+.btn-hero-primary:hover {
+  background: #2dd4bf;
+  border-color: #2dd4bf;
+  color: #042f2e;
+  transform: translateY(-1px);
+}
+
+.btn-hero-ghost {
+  background: rgba(255, 255, 255, 0.06);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+.btn-hero-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #2dd4bf;
+  color: #ffffff;
+  transform: translateY(-1px);
 }
 
 .showcase-hero {
-  margin-top: 36px;
+  margin-top: 38px;
 }
+
 .showcase-hero .shot-hero {
-  border-radius: 16px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(15, 23, 42, 0.85);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
   overflow: hidden;
 }
+
 .showcase-hero .shot-caption {
-  padding: 14px 20px;
-  background: var(--panel);
-  border-top: 1px solid var(--line);
+  padding: 14px 22px;
+  background: rgba(15, 23, 42, 0.95);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
   font-size: 13.5px;
-  color: var(--ink-2);
+  color: #cbd5e1;
 }
 
+.showcase-hero .shot-caption strong {
+  color: #ffffff;
+}
+
+.hero-dock {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  padding: 10px;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+.hero-dock-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid transparent;
+  text-decoration: none;
+  transition: background 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+
+.hero-dock-item:hover,
+.hero-dock-item.is-active {
+  background: rgba(20, 184, 166, 0.12);
+  border-color: rgba(45, 212, 191, 0.38);
+  transform: translateY(-1px);
+}
+
+.hero-dock-kicker {
+  font-family: var(--fm);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #2dd4bf;
+}
+
+.hero-dock-title {
+  font-family: var(--fd);
+  font-size: 14px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+/* Bolum rozetleri ve vurgular */
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  margin-bottom: 14px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(15, 118, 110, 0.2);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.section-badge-light {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+}
+
+.accent-text {
+  color: var(--accent);
+}
+
+/* Bento istatistik kartlari */
 .bento-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
 }
+
 .bento-card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 20px;
   padding: 24px;
-  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 14px;
-  min-height: 172px;
-  transition: transform 160ms ease, border-color 160ms ease;
+  gap: 16px;
+  min-height: 184px;
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
 }
+
 .bento-card:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
   border-color: var(--line-strong);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07);
 }
+
 .bento-wide { grid-column: span 2; }
+
 .bento-accent {
-  background: var(--accent-btn);
-  border-color: var(--accent-btn);
+  background: linear-gradient(145deg, #0f766e 0%, #115e59 100%);
+  border-color: #0f766e;
   color: var(--accent-ink);
 }
 .bento-accent .bento-label,
 .bento-accent .bento-desc,
 .bento-accent a { color: var(--accent-ink); }
+
 .bento-dark {
-  background: var(--footer-bg);
-  border-color: var(--footer-btn-line);
+  background: linear-gradient(145deg, #0f172a 0%, #111827 100%);
+  border-color: rgba(45, 212, 191, 0.35);
   color: var(--footer-ink);
 }
 .bento-dark .bento-label,
 .bento-dark .bento-desc { color: var(--footer-muted); }
 .bento-dark a { color: var(--footer-ink); }
+
 .bento-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
 }
+
+.bento-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-soft);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.bento-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.bento-accent .bento-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.bento-dark .bento-icon {
+  background: rgba(45, 212, 191, 0.14);
+  color: #2dd4bf;
+}
+
 .bento-tag {
   font-family: var(--fm);
   font-size: 12px;
@@ -97,48 +270,203 @@
   color: var(--ink-3);
   letter-spacing: 0.02em;
 }
-.bento-accent .bento-tag { color: var(--accent-ink); opacity: 0.85; }
+.bento-accent .bento-tag { color: rgba(255, 255, 255, 0.85); }
 .bento-dark .bento-tag { color: var(--footer-muted); }
+
 .bento-num {
   font-family: var(--fd);
-  font-size: clamp(28px, 3vw, 38px);
+  font-size: clamp(30px, 3.2vw, 40px);
   font-weight: 700;
   line-height: 1.1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
+
 .bento-label { font-size: 14px; color: var(--ink-2); margin-top: 4px; }
 .bento-desc { font-size: 16px; line-height: 1.55; color: var(--ink); }
 .bento-link { font-size: 14px; font-weight: 600; text-decoration: none; color: var(--accent); white-space: nowrap; }
 .bento-link:hover { text-decoration: underline; }
-.bento-note { margin-top: 16px; font-size: 13.5px; color: var(--ink-3); }
+.bento-note { margin-top: 18px; font-size: 13.5px; color: var(--ink-3); }
 
-/* Cozumler (3 sutun modern kartlar) */
+/* Haberler ve filtre sekmeleri */
+.news-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.news-tab {
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-family: var(--fb);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.news-tab:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.news-tab[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.news-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.news-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--line-strong);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07);
+}
+
+.news-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--fm);
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.news-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: var(--r-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.news-card h3 { font-size: 18px; color: var(--ink); margin: 0; }
+.news-card p { font-size: 14.5px; color: var(--ink-2); margin: 0; line-height: 1.6; }
+
+.news-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink-3);
+}
+
+.news-arrow {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 15px;
+  transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.news-card:hover .news-arrow {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+/* Zengin renkli Cozumler bandi */
+.solutions-band {
+  background:
+    radial-gradient(700px 360px at 85% 10%, rgba(45, 212, 191, 0.22), transparent 65%),
+    linear-gradient(135deg, #0b3b36 0%, #0f766e 52%, #115e59 100%);
+  color: #ffffff;
+}
+
+.solutions-band h2 {
+  color: #ffffff;
+}
+
+.solutions-band .lede {
+  color: rgba(240, 253, 250, 0.86);
+}
+
 .solutions-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
-  margin-top: 24px;
+  margin-top: 28px;
 }
+
 .solution-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 20px;
   padding: 26px;
-  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 14px 34px rgba(4, 47, 46, 0.22);
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  transition: transform 160ms ease, border-color 160ms ease;
+  gap: 12px;
+  transition: transform 160ms ease, box-shadow 160ms ease;
 }
+
 .solution-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--line-strong);
+  transform: translateY(-3px);
+  box-shadow: 0 20px 44px rgba(4, 47, 46, 0.3);
 }
+
+.solution-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.solution-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .solution-card h3 {
   font-size: 18px;
   color: var(--ink);
   margin: 0;
 }
+
 .solution-card p {
   font-size: 14.5px;
   line-height: 1.6;
@@ -146,27 +474,6 @@
   margin: 0;
 }
 
-/* Haberler, Bilgi Bankasi, Tarihce */
-.news-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
-.news-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
-  transition: transform 160ms ease, border-color 160ms ease;
-}
-.news-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--line-strong);
-}
-.news-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-family: var(--fm); font-size: 12px; color: var(--ink-3); }
-.news-tag { display: inline-block; padding: 3px 10px; border-radius: var(--r-pill); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
-.news-card h3 { font-size: 18px; color: var(--ink); margin: 0; }
-.news-card p { font-size: 14.5px; color: var(--ink-2); margin: 0; line-height: 1.6; }
 .kb-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin-bottom: 16px; box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04); }
 .kb-card h3 { margin: 0 0 8px; font-size: 18px; color: var(--ink); }
 .kb-card p { margin: 0 0 12px; color: var(--ink-2); }
@@ -175,11 +482,45 @@
 .timeline strong { display: block; color: var(--ink); margin-bottom: 4px; }
 .timeline span { font-size: 14px; color: var(--ink-2); }
 
+/* Yukari cik dugmesi */
+.to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid rgba(45, 212, 191, 0.35);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.28);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity 180ms ease, transform 180ms ease, background 150ms ease;
+  z-index: 150;
+}
+
+.to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.to-top:hover {
+  background: #0f766e;
+}
+
 @media (max-width: 1080px) {
   .bento-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .news-grid, .solutions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .news-grid, .solutions-grid, .hero-dock { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
 @media (max-width: 560px) {
-  .bento-stats, .news-grid, .solutions-grid { grid-template-columns: minmax(0, 1fr); }
+  .bento-stats, .news-grid, .solutions-grid, .hero-dock { grid-template-columns: minmax(0, 1fr); }
   .bento-wide { grid-column: span 1; }
 }
