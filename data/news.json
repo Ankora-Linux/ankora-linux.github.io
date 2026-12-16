@@ -2,21 +2,30 @@
   "items": [
     {
       "id": "ankora-5-0-6-surumu",
-      "title": "Ankora Linux 5.0.6 yayımlandı",
+      "title": "Ankora Linux 5.0.6 yayimlandi",
       "date": "2026-12-13",
       "category": "Surum",
       "author": "Ankora Linux Ekibi",
-      "summary": "Devuan 6 Excalibur ve Linux 6.12 LTS tabanlı 5.0.6 güncellemesi; AyazDE iyileştirmeleri, 561 doğrulanmış paket ve güncel ISO ile yayında.",
-      "body": "Ankora Linux 5.0.6 ile birlikte kurulu 4.7.x ve 5.0.x sistemler Ayaz Güncelleyici üzerinden sürüm içi güncelleme alabilir. Yeni kurulumlar için doğrudan v5.0.6 ISO dosyası GitHub Releases üzerinden indirilebilir."
+      "summary": "Devuan 6 Excalibur ve Linux 6.12 LTS tabanli 5.0.6 guncellemesi; AyazDE iyilestirmeleri, 561 dogrulanmis paket ve guncel ISO ile yayinda.",
+      "body": "Ankora Linux 5.0.6 ile birlikte kurulu 4.7.x ve 5.0.x sistemler Ayaz Guncelleyici uzerinden surum ici guncelleme alabilir. Yeni kurulumlar icin dogrudan v5.0.6 ISO dosyasi GitHub Releases uzerinden indirilebilir."
     },
     {
       "id": "yeni-bilgi-bankasi-ve-vitrin",
-      "title": "Bilgi Bankası, canlı istatistikler ve AyazDE masaüstü vitrini açıldı",
+      "title": "Web sitesinde Bilgi Bankasi, canli istatistikler ve AyazDE vitrini acildi",
       "date": "2026-12-16",
       "category": "Duyuru",
       "author": "Ankora Linux Ekibi",
-      "summary": "Windows'tan geçiş rehberi, sorun giderme adımları, canlı GitHub indirme sayacı ve 4 yüzlü AyazDE masaüstü önizlemesi siteye eklendi.",
-      "body": "Yeni kullanıcılar indirme öncesinde AyazDE'nin Bostan, Bakır, Cıvata ve Arduvaz yüzlerini tarayıcıda deneyebilir, Bilgi Bankası üzerinden adım adım kurulum rehberine ulaşabilir."
+      "summary": "Windows'tan gecis rehberi, sorun giderme adimlari, canli GitHub indirme sayaci ve etkilesimli masaustu onizlemesi siteye eklendi.",
+      "body": "Yeni kullanicilar indirme oncesinde AyazDE yuzlerini tarayicida deneyebilir, Bilgi Bankasi'ndan adim adim kurulum ve sorun giderme rehberlerine ulasabilir."
+    },
+    {
+      "id": "5.0.7 Çıktı!",
+      "title": "Ankora 5.0.7 Güncellemesi Ve Yaması Yayımlandı",
+      "date": "2026-12-17",
+      "category": "Duyuru",
+      "author": "Ankora Linux Ekibi",
+      "summary": "Ankora Lİnux 5.0.7 Yaması Yayımlandı \nSon İSO yu Ve KOdlarına Github Ve Sitemizden ULaşabilirsiniz.",
+      "body": "Yamayla Birlikte Gelen Son Değişiklikler:\n- Ankora Ai Düzeltmesi\n- Uygulamaların Birleştirilmesi Ve Mağazadaki Sorunların Düzeltilmesi\n- MEB Sertifika Hatasının Çözümü"
     }
   ]
 }
