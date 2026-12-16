@@ -32,72 +32,6 @@
     }
   };
 
-  /* ------------------------------------------------------------------ 4 Yuz Temasi */
-  var themeBtns = doc.querySelectorAll("[data-set-theme]");
-  var themeBtn = doc.querySelector("[data-theme-btn]");
-  var themePanel = doc.getElementById("theme-panel");
-  var mq = window.matchMedia("(prefers-color-scheme: dark)");
-
-  function mapLegacy(val) {
-    if (val === "light") return "bostan";
-    if (val === "dark") return "bakir";
-    return VALID_THEMES.indexOf(val) >= 0 ? val : "bostan";
-  }
-
-  function effective(pref) {
-    if (pref === "auto") return mq.matches ? "bakir" : "bostan";
-    return pref;
-  }
-
-  function setTheme(pref) {
-    pref = mapLegacy(pref);
-    var active = effective(pref);
-    root.dataset.theme = active;
-    root.dataset.themePref = pref;
-    themeBtns.forEach(function (b) {
-      b.setAttribute("aria-pressed", b.dataset.setTheme === pref ? "true" : "false");
-    });
-    if (themeBtn) {
-      var lbl = themeBtn.querySelector("[data-theme-label]");
-      if (lbl) lbl.textContent = active.charAt(0).toUpperCase() + active.slice(1);
-    }
-  }
-
-  var savedPref = mapLegacy(store.get("ankora-theme") || "bostan");
-  setTheme(savedPref);
-
-  themeBtns.forEach(function (b) {
-    b.addEventListener("click", function () {
-      var pref = b.dataset.setTheme;
-      store.set("ankora-theme", pref);
-      setTheme(pref);
-    });
-  });
-
-  if (mq.addEventListener) {
-    mq.addEventListener("change", function () {
-      if ((root.dataset.themePref || "bostan") === "auto") setTheme("auto");
-    });
-  }
-
-  function setPanel(open) {
-    if (!themeBtn || !themePanel) return;
-    themeBtn.setAttribute("aria-expanded", open ? "true" : "false");
-    themePanel.hidden = !open;
-  }
-
-  if (themeBtn && themePanel) {
-    themeBtn.addEventListener("click", function (event) {
-      event.stopPropagation();
-      setPanel(themePanel.hidden);
-    });
-    themePanel.addEventListener("click", function (event) { event.stopPropagation(); });
-    doc.addEventListener("click", function () { setPanel(false); });
-    doc.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") setPanel(false);
-    });
-  }
-
   /* ------------------------------------------------------------------ Mobil Menu */
   var menuBtn = doc.querySelector("[data-menu-btn]");
   var sheet = doc.getElementById("menu-sheet");
@@ -143,7 +77,7 @@
   if (shotTabs.length) {
     shotTabs.forEach(function (tab, idx) {
       tab.addEventListener("click", function () {
-        selectShot(tab.getAttribute("data-shot-tab"), true);
+        selectShot(tab.getAttribute("data-shot-tab"), false);
       });
       tab.addEventListener("keydown", function (e) {
         var next = null;

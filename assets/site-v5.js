@@ -1,4 +1,4 @@
-/* Ankora Linux 5.0.6 ek davranislar: canli GitHub indirme sayaci, AyazDE vitrini, Bilgi Bankasi ve XSS-guvenli Haberler. */
+/* Ankora Linux 5.0.6 web davranislari: canli GitHub indirme sayaci, Bilgi Bankasi ve XSS-guvenli Haberler. */
 (function () {
   "use strict";
   var doc = document;
@@ -45,59 +45,6 @@
         })
         .catch(function () {});
     }
-  }
-
-  /* Etkilesimli AyazDE Masaustu Vitrini */
-  var simRoot = doc.getElementById("ayaz-sim");
-  var simFaceBtns = doc.querySelectorAll("[data-sim-face-btn]");
-  var simAppBtns = doc.querySelectorAll("[data-sim-app]");
-  var simPanels = doc.querySelectorAll("[data-sim-panel]");
-  var simFaceLabel = doc.getElementById("sim-face-name");
-  var simWinTitle = doc.getElementById("sim-win-title");
-  var simFaceNames = {
-    bostan: "Yüz 3 · Bostan (Varsayılan)",
-    bakir: "Yüz 2 · Bakır",
-    civata: "Yüz 8 · Cıvata (Alt dock yok)",
-    arduvaz: "Yüz 1 · Arduvaz"
-  };
-  var simWinTitles = {
-    guide: "Sistem Rehberi · AyazDE",
-    store: "Yazılım Mağazası · 561+ Paket",
-    ai: "Ankora AI · Beyaz Liste Denetimli",
-    settings: "Sistem Ayarları · Donanım ve Güç"
-  };
-
-  if (simRoot && simFaceBtns.length) {
-    simFaceBtns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var face = btn.getAttribute("data-sim-face-btn") || "bostan";
-        simRoot.setAttribute("data-sim-face", face);
-        simFaceBtns.forEach(function (b) {
-          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
-        });
-        doc.documentElement.dataset.theme = face;
-        doc.documentElement.dataset.themePref = face;
-        try { localStorage.setItem("ankora-theme", face); } catch (e) {}
-        if (simFaceLabel) simFaceLabel.textContent = simFaceNames[face] || face;
-      });
-    });
-  }
-
-  if (simAppBtns.length && simPanels.length) {
-    simAppBtns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var appId = btn.getAttribute("data-sim-app");
-        simAppBtns.forEach(function (b) {
-          b.setAttribute("aria-pressed", b.getAttribute("data-sim-app") === appId ? "true" : "false");
-        });
-        simPanels.forEach(function (p) {
-          p.hidden = p.getAttribute("data-sim-panel") !== appId;
-        });
-        if (simWinTitle && simWinTitles[appId]) {
-          simWinTitle.textContent = simWinTitles[appId];
-        }
-      });
-    });
   }
 
   /* Bilgi Bankasi Kategori Filtresi */

@@ -7,9 +7,8 @@
 <meta name="description" content="Ankora Linux 5.0.6 kurulumu: temiz ISO yazdırma, 4.7.x sistemlerden .deb ile sürüm içi yükseltme ve yerel Ollama AI kurulumu.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#eef1e2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8fafc">
 <link rel="canonical" href="https://ankora-linux.github.io/kurulum.html">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/kurulum.html">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/install.html">
@@ -17,7 +16,6 @@
 <link rel="alternate" hreflang="es" href="https://ankora-linux.github.io/es/instalar.html">
 <link rel="alternate" hreflang="ru" href="https://ankora-linux.github.io/ru/ustanovka.html">
 <link rel="alternate" hreflang="x-default" href="https://ankora-linux.github.io/kurulum.html">
-<script>(function(){var r=document.documentElement;function g(k){var v=null;try{v=localStorage.getItem(k)}catch(e){}if(!v){var m=(document.cookie||'').match(new RegExp('(?:^|; )'+k+'=([^;]*)'));if(m){try{v=decodeURIComponent(m[1])}catch(e){v=m[1]}}}return v}var t=g('ankora-theme')||'bostan';if(t==='light')t='bostan';if(t==='dark')t='bakir';if(['bostan','bakir','civata','arduvaz','auto'].indexOf(t)<0)t='bostan';r.dataset.themePref=t;r.dataset.theme=(t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'bakir':'bostan'):t);})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -43,10 +41,9 @@
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="index.html"><img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux"><span>Ankora Linux</span></a>
-    <nav class="nav" aria-label="Ana gezinme"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li><li><a href="iletisim.html">İletişim</a></li></ul></nav>
+    <nav class="nav" aria-label="Ana gezinme"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li><li><a href="iletisim.html">İletişim</a></li></ul></nav>
     <a class="btn btn-1 head-cta" href="kurulum.html">İndir</a>
     <details class="langmenu"><summary aria-label="Dil" title="Dil"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-globe"></use></svg><span>TR</span></summary><ul class="menu"><li><a href="kurulum.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li><li><a href="en/install.html" hreflang="en" lang="en">English</a></li><li><a href="de/installieren.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="es/instalar.html" hreflang="es" lang="es">Español</a></li><li><a href="ru/ustanovka.html" hreflang="ru" lang="ru">Русский</a></li></ul></details>
-    <div class="tools"><button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Yüz / Tema" title="Yüz / Tema"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg><span data-theme-label>Bostan</span></button><div class="tpanel" id="theme-panel" hidden><h4>Site ve Masaüstü Yüzü</h4><div class="trow"><button class="tset" type="button" data-set-theme="bostan" aria-pressed="false">Bostan</button><button class="tset" type="button" data-set-theme="bakir" aria-pressed="false">Bakır</button><button class="tset" type="button" data-set-theme="civata" aria-pressed="false">Cıvata</button><button class="tset" type="button" data-set-theme="arduvaz" aria-pressed="false">Arduvaz</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="false">Sistem</button></div></div></div>
     <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="menu-sheet" aria-label="Menüyü aç"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg></button>
   </div>
   <div class="sheet" id="menu-sheet"><nav class="wrap" aria-label="Ana gezinme (mobil)"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="hakkimizda.html">Vizyon ve Sponsorluk</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="kurulum.html">İndir</a></li></ul></nav></div>
