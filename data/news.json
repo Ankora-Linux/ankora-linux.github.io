@@ -10,15 +10,6 @@
       "body": "Ankora Linux 5.0.6 ile birlikte kurulu 4.7.x ve 5.0.x sistemler Ayaz Guncelleyici uzerinden surum ici guncelleme alabilir. Yeni kurulumlar icin dogrudan v5.0.6 ISO dosyasi GitHub Releases uzerinden indirilebilir."
     },
     {
-      "id": "okul-ve-akilli-tahta-odagi",
-      "title": "Eski bilgisayarlar, yeni cihazlar ve akilli tahtalar icin tek sistem",
-      "date": "2026-12-14",
-      "category": "Topluluk",
-      "author": "Ankora Linux Ekibi",
-      "summary": "FATIH FAZ 1/2/3 dokunmatik kalibrasyon, MEB sertifikasi ve dusuk RAM optimizasyonlari tek bir hafif masaustu kabugunda bulusuyor.",
-      "body": "Ankora Linux'un temel hedefi; okul tahtasi, eski dizustu veya modern is istasyonu fark etmeksizin her cihazda ayni hizli, yalin ve Turkce deneyimi sunmaktir."
-    },
-    {
       "id": "yeni-bilgi-bankasi-ve-vitrin",
       "title": "Web sitesinde Bilgi Bankasi, canli istatistikler ve AyazDE vitrini acildi",
       "date": "2026-12-16",
