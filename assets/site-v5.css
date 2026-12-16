@@ -1,4 +1,4 @@
-/* Ankora Linux 5.0.6 ek bilesen stilleri: Bento istatistik, AyazDE canli vitrin, Bilgi Bankasi, Haberler, Sponsorluk */
+/* Ankora Linux 5.0.6 ek bilesen stilleri: Bento istatistik, AyazDE masaustu vitrini, Bilgi Bankasi, Haberler */
 .bento-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -9,12 +9,12 @@
   border: var(--bw) solid var(--line);
   border-radius: var(--r);
   padding: 24px;
-  box-shadow: var(--shadow), var(--hard-shadow);
+  box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 14px;
-  min-height: 176px;
+  min-height: 172px;
 }
 .bento-wide { grid-column: span 2; }
 .bento-accent {
@@ -39,30 +39,15 @@
   justify-content: space-between;
   gap: 12px;
 }
-.bento-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: var(--r-pill);
-  border: 1px solid var(--line);
-  background: var(--paper);
-  color: var(--accent);
+.bento-tag {
   font-family: var(--fm);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 500;
+  color: var(--ink-3);
+  letter-spacing: 0.02em;
 }
-.bento-accent .bento-badge {
-  background: var(--accent-cover);
-  border-color: var(--accent-ink);
-  color: var(--accent-ink);
-}
-.bento-dark .bento-badge {
-  background: var(--footer-bg);
-  border-color: var(--footer-btn-line);
-  color: var(--footer-ink);
-}
+.bento-accent .bento-tag { color: var(--accent-ink); opacity: 0.85; }
+.bento-dark .bento-tag { color: var(--footer-muted); }
 .bento-num {
   font-family: var(--fd);
   font-size: clamp(28px, 3vw, 38px);
@@ -76,66 +61,262 @@
 .bento-link:hover { text-decoration: underline; }
 .bento-note { margin-top: 14px; font-size: 13px; color: var(--ink-3); }
 
-.ayaz-sim {
-  border: var(--bw) solid var(--line-strong);
-  border-radius: var(--r);
-  overflow: hidden;
-  background: var(--bg);
-  box-shadow: var(--shadow), var(--hard-shadow);
-  margin-top: 24px;
+/* ==========================================================================
+   AyazDE Gercek Masaustu Vitrini (4 Yuz: Bostan, Bakir, Civata, Arduvaz)
+   ========================================================================== */
+.ayaz-sim-wrap {
+  margin-top: 28px;
 }
-.ayaz-sim-bar {
+.ayaz-sim-toolbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 10px 16px;
-  background: var(--panel);
-  border-bottom: var(--bw) solid var(--line);
-  font-size: 13px;
-  color: var(--ink-2);
   flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.ayaz-sim-toolbar-title {
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.ayaz-sim-toolbar-title strong {
+  color: var(--ink);
+}
+
+.ayaz-sim {
+  --sim-wall: #dde4cf;
+  --sim-bar-bg: rgba(239, 242, 228, 0.96);
+  --sim-bar-line: rgba(35, 48, 28, 0.14);
+  --sim-bar-ink: #23301c;
+  --sim-win-bg: #f8f7ef;
+  --sim-win-head: #eef1e2;
+  --sim-win-line: rgba(35, 48, 28, 0.24);
+  --sim-win-shadow: 0 12px 28px rgba(35, 48, 28, 0.16);
+  --sim-win-bw: 1px;
+  --sim-win-radius: 8px;
+  --sim-surface: #eef1e2;
+  --sim-ink: #23301c;
+  --sim-ink-2: #526148;
+  --sim-accent: #3b7230;
+  --sim-accent-ink: #ffffff;
+  --sim-dock-bg: rgba(248, 247, 239, 0.92);
+  --sim-dock-line: rgba(35, 48, 28, 0.2);
+
+  position: relative;
+  border: var(--bw) solid var(--line-strong);
+  border-radius: var(--r);
+  overflow: hidden;
+  background: var(--sim-wall);
+  color: var(--sim-ink);
+  font-family: var(--fb);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  min-height: 410px;
+}
+
+.ayaz-sim[data-sim-face="bakir"] {
+  --sim-wall: #26201e;
+  --sim-bar-bg: #141519;
+  --sim-bar-line: rgba(234, 229, 219, 0.14);
+  --sim-bar-ink: #eae5db;
+  --sim-win-bg: #1b1d22;
+  --sim-win-head: #141519;
+  --sim-win-line: rgba(234, 229, 219, 0.18);
+  --sim-win-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+  --sim-win-bw: 1px;
+  --sim-win-radius: 6px;
+  --sim-surface: #23262d;
+  --sim-ink: #eae5db;
+  --sim-ink-2: #a39d92;
+  --sim-accent: #d1794f;
+  --sim-accent-ink: #141519;
+  --sim-dock-bg: rgba(20, 21, 25, 0.94);
+  --sim-dock-line: rgba(234, 229, 219, 0.18);
+}
+
+.ayaz-sim[data-sim-face="civata"] {
+  --sim-wall: #f6f5ef;
+  --sim-bar-bg: #fcfcf9;
+  --sim-bar-line: #14120a;
+  --sim-bar-ink: #14120a;
+  --sim-win-bg: #fcfcf9;
+  --sim-win-head: #ecebe3;
+  --sim-win-line: #14120a;
+  --sim-win-shadow: 3px 3px 0 #14120a;
+  --sim-win-bw: 2px;
+  --sim-win-radius: 4px;
+  --sim-surface: #ecebe3;
+  --sim-ink: #14120a;
+  --sim-ink-2: #4b473b;
+  --sim-accent: #1d4ed8;
+  --sim-accent-ink: #fcfcf9;
+  --sim-dock-bg: #fcfcf9;
+  --sim-dock-line: #14120a;
+}
+
+.ayaz-sim[data-sim-face="arduvaz"] {
+  --sim-wall: #111316;
+  --sim-bar-bg: #1a1d21;
+  --sim-bar-line: rgba(255, 255, 255, 0.12);
+  --sim-bar-ink: #ececef;
+  --sim-win-bg: #15171a;
+  --sim-win-head: #1a1d21;
+  --sim-win-line: rgba(255, 255, 255, 0.14);
+  --sim-win-shadow: 0 14px 30px rgba(0, 0, 0, 0.48);
+  --sim-win-bw: 1px;
+  --sim-win-radius: 8px;
+  --sim-surface: #22252b;
+  --sim-ink: #ececef;
+  --sim-ink-2: #a1a6b0;
+  --sim-accent: #cc5d35;
+  --sim-accent-ink: #ffffff;
+  --sim-dock-bg: #1a1d21;
+  --sim-dock-line: rgba(255, 255, 255, 0.12);
+}
+
+/* Ust Barlar */
+.ayaz-sim-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 14px;
+  min-height: 32px;
+  background: var(--sim-bar-bg);
+  border-bottom: var(--sim-win-bw) solid var(--sim-bar-line);
+  color: var(--sim-bar-ink);
+  font-size: 12px;
+}
+.ayaz-sim-top-left,
+.ayaz-sim-top-center,
+.ayaz-sim-top-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ayaz-sim-ws {
+  display: inline-flex;
+  gap: 4px;
+}
+.ayaz-sim-ws span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid var(--sim-bar-line);
+  font-family: var(--fm);
+  font-size: 11px;
+}
+.ayaz-sim-ws span.is-active {
+  background: var(--sim-accent);
+  border-color: var(--sim-accent);
+  color: var(--sim-accent-ink);
+}
+
+/* Civata: 3 ayrik yuzen Waybar modulu */
+.ayaz-sim[data-sim-face="civata"] .ayaz-sim-topbar {
+  background: transparent;
+  border-bottom: 0;
+  padding: 10px 14px 4px;
+}
+.ayaz-sim[data-sim-face="civata"] .ayaz-sim-top-left,
+.ayaz-sim[data-sim-face="civata"] .ayaz-sim-top-center,
+.ayaz-sim[data-sim-face="civata"] .ayaz-sim-top-right {
+  background: var(--sim-bar-bg);
+  border: 2px solid #14120a;
+  box-shadow: 2px 2px 0 #14120a;
+  border-radius: 4px;
+  padding: 4px 10px;
+}
+
+/* Arduvaz: Ustte Dinamik Ada kapsulu */
+.ayaz-sim[data-sim-face="arduvaz"] .ayaz-sim-topbar {
+  background: transparent;
+  border-bottom: 0;
+  justify-content: center;
+  padding: 10px 14px 0;
+}
+.ayaz-sim[data-sim-face="arduvaz"] .ayaz-sim-top-left,
+.ayaz-sim[data-sim-face="arduvaz"] .ayaz-sim-top-right {
+  display: none;
 }
 .ayaz-sim-island {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 4px 14px;
-  border-radius: var(--r-pill);
-  background: var(--footer-bg);
-  color: var(--footer-ink);
+  padding: 5px 16px;
+  border-radius: 999px;
+  background: #1a1d21;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ececef;
   font-family: var(--fm);
-  font-size: 12px;
+  font-size: 11.5px;
 }
-.ayaz-sim-stage {
-  padding: 20px;
-  min-height: 280px;
+.ayaz-sim:not([data-sim-face="arduvaz"]) .ayaz-sim-island {
+  display: none;
+}
+
+/* Masaustu Alani: Sol Kısayollar + Aktif Pencere */
+.ayaz-sim-desktop {
+  flex: 1;
+  padding: 16px;
   display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
+  grid-template-columns: 120px minmax(0, 1fr);
   gap: 16px;
-  background: var(--bg);
+  align-items: start;
 }
-.ayaz-sim-side { display: flex; flex-direction: column; gap: 8px; }
-.ayaz-sim-app {
-  text-align: left;
-  padding: 10px 12px;
-  border-radius: var(--r-s);
-  border: var(--bw) solid var(--line);
-  background: var(--surface);
-  color: var(--ink);
-  font-size: 14px;
+.ayaz-sim-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ayaz-sim-dicon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 6px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--sim-ink);
+  font-size: 11.5px;
   font-weight: 500;
+  text-align: center;
   cursor: pointer;
 }
-.ayaz-sim-app[aria-pressed="true"] {
-  background: var(--accent-btn);
-  border-color: var(--accent-btn);
-  color: var(--accent-ink);
+.ayaz-sim-dicon:hover {
+  background: rgba(127, 127, 127, 0.14);
 }
+.ayaz-sim-dicon[aria-pressed="true"] {
+  background: var(--sim-surface);
+  border-color: var(--sim-accent);
+}
+.ayaz-sim-dicon-glyph {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: var(--sim-win-bg);
+  border: var(--sim-win-bw) solid var(--sim-win-line);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--fm);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--sim-accent);
+}
+
+/* Gercek AyazDE Penceresi */
 .ayaz-sim-win {
-  background: var(--surface);
-  border: var(--bw) solid var(--line);
-  border-radius: var(--r-s);
+  background: var(--sim-win-bg);
+  border: var(--sim-win-bw) solid var(--sim-win-line);
+  border-radius: var(--sim-win-radius);
+  box-shadow: var(--sim-win-shadow);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -144,42 +325,138 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 14px;
-  background: var(--panel);
-  border-bottom: var(--bw) solid var(--line);
-  font-size: 13px;
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--sim-win-head);
+  border-bottom: var(--sim-win-bw) solid var(--sim-win-line);
+  font-size: 12.5px;
   font-weight: 600;
-  color: var(--ink);
+  color: var(--sim-ink);
 }
-.ayaz-sim-wbody { padding: 16px; font-size: 14px; color: var(--ink-2); display: flex; flex-direction: column; gap: 10px; }
-.ayaz-sim-wbody h3 { font-size: 16px; color: var(--ink); margin: 0; }
-.ayaz-sim-list {
-  list-style: none;
-  padding: 0;
+.ayaz-sim-wctrls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--fm);
+  font-size: 11px;
+  color: var(--sim-ink-2);
+}
+.ayaz-sim-wctrls span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  border: 1px solid var(--sim-win-line);
+}
+.ayaz-sim-wbody {
+  padding: 16px;
+  font-size: 13.5px;
+  color: var(--sim-ink-2);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.ayaz-sim-wbody h3 {
+  font-size: 16px;
+  color: var(--sim-ink);
   margin: 0;
+}
+.ayaz-sim-wbody p {
+  margin: 0;
+  line-height: 1.5;
+}
+.ayaz-sim-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
 }
-.ayaz-sim-list li {
-  padding: 8px 10px;
-  border: 1px solid var(--line);
-  border-radius: var(--r-s);
-  background: var(--paper);
-  color: var(--ink);
+.ayaz-sim-item {
+  padding: 10px 12px;
+  border: 1px solid var(--sim-win-line);
+  border-radius: 6px;
+  background: var(--sim-surface);
+  color: var(--sim-ink);
+  font-size: 12.5px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.ayaz-sim-item strong {
+  color: var(--sim-ink);
   font-size: 13px;
 }
-.ayaz-sim-dock {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 10px 16px;
-  background: var(--panel);
-  border-top: var(--bw) solid var(--line);
-  flex-wrap: wrap;
+.ayaz-sim-item span {
+  color: var(--sim-ink-2);
+  font-size: 12px;
+}
+.ayaz-sim-pill {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--sim-accent);
+  color: var(--sim-accent-ink);
+  font-size: 11px;
+  font-weight: 600;
 }
 
+/* Alt Dock / Taskbar */
+.ayaz-sim-bottom {
+  padding: 0 14px 12px;
+  display: flex;
+  justify-content: center;
+}
+.ayaz-sim-dock {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: var(--sim-dock-bg);
+  border: var(--sim-win-bw) solid var(--sim-dock-line);
+  flex-wrap: wrap;
+}
+.ayaz-sim-dock-btn {
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--sim-ink);
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.ayaz-sim-dock-btn:hover {
+  background: rgba(127, 127, 127, 0.14);
+}
+.ayaz-sim-dock-btn[aria-pressed="true"] {
+  background: var(--sim-accent);
+  color: var(--sim-accent-ink);
+}
+
+/* Civata'da alt dock yoktur */
+.ayaz-sim[data-sim-face="civata"] .ayaz-sim-bottom {
+  display: none;
+}
+
+/* Arduvaz'da tam genislik gorev cubugu */
+.ayaz-sim[data-sim-face="arduvaz"] .ayaz-sim-bottom {
+  padding: 0;
+}
+.ayaz-sim[data-sim-face="arduvaz"] .ayaz-sim-dock {
+  width: 100%;
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0;
+  justify-content: flex-start;
+  padding: 6px 12px;
+}
+
+/* Haberler, Bilgi Bankasi, Tarihce */
 .news-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
 .news-card {
   background: var(--surface);
@@ -189,7 +466,7 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
-  box-shadow: var(--shadow), var(--hard-shadow);
+  box-shadow: var(--shadow);
 }
 .news-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-family: var(--fm); font-size: 12px; color: var(--ink-3); }
 .news-tag { display: inline-block; padding: 2px 8px; border-radius: var(--r-pill); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
@@ -208,9 +485,10 @@
   .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
-  .ayaz-sim-stage { grid-template-columns: minmax(0, 1fr); }
+  .ayaz-sim-desktop { grid-template-columns: minmax(0, 1fr); }
+  .ayaz-sim-icons { flex-direction: row; flex-wrap: wrap; }
 }
 @media (max-width: 560px) {
-  .bento-stats, .news-grid, .ayaz-sim-list { grid-template-columns: minmax(0, 1fr); }
+  .bento-stats, .news-grid, .ayaz-sim-grid { grid-template-columns: minmax(0, 1fr); }
   .bento-wide { grid-column: span 1; }
 }
