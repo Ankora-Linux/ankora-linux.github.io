@@ -1,38 +1,45 @@
-# Ankora Linux 5.0
+# Ankora Linux 5.0.6
 
-> Ankora Linux 5.0; Devuan 6.0 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde çalışan,
+> Ankora Linux 5.0.6; Devuan 6.0 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde çalışan,
 > ücretsiz ve Türkçe bir masaüstü dağıtımıdır. Tauri 2.0 / Rust tabanlı AyazDE 5.0 masaüstü
 > ortamıyla gelir ve GPL-3.0 lisanslıdır.
+> Vizyon: Modern bilgisayarlar, eski donanımlar ve okullardaki akıllı tahtaların tek ve aynı
+> hafif, hızlı, modern işletim sistemini kullanması.
 > Depo: https://github.com/Ankora-Linux/Ankora
 > Sürümler: https://github.com/Ankora-Linux/Ankora/releases
+> Güncel ISO: https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.6/ankora-linux-5.0.6-ayaz-amd64.iso
 > Forum: https://ankalab.flarum.cloud
-> Güvenlik: linuxankora@gmail.com
+> Güvenlik ve Sponsorluk: linuxankora@gmail.com
 > Diller: TR, EN, DE, ES, RU
 > Yüzler: Bostan (varsayılan), Bakır, Cıvata, Arduvaz (ve korunan 4.7 Klasik).
 
 ## Temel Bileşenler
 
-20 yerleşik pencere, 559 paketli yazılım mağazası (FAZ 1/2/3 eta-touchdrv, MEB sertifikası,
-CUPS/SANE dahil), 24 sistem teması, ZRAM (zstd/lz4) bellek sıkıştırma, ~750 MB canlı sistem
-boşta bellek hedefi, yerel Ollama ve bulut uçlu beyaz liste denetimli Ankora AI (33 sabit komut,
-26 yardımcı araç, 18 ajan eylemi, 148 Tauri IPC komutu).
+20+ yerleşik pencere, 561+ paketli yazılım mağazası (FAZ 1/2/3 eta-touchdrv, Fatih Kalem 2,
+MEB sertifikası, Pardus araçları, OpenBot, OpenCode, WebApp ve Oyun uyumluluğu, CUPS/SANE dahil),
+4 çekirdek masaüstü yüzü, ZRAM (zstd/lz4) bellek sıkıştırma, ~750 MB canlı sistem boşta bellek
+hedefi, yerel Ollama ve bulut uçlu beyaz liste denetimli Ankora AI (33 sabit komut, 26 yardımcı
+araç, 18 ajan eylemi, 148 Tauri IPC komutu).
 
 ## Sayfalar (Türkçe)
 
-- [Ankora Linux 5.0: Sakin, systemd’siz Türkçe masaüstü](https://ankora-linux.github.io/)
-- [Özellikler: Ankora Linux 5.0](https://ankora-linux.github.io/ozellikler.html)
-- [İndir ve kur: Ankora Linux 5.0](https://ankora-linux.github.io/kurulum.html)
-- [Güvenlik: Ankora Linux 5.0](https://ankora-linux.github.io/guvenlik.html)
-- [Sürümler: Ankora Linux 5.0](https://ankora-linux.github.io/surum-gecmisi.html)
-- [Sık sorulan sorular: Ankora Linux 5.0](https://ankora-linux.github.io/sss.html)
+- [Ankora Linux 5.0.6: Sakin, systemd’siz Türkçe masaüstü](https://ankora-linux.github.io/)
+- [Özellikler ve Canlı Mağaza Kataloğu: Ankora Linux 5.0.6](https://ankora-linux.github.io/ozellikler.html)
+- [İndir ve kur: Ankora Linux 5.0.6](https://ankora-linux.github.io/kurulum.html)
+- [Bilgi Bankası: Kurulum, Windows’tan Geçiş, Okul ve Sorun Giderme](https://ankora-linux.github.io/bilgi-bankasi.html)
+- [Haberler ve Duyurular: Ankora Linux](https://ankora-linux.github.io/haberler.html)
+- [Tarihçe, Vizyon ve Sponsorluk: Ankora Linux](https://ankora-linux.github.io/hakkimizda.html)
+- [Güvenlik: Ankora Linux 5.0.6](https://ankora-linux.github.io/guvenlik.html)
+- [Sürümler: Ankora Linux 5.0.6](https://ankora-linux.github.io/surum-gecmisi.html)
+- [Sık sorulan sorular: Ankora Linux 5.0.6](https://ankora-linux.github.io/sss.html)
 - [İletişim: Ankora Linux](https://ankora-linux.github.io/iletisim.html)
 
 ## Pages (English)
 
-- [Ankora Linux 5.0: Calm, systemd-free Turkish desktop](https://ankora-linux.github.io/en/)
-- [Features: Ankora Linux 5.0](https://ankora-linux.github.io/en/features.html)
-- [Download and install: Ankora Linux 5.0](https://ankora-linux.github.io/en/install.html)
-- [Security: Ankora Linux 5.0](https://ankora-linux.github.io/en/security.html)
-- [Releases: Ankora Linux 5.0](https://ankora-linux.github.io/en/changelog.html)
-- [Frequently asked questions: Ankora Linux 5.0](https://ankora-linux.github.io/en/faq.html)
+- [Ankora Linux 5.0.6: Calm, systemd-free Turkish desktop](https://ankora-linux.github.io/en/)
+- [Features: Ankora Linux 5.0.6](https://ankora-linux.github.io/en/features.html)
+- [Download and install: Ankora Linux 5.0.6](https://ankora-linux.github.io/en/install.html)
+- [Security: Ankora Linux 5.0.6](https://ankora-linux.github.io/en/security.html)
+- [Releases: Ankora Linux 5.0.6](https://ankora-linux.github.io/en/changelog.html)
+- [Frequently asked questions: Ankora Linux 5.0.6](https://ankora-linux.github.io/en/faq.html)
 - [Contact: Ankora Linux](https://ankora-linux.github.io/en/contact.html)

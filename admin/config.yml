@@ -1,0 +1,30 @@
+backend:
+  name: github
+  repo: Ankora-Linux/ankora-linux.github.io
+  branch: main
+
+media_folder: "assets/img"
+public_folder: "/assets/img"
+
+collections:
+  - name: "news_data"
+    label: "Haberler ve Duyurular"
+    files:
+      - label: "Haber Listesi"
+        name: "news"
+        file: "data/news.json"
+        fields:
+          - label: "Haberler"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Kisa Ad (slug)", name: "id", widget: "string" }
+              - { label: "Baslik", name: "title", widget: "string" }
+              - { label: "Tarih", name: "date", widget: "string" }
+              - label: "Kategori"
+                name: "category"
+                widget: "select"
+                options: ["Surum", "Duyuru", "Topluluk", "Guvenlik"]
+              - { label: "Yazar", name: "author", widget: "string", default: "Ankora Linux Ekibi" }
+              - { label: "Ozet", name: "summary", widget: "text" }
+              - { label: "Icerik", name: "body", widget: "text" }

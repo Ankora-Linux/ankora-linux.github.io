@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="tr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilgi Bankası: Ankora Linux 5.0.6</title>
+<meta name="description" content="Ankora Linux 5.0.6 Bilgi Bankası: Windows'tan geçiş rehberi, USB kurulum adımları, okul ve akıllı tahta kurulumu ve adım adım sorun giderme.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Ankora Linux Projesi">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#eef1e2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://ankora-linux.github.io/bilgi-bankasi.html">
+<script>(function(){var r=document.documentElement;function g(k){var v=null;try{v=localStorage.getItem(k)}catch(e){}if(!v){var m=(document.cookie||'').match(new RegExp('(?:^|; )'+k+'=([^;]*)'));if(m){try{v=decodeURIComponent(m[1])}catch(e){v=m[1]}}}return v}var t=g('ankora-theme')||'bostan';if(t==='light')t='bostan';if(t==='dark')t='bakir';if(['bostan','bakir','civata','arduvaz','auto'].indexOf(t)<0)t='bostan';r.dataset.themePref=t;r.dataset.theme=(t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'bakir':'bostan'):t);})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site-v5.css">
+<script>document.documentElement.classList.remove('no-js');</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ankora Linux">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Bilgi Bankası: Ankora Linux 5.0.6">
+<meta property="og:description" content="Windows'tan geçiş, USB kurulum, okul akıllı tahtası ve sorun giderme rehberleri.">
+<meta property="og:url" content="https://ankora-linux.github.io/bilgi-bankasi.html">
+<meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://ankora-linux.github.io/"},{"@type":"ListItem","position":2,"name":"Bilgi Bankası","item":"https://ankora-linux.github.io/bilgi-bankasi.html"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html"><img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux"><span>Ankora Linux</span></a>
+    <nav class="nav" aria-label="Ana gezinme"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li><li><a href="iletisim.html">İletişim</a></li></ul></nav>
+    <a class="btn btn-1 head-cta" href="kurulum.html">İndir</a>
+    <details class="langmenu"><summary aria-label="Dil" title="Dil"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-globe"></use></svg><span>TR</span></summary><ul class="menu"><li><a href="index.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li><li><a href="en/index.html" hreflang="en" lang="en">English</a></li><li><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="es/index.html" hreflang="es" lang="es">Español</a></li><li><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+    <div class="tools"><button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Yüz / Tema" title="Yüz / Tema"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg><span data-theme-label>Bostan</span></button><div class="tpanel" id="theme-panel" hidden><h4>Site ve Masaüstü Yüzü</h4><div class="trow"><button class="tset" type="button" data-set-theme="bostan" aria-pressed="false">Bostan</button><button class="tset" type="button" data-set-theme="bakir" aria-pressed="false">Bakır</button><button class="tset" type="button" data-set-theme="civata" aria-pressed="false">Cıvata</button><button class="tset" type="button" data-set-theme="arduvaz" aria-pressed="false">Arduvaz</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="false">Sistem</button></div></div></div>
+    <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="menu-sheet" aria-label="Menüyü aç"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg></button>
+  </div>
+  <div class="sheet" id="menu-sheet"><nav class="wrap" aria-label="Ana gezinme (mobil)"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="kurulum.html">İndir</a></li></ul></nav></div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <div class="page-top">
+      <h1>Ankora Linux Bilgi Bankası</h1>
+      <p class="lede">Windows'tan geçiş, USB kurulumu, okul akıllı tahtaları ve günlük sorun giderme adımları tek yerde, sade Türkçe ile.</p>
+      <div class="chip-row" style="margin-top:24px" role="group" aria-label="Bilgi Bankası kategorileri">
+        <button type="button" class="chip" data-kb-tab="all" aria-pressed="true">Tümü</button>
+        <button type="button" class="chip" data-kb-tab="windows" aria-pressed="false">Windows'tan Geçiş</button>
+        <button type="button" class="chip" data-kb-tab="kurulum" aria-pressed="false">Kurulum ve USB</button>
+        <button type="button" class="chip" data-kb-tab="okul" aria-pressed="false">Okul ve Akıllı Tahta</button>
+        <button type="button" class="chip" data-kb-tab="sorun" aria-pressed="false">Sorun Giderme</button>
+      </div>
+    </div>
+  </div>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="sr-only">Rehber Kartları</h2>
+      <article class="kb-card" data-kb-cat="windows" id="windows-gecis">
+        <h3>Windows'tan Ankora Linux'a 5 Dakikada Geçiş</h3>
+        <p>İlk gün yabancılık çekmemek için sık kullanılan Windows kavramlarının Ankora Linux karşılıkları:</p>
+        <div class="cmp-wrap"><table class="cmp"><thead><tr><th scope="col">Windows'ta Alıştığınız</th><th scope="col">Ankora Linux Karşılığı</th></tr></thead><tbody>
+          <tr><td>Başlat Menüsü</td><td>Uygulama Menüsü (Alt görev çubuğu veya Super tuşu)</td></tr>
+          <tr><td>Denetim Masası / Ayarlar</td><td>Sistem Ayarları (Yüz, tema, güç, donanım, ağ)</td></tr>
+          <tr><td>C:\Kullanıcılar\Adınız</td><td>/home/adiniz (Dosyalar uygulamasında Ev klasörü)</td></tr>
+          <tr><td>.exe kurulum dosyaları</td><td>Yazılım Mağazası (561+ paket), WebApp veya Oyun/Uyumluluk sekmesi</td></tr>
+          <tr><td>Microsoft Store</td><td>Ankora Yazılım Merkezi (APT, Flathub, Pardus ve Resmî kaynaklar)</td></tr>
+        </tbody></table></div>
+      </article>
+      <article class="kb-card" data-kb-cat="kurulum" id="usb-hazirlama">
+        <h3>ISO İndirme, Doğrulama ve USB Bellek Hazırlama</h3>
+        <p>Kuruluma başlamadan önce en az 8 GB boyutunda bir USB bellek hazırlayın ve indirdiğiniz ISO dosyasının bütünlüğünü kontrol edin.</p>
+        <ul class="checklist">
+          <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Windows'ta Rufus kullanıyorsanız yazdırma kipini <strong>DD Yansıması</strong> seçin; alternatif olarak Balena Etcher kullanabilirsiniz.</span></li>
+          <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Linux sistemde <strong>Pardus Disk Kalıbı Yazıcı</strong> veya <code>dd</code> komutuyla doğrudan yazdırabilirsiniz.</span></li>
+          <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>BIOS/UEFI menüsünde USB açılmıyorsa <strong>Secure Boot</strong> seçeneğini geçici olarak kapatın.</span></li>
+        </ul>
+      </article>
+      <article class="kb-card" data-kb-cat="okul" id="okul-tahta">
+        <h3>Okul ve Etkileşimli Tahta (FAZ 1 / 2 / 3) Kurulumu</h3>
+        <p>Öğretmenlerin ve okul bilişim sorumlularının tek başına kurabilmesi için özet adımlar:</p>
+        <ul class="checklist">
+          <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span><strong>Dokunmatik ve kalibrasyon:</strong> Yazılım Mağazası'ndan <code>eta-touchdrv</code> sürücüsünü kurun; FAZ-1 tahtalarda kalibrasyon aracını Başlat Menüsü veya Dinamik Ada üzerinden açıp 4 köşeye dokunun.</span></li>
+          <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span><strong>Fatih Kalem 2:</strong> Mağaza'daki Eğitim kategorisinden tek tıkla kurulur ve ders anlatımında ekran üstü çizim sağlar.</span></li>
+          <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span><strong>MEB Sertifikası:</strong> Okul internetinde tarayıcı sertifika hatasını çözmek için Mağaza'dan <code>meb-cert</code> eylemini çalıştırın; sistem ve tarayıcı depolarına otomatik işlenir.</span></li>
+        </ul>
+      </article>
+      <article class="kb-card" data-kb-cat="sorun" id="sorun-giderme">
+        <h3>Bir Şey Ters Gitti: Hızlı Sorun Giderme</h3>
+        <p>Forumda yanıt beklemeden en sık karşılaşılan dört durumu kendi başınıza çözebilirsiniz:</p>
+        <div class="cmp-wrap"><table class="cmp"><thead><tr><th scope="col">Belirti</th><th scope="col">Çözüm Adımı</th></tr></thead><tbody>
+          <tr><td>Açılışta siyah ekran</td><td>GRUB menüsünde <code>e</code> tuşuna basın, <code>linux</code> satırına <code>nomodeset</code> ekleyip <code>F10</code> ile başlatın.</td></tr>
+          <tr><td>Wi-Fi veya ses yok</td><td>Sistem Ayarları &gt; Donanım &amp; Sürücü bölümünden eksik firmware/sürücü taramasını çalıştırın.</td></tr>
+          <tr><td>Uygulama veya masaüstü açılmıyor</td><td>Uçbirimde <code>/usr/local/bin/ankora-doctor</code> çalıştırın ve <code>/tmp/ayaz.log</code> dosyasını inceleyin.</td></tr>
+          <tr><td>Güncelleme sonrası hata</td><td>4.7.x / 5.0.x sürümlerinde Ayaz Güncelleyici'nin geri alma seçeneğini kullanın; 4.6.x için temiz ISO kurulumu gerekir.</td></tr>
+        </tbody></table></div>
+      </article>
+      <div class="btn-row" style="margin-top:24px"><a class="btn btn-1" href="kurulum.html">Ankora 5.0.6 İndir</a><a class="btn btn-2" href="sss.html">Sık Sorulan Sorular</a><a class="btn btn-2" href="https://ankalab.flarum.cloud" rel="noopener">Ankora Lab Forumu</a></div>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="wrap"><div class="foot-cols"><div class="foot-about"><a class="brand" href="index.html"><img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux"><span>Ankora Linux</span></a><p>Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0 masaüstü ile gelen Türkçe dağıtım.</p></div><div><h2>Dağıtım</h2><ul><li><a href="ozellikler.html">Özellikler</a></li><li><a href="kurulum.html">İndir</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li></ul></div><div><h2>Yardım ve Topluluk</h2><ul><li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="hakkimizda.html">Vizyon ve Sponsorluk</a></li><li><a href="sss.html">SSS</a></li><li><a href="iletisim.html">İletişim</a></li></ul></div><div><h2>Kaynak</h2><ul><li><a href="https://github.com/Ankora-Linux/Ankora" rel="noopener">GitHub deposu</a></li><li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener">Sürümler</a></li><li><a href="https://ankalab.flarum.cloud" rel="noopener">Ankora Lab Forum</a></li></ul></div></div><div class="foot-bar"><span>Ankora Linux 5.0.6 (GPL-3.0)</span><span><a href="sitemap.xml">Site haritası</a></span></div></div></footer>
+<script src="assets/site.js" defer></script>
+<script src="assets/site-v5.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+media:
+  input: assets/img
+  output: assets/img
+
+content:
+  - name: news
+    label: Haberler ve Duyurular
+    type: file
+    path: data/news.json
+    format: json
+    fields:
+      - name: items
+        label: Haber Kayitlari
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Kisa Ad (slug)
+            type: string
+            required: true
+          - name: title
+            label: Baslik
+            type: string
+            required: true
+          - name: date
+            label: Tarih (YYYY-AA-GG)
+            type: string
+            required: true
+          - name: category
+            label: Kategori
+            type: select
+            options:
+              values:
+                - Surum
+                - Duyuru
+                - Topluluk
+                - Guvenlik
+          - name: author
+            label: Yazar
+            type: string
+            default: Ankora Linux Ekibi
+          - name: summary
+            label: Kisa Ozet
+            type: text
+            required: true
+          - name: body
+            label: Haber Metni
+            type: text
+            required: true

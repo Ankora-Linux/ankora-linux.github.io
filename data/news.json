@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "ankora-5-0-6-surumu",
+      "title": "Ankora Linux 5.0.6 yayimlandi",
+      "date": "2026-12-13",
+      "category": "Surum",
+      "author": "Ankora Linux Ekibi",
+      "summary": "Devuan 6 Excalibur ve Linux 6.12 LTS tabanli 5.0.6 guncellemesi; AyazDE iyilestirmeleri, 561 dogrulanmis paket ve guncel ISO ile yayinda.",
+      "body": "Ankora Linux 5.0.6 ile birlikte kurulu 4.7.x ve 5.0.x sistemler Ayaz Guncelleyici uzerinden surum ici guncelleme alabilir. Yeni kurulumlar icin dogrudan v5.0.6 ISO dosyasi GitHub Releases uzerinden indirilebilir."
+    },
+    {
+      "id": "okul-ve-akilli-tahta-odagi",
+      "title": "Eski bilgisayarlar, yeni cihazlar ve akilli tahtalar icin tek sistem",
+      "date": "2026-12-14",
+      "category": "Topluluk",
+      "author": "Ankora Linux Ekibi",
+      "summary": "FATIH FAZ 1/2/3 dokunmatik kalibrasyon, MEB sertifikasi ve dusuk RAM optimizasyonlari tek bir hafif masaustu kabugunda bulusuyor.",
+      "body": "Ankora Linux'un temel hedefi; okul tahtasi, eski dizustu veya modern is istasyonu fark etmeksizin her cihazda ayni hizli, yalin ve Turkce deneyimi sunmaktir."
+    },
+    {
+      "id": "yeni-bilgi-bankasi-ve-vitrin",
+      "title": "Web sitesinde Bilgi Bankasi, canli istatistikler ve AyazDE vitrini acildi",
+      "date": "2026-12-16",
+      "category": "Duyuru",
+      "author": "Ankora Linux Ekibi",
+      "summary": "Windows'tan gecis rehberi, sorun giderme adimlari, canli GitHub indirme sayaci ve etkilesimli masaustu onizlemesi siteye eklendi.",
+      "body": "Yeni kullanicilar indirme oncesinde AyazDE yuzlerini tarayicida deneyebilir, Bilgi Bankasi'ndan adim adim kurulum ve sorun giderme rehberlerine ulasabilir."
+    }
+  ]
+}
