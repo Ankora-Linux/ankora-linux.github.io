@@ -3,40 +3,40 @@
 @layer reset, base, layout, parts, motion;
 
 @layer base {
-  /* Modern, sade ve yuksek kontrastli tema */
+  /* Siyah-Beyaz-Mavi, sade ve yuksek kontrastli antislop tema */
   :root {
     color-scheme: light;
 
-    --bg: #f8fafc;
-    --panel: #f1f5f9;
+    --bg: #ffffff;
+    --panel: #f4f6fa;
     --surface: #ffffff;
     --paper: #f8fafc;
-    --ink: #0f172a;
-    --ink-2: #475569;
-    --ink-3: #64748b;
-    --line: #e2e8f0;
-    --line-strong: #cbd5e1;
-    --shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    --ink: #09090b;
+    --ink-2: #3f3f46;
+    --ink-3: #71717a;
+    --line: #e4e4e7;
+    --line-strong: #d4d4d8;
+    --shadow: 0 1px 2px rgba(9, 9, 11, 0.05);
     --hard-shadow: none;
 
-    --accent: #0f766e;
-    --accent-btn: #0f766e;
+    --accent: #2563eb;
+    --accent-btn: #2563eb;
     --accent-ink: #ffffff;
-    --accent-soft: #f0fdfa;
-    --accent-cover: #115e59;
+    --accent-soft: #eff6ff;
+    --accent-cover: #1d4ed8;
 
-    --ok-bg: #ecfdf5;
-    --ok-ink: #065f46;
-    --ok-border: #a7f3d0;
+    --ok-bg: #eff6ff;
+    --ok-ink: #1e40af;
+    --ok-border: #bfdbfe;
     --deny-bg: #fef2f2;
     --deny-ink: #991b1b;
     --deny-border: #fecaca;
 
-    --footer-bg: #0f172a;
-    --footer-ink: #f8fafc;
-    --footer-muted: #94a3b8;
-    --footer-line: rgba(248, 250, 252, 0.14);
-    --footer-btn-line: rgba(248, 250, 252, 0.22);
+    --footer-bg: #050507;
+    --footer-ink: #ffffff;
+    --footer-muted: #a1a1aa;
+    --footer-line: rgba(255, 255, 255, 0.12);
+    --footer-btn-line: rgba(255, 255, 255, 0.22);
 
     --fd: "Onest", ui-sans-serif, system-ui, sans-serif;
     --fb: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
