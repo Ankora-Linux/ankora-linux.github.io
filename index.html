@@ -8,7 +8,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#050507">
 <link rel="canonical" href="https://ankora-linux.github.io/">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/">
@@ -19,8 +19,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=511">
-<link rel="stylesheet" href="assets/site-v5.css?v=511">
+<link rel="stylesheet" href="assets/site.css?v=512">
+<link rel="stylesheet" href="assets/site-v5.css?v=512">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -72,7 +72,7 @@
     <div class="wrap hero-grid">
       <div>
         <p class="hero-meta">Ankora Linux 5.0.7 · Devuan 6 Excalibur · Linux 6.12 LTS</p>
-        <h1>Hızlı, sade ve systemd’siz Türkçe masaüstü.</h1>
+        <h1>Hızlı, sade ve <span class="hero-accent">systemd’siz</span> Türkçe masaüstü.</h1>
         <p class="lede">AyazDE 5.0 ile günlük masaüstü, eski bilgisayarlar ve okul akıllı tahtaları için tasarlanmış açık kaynaklı Linux dağıtımı. Windows’tan geçenler için tanıdık alt panel, grafik uygulama kurucular ve düşük bellek kullanımı tek ISO’da toplanır.</p>
         <div class="hero-actions">
           <a class="btn btn-1" href="kurulum.html">Ankora 5.0.7 İndir</a>
@@ -127,6 +127,7 @@
       <div class="pillars-grid">
         <article class="pillar-card">
           <div>
+            <span class="pillar-num">01</span>
             <h3>Windows’tan Kolay Geçiş</h3>
             <p>Klasik alt görev çubuğu düzeni, grafik `.deb` ve `AppImage` kurucular, Yazılım Merkezi ve adım adım Sistem Rehberi ile terminal zorunluluğu olmadan kullanın.</p>
           </div>
@@ -134,6 +135,7 @@
         </article>
         <article class="pillar-card">
           <div>
+            <span class="pillar-num">02</span>
             <h3>Eski Donanım ve Dizüstü Uyumu</h3>
             <p>SysVinit tabanı, `earlyoom` bellek koruması, 4 GB altında otomatik ZRAM, donanım ekran parlaklığı ve `%80` pil koruma sınırı ile akıcı çalışır.</p>
           </div>
@@ -141,12 +143,64 @@
         </article>
         <article class="pillar-card">
           <div>
+            <span class="pillar-num">03</span>
             <h3>Okul ve Akıllı Tahtalar</h3>
             <p>FATİH FAZ 1/2/3 dokunmatik kalibrasyon aracı, Fatih Kalem 2 ve güncel MEB kök sertifikası kurulumla birlikte hazır gelir.</p>
           </div>
           <a class="pillar-link" href="guvenlik.html">Güvenlik ve sertifikalar &rarr;</a>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="section faces-section" id="yuzler">
+    <div class="wrap">
+      <div class="faces-head">
+        <div class="section-head">
+          <h2>Dört masaüstü yüzü, tek sistem</h2>
+          <p class="lede">AyazDE 5.0 ile çalışma düzeninize göre yüz değiştirin; tüm uygulamalar ve ayarlar korunur.</p>
+        </div>
+        <div class="faces-tabs" role="tablist" aria-label="AyazDE Masaüstü Yüzleri">
+          <button class="face-tab" type="button" role="tab" aria-selected="true"
+            data-face-tab="bostan"
+            data-face-src="assets/img/ayaz-bostan.png"
+            data-face-alt="AyazDE 5.0 Bostan masaüstü görünümü"
+            data-face-title="Bostan"
+            data-face-desc="Açık, yüksek okunaklı keten paleti ve ferah çalışma yüzeyi"
+            data-face-badge="Varsayılan Yüz">Bostan</button>
+          <button class="face-tab" type="button" role="tab" aria-selected="false"
+            data-face-tab="bakir"
+            data-face-src="assets/img/ayaz-bakir.png"
+            data-face-alt="AyazDE 5.0 Bakır masaüstü görünümü"
+            data-face-title="Bakır"
+            data-face-desc="Koyu grafit zemin üzerinde sıcak bakır vurgu ile göz yormayan odak"
+            data-face-badge="Koyu Mod">Bakır</button>
+          <button class="face-tab" type="button" role="tab" aria-selected="false"
+            data-face-tab="civata"
+            data-face-src="assets/img/ayaz-civata.png"
+            data-face-alt="AyazDE 5.0 Cıvata masaüstü görünümü"
+            data-face-title="Cıvata"
+            data-face-desc="Teknik çizim kâğıdı ve net mavi vurguyla mühendislik düzeni"
+            data-face-badge="Teknik Düzen">Cıvata</button>
+          <button class="face-tab" type="button" role="tab" aria-selected="false"
+            data-face-tab="arduvaz"
+            data-face-src="assets/img/ayaz-arduvaz.png"
+            data-face-alt="AyazDE 5.0 Arduvaz masaüstü görünümü"
+            data-face-title="Arduvaz"
+            data-face-desc="Tanıdık alt görev çubuğu ve sade mat koyu masaüstü deneyimi"
+            data-face-badge="Klasik Alt Panel">Arduvaz</button>
+        </div>
+      </div>
+      <figure class="face-stage">
+        <img id="face-stage-img" src="assets/img/ayaz-bostan.png" width="1280" height="800" loading="lazy" alt="AyazDE 5.0 Bostan masaüstü görünümü">
+        <figcaption class="face-stage-cap">
+          <div>
+            <strong id="face-stage-title">Bostan</strong>
+            <span id="face-stage-desc"> · Açık, yüksek okunaklı keten paleti ve ferah çalışma yüzeyi</span>
+          </div>
+          <span class="face-stage-badge" id="face-stage-badge">Varsayılan Yüz</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -264,7 +318,7 @@
     <div class="foot-bar"><span>Ankora Linux 5.0.7 (GPL-3.0)</span><span><a href="sitemap.xml">Site haritası</a></span></div>
   </div>
 </footer>
-<script src="assets/site.js?v=511" defer></script>
-<script src="assets/site-v5.js?v=511" defer></script>
+<script src="assets/site.js?v=512" defer></script>
+<script src="assets/site-v5.js?v=512" defer></script>
 </body>
 </html>
