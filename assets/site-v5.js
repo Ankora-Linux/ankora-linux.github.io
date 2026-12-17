@@ -179,4 +179,28 @@
       })
       .catch(function () {});
   }
+
+  /* AyazDE 4 Yuz Galerisi */
+  var faceTabs = doc.querySelectorAll("[data-face-tab]");
+  var faceImg = doc.getElementById("face-stage-img");
+  var faceTitle = doc.getElementById("face-stage-title");
+  var faceDesc = doc.getElementById("face-stage-desc");
+  var faceBadge = doc.getElementById("face-stage-badge");
+  if (faceTabs.length && faceImg) {
+    faceTabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        faceTabs.forEach(function (t) { t.setAttribute("aria-selected", t === tab ? "true" : "false"); });
+        var src = tab.getAttribute("data-face-src");
+        var alt = tab.getAttribute("data-face-alt");
+        var title = tab.getAttribute("data-face-title");
+        var desc = tab.getAttribute("data-face-desc");
+        var badge = tab.getAttribute("data-face-badge");
+        if (src) faceImg.setAttribute("src", src);
+        if (alt) faceImg.setAttribute("alt", alt);
+        if (faceTitle && title) faceTitle.textContent = title;
+        if (faceDesc && desc) faceDesc.textContent = " · " + desc;
+        if (faceBadge && badge) faceBadge.textContent = badge;
+      });
+    });
+  }
 })();
