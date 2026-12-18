@@ -154,13 +154,13 @@
         <article class="support-card support-card-next">
           <span class="decision-tag">5.1 · in Vorbereitung</span>
           <h3>Nächstes Release: 5.1 · in Vorbereitung</h3>
-          <p>5.1 wurde nicht veröffentlicht. Der Synchronisierungs-PR #41 ist offen und nicht zusammengeführt; das Release-Gate ist geschlossen. Vor Abschluss des Release-Gates gibt es keinen 5.1-Downloadlink.</p>
+          <p>5.1 wurde noch nicht veröffentlicht. Das Tag v5.1.0 existiert und der Release-Build läuft; ISO, .deb und SHA256SUMS sind noch nicht erschienen. Vor Abschluss des Release-Gates gibt es keinen 5.1-Downloadlink.</p>
           <h4>5.1 Release-Gate</h4>
           <ul class="gate-list">
-            <li>Der Synchronisierungs-PR #41 muss geprüft und zusammengeführt werden.</li>
-            <li>Tag v5.1 und Release-Hinweise müssen veröffentlicht sein.</li>
-            <li>ISO, .deb und SHA256SUMS müssen hochgeladen und geprüft sein.</li>
-            <li>Leerlauf-RAM und bekannte Probleme müssen mit Messnachweis aktualisiert sein.</li>
+            <li>Das Tag v5.1.0 existiert; der Release-Build muss abgeschlossen werden.</li>
+            <li>ISO, .deb und SHA256SUMS müssen hochgeladen und geprüft werden.</li>
+            <li>Release-Hinweise müssen veröffentlicht werden.</li>
+            <li>Leerlauf-RAM und bekannte Probleme müssen mit Messnachweis aktualisiert werden.</li>
           </ul>
         </article>
       </div>
@@ -183,7 +183,7 @@
           <tbody>
             <tr><td>5.1 RAM im Leerlauf</td><td><span class="status-pill">Nicht gemessen</span></td><td>5.1 ist nicht veröffentlicht und wurde nicht auf Hardware gemessen.</td></tr>
             <tr><td>5.0.8 RAM im Leerlauf</td><td><span class="status-pill">Kein Messnachweis</span></td><td>~750 MB ist ein Ziel und wird nicht als Messwert dargestellt.</td></tr>
-            <tr><td>5.1 Release-Dateien</td><td><span class="status-pill">Nicht bereit</span></td><td>Tag v5.1, ISO, .deb und SHA256SUMS sind nicht geprüft.</td></tr>
+            <tr><td>5.1 Release-Dateien</td><td><span class="status-pill">Nicht bereit</span></td><td>Tag v5.1.0 existiert; ISO, .deb und SHA256SUMS sind noch nicht veröffentlicht.</td></tr>
             <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 Bytes</span></td><td>Auf GitHub Releases veröffentlicht und geprüft.</td></tr>
             <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 Bytes</span></td><td>Auf GitHub Releases veröffentlicht und geprüft.</td></tr>
           </tbody>
@@ -193,7 +193,7 @@
         <div>
           <h3>Bekannte offene Punkte</h3>
           <ul class="issue-list">
-          <li>Die 5.1-Versionssynchronisierung ist in PR #41 offen und nicht zusammengeführt; Tag v5.1 und Release-Dateien fehlen noch.</li>
+          <li>Die 5.1-Version ist noch nicht veröffentlicht. Das Tag v5.1.0 existiert und der Release-Build läuft; ISO, .deb und SHA256SUMS wurden noch nicht veröffentlicht oder geprüft.</li>
           <li>Für 5.1 sind keine gemessenen Werte zu Leerlauf-RAM, Startzeit oder Spielleistung veröffentlicht.</li>
           <li>In-place-.deb-Upgrades von 4.6.x (Daedalus) auf 5.x werden nicht unterstützt; eine saubere ISO-Installation ist nötig.</li>
           <li>Offizielle .deb-Pakete gelten für 4.7.x und 5.0.x; bei einem Fehler setzt der Updater auf die vorherige Binärdatei zurück.</li>

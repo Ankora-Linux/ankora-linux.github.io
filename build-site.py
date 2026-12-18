@@ -16,6 +16,7 @@ STABLE_TAG = VERSION_DATA["stable_tag"]
 STABLE_DATE = VERSION_DATA["stable_date"]
 STABLE_PUBLISHED = VERSION_DATA["stable_published_at"]
 NEXT = VERSION_DATA["next"]
+NEXT_TAG = VERSION_DATA.get("next_tag", "v" + NEXT)
 NEXT_READY = bool(VERSION_DATA["next_release_ready"])
 NEXT_PR = VERSION_DATA["next_pr"]
 NEXT_PR_STATE = VERSION_DATA.get("next_pr_state", "open")
@@ -536,7 +537,7 @@ VFMT_BASE = {
     "iso_name": ISO_NAME, "iso_bytes": ISO_BYTES, "deb_name": DEB_NAME,
     "deb_bytes": DEB_BYTES, "checksums_name": CHECKSUMS_NAME,
     "iso_sha256": ISO_SHA256, "deb_sha256": DEB_SHA256,
-    "release_url": RELEASE_URL, "pr": NEXT_PR,
+    "release_url": RELEASE_URL, "pr": NEXT_PR, "tag": NEXT_TAG,
 }
 
 

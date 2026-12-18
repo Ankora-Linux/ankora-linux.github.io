@@ -45,7 +45,7 @@ DOCS = {
             "cards": [
                 ("Şimdi deneyin", "Windows’tan geçenler, okul ve atölye bilgisayarları", "Tanıdık alt panel, grafik .deb ve AppImage kurucular, Türkçe arayüz ve 561 paketlik mağaza günlük işe hazır gelir.", "install", "İndir ve ilk 10 dakikaya bak"),
                 ("Önce ölçün", "Eski dizüstü, akıllı tahta veya kısıtlı bellek", "~750 MB yalnızca boşta bellek hedefidir; {stable} için ölçüm sonucu yayınlanmadı. 4 GB altında ZRAM otomatik açılır, canlı USB ile kendi cihazınızda sınayın.", "features", "Donanım ve yüzleri inceleyin"),
-                ("{next}’i bekleyin", "Hemen ardından yeni sürüm mesajı arayanlar", "{next} henüz yayınlanmadı. Önizleme çalışması sürüyor; etiket, ISO, .deb ve SHA256SUMS doğrulanmadan kararlı sürüm olarak duyurulmayacak.", "changelog", "Sürüm kapısını okuyun"),
+                ("{next}’i bekleyin", "Hemen ardından yeni sürüm mesajı arayanlar", "{next} henüz yayınlanmadı. {tag} etiketi oluşturuldu; sürüm derlemesi sürüyor. ISO, .deb ve SHA256SUMS doğrulanmadan kararlı sürüm olarak duyurulmayacak.", "changelog", "Sürüm kapısını okuyun"),
             ],
         },
         "perf": {
@@ -56,13 +56,13 @@ DOCS = {
             "rows": [
                 ("{next} boşta bellek", "Ölçülmedi", "{next} henüz yayınlanmadı ve donanımda ölçülmedi."),
                 ("{stable} boşta bellek", "Ölçüm kaydı yok", "~750 MB hedef; ölçülmüş değer gibi kullanılmaz."),
-                ("{next} sürüm dosyaları", "Hazır değil", "v{next} etiketi, ISO, .deb ve SHA256SUMS doğrulanmadı."),
+                ("{next} sürüm dosyaları", "Hazır değil", "{tag} etiketi var; ISO, .deb ve SHA256SUMS henüz yayınlanmadı."),
                 ("{iso_name}", "{iso_bytes} bayt", "GitHub Releases üzerinde yayınlanmış ve doğrulanmıştır."),
                 ("{deb_name}", "{deb_bytes} bayt", "GitHub Releases üzerinde yayınlanmış ve doğrulanmıştır."),
             ],
             "issues_h": "Bilinen açık noktalar",
             "issues": [
-                "{next} sürüm eşitlemesi PR #{pr} üzerinde açık ve birleştirilmemiş; v{next} etiketi ve sürüm dosyaları henüz yok.",
+                "{next} sürümü henüz yayınlanmadı. {tag} etiketi oluşturuldu; sürüm derlemesi sürüyor, ISO/.deb/SHA256SUMS dosyaları yayınlanıp doğrulanmadı.",
                 "{next} için ölçülmüş boşta bellek, önyükleme süresi veya oyun performansı verisi yayınlanmadı.",
                 "4.6.x (Daedalus) tabanından 5.x’e yerinde .deb yükseltmesi desteklenmez; temiz ISO kurulumu gerekir.",
                 "4.7.x ve 5.0.x için resmi .deb paketi kullanılır; hata halinde güncelleyici önceki ikiliye döner.",
@@ -92,12 +92,12 @@ DOCS = {
             "stable_h": "Kararlı sürüm: {stable}",
             "stable_body": "GitHub Releases üzerinde {published} zamanında yayınlandı. ISO, .deb ve SHA256SUMS aynı sürüm etiketi altında doğrulandı.",
             "upcoming_h": "Sonraki sürüm: {next} · {status}",
-            "upcoming_body": "{next} henüz yayınlanmadı. Sürüm eşitleme PR'ı #{pr} açık ve birleştirilmemiş; yayın kapısı kapalı. Sürüm kapısı tamamlanmadan {next} indirme bağlantısı verilmez.",
+            "upcoming_body": "{next} henüz yayınlanmadı. {tag} etiketi oluşturuldu ve sürüm derlemesi sürüyor; ISO, .deb ve SHA256SUMS henüz yayınlanmadı. Sürüm kapısı tamamlanmadan {next} indirme bağlantısı verilmez.",
             "gate_h": "{next} yayın kapısı",
             "gate_items": [
-                "PR #{pr} sürüm eşitlemesi gözden geçirilip birleştirilmeli.",
-                "v{next} etiketi ve sürüm notları yayınlanmalı.",
+                "{tag} etiketi oluşturuldu; sürüm derlemesinin tamamlanması bekleniyor.",
                 "ISO, .deb ve SHA256SUMS dosyaları yüklenip doğrulanmalı.",
+                "Sürüm notları yayınlanmalı.",
                 "Boşta bellek ve bilinen sorunlar ölçüm kanıtıyla güncellenmeli.",
             ],
             "assets_h": "{stable} doğrulanmış dosyaları",
@@ -156,7 +156,7 @@ DOCS = {
             "cards": [
                 ("Try it now", "Windows switchers, classrooms and workshops", "A familiar bottom panel, graphical .deb and AppImage installers, Turkish-first interface, and a 561-package store ship ready for daily work.", "install", "Download and see the first 10 minutes"),
                 ("Measure first", "Older laptops, smartboards or limited memory", "~750 MB is only an idle memory target; no measured {stable} result is published. ZRAM enables automatically below 4 GB, so test your own device from the live USB.", "features", "Review hardware and faces"),
-                ("Wait for {next}", "Anyone looking for a new release announcement", "{next} has not been released. Preview work continues; it will not be announced as stable before the tag, ISO, .deb and SHA256SUMS are verified.", "changelog", "Read the release gate"),
+                ("Wait for {next}", "Anyone looking for a new release announcement", "{next} has not been released. The {tag} tag exists and the release build is running. It will not be announced as stable until ISO, .deb and SHA256SUMS are verified.", "changelog", "Read the release gate"),
             ],
         },
         "perf": {
@@ -167,13 +167,13 @@ DOCS = {
             "rows": [
                 ("{next} idle memory", "Not measured", "{next} is not released and has not been measured on hardware."),
                 ("{stable} idle memory", "No measurement record", "~750 MB is a target and is not presented as a measured value."),
-                ("{next} release files", "Not ready", "The v{next} tag, ISO, .deb and SHA256SUMS are not verified."),
+                ("{next} release files", "Not ready", "The {tag} tag exists; ISO, .deb and SHA256SUMS are not published yet."),
                 ("{iso_name}", "{iso_bytes} bytes", "Published and verified on GitHub Releases."),
                 ("{deb_name}", "{deb_bytes} bytes", "Published and verified on GitHub Releases."),
             ],
             "issues_h": "Known open points",
             "issues": [
-                "{next} release sync is open and unmerged in PR #{pr}; the v{next} tag and release files do not exist yet.",
+                "{next} is not released yet. The {tag} tag exists and the release build is running; ISO, .deb and SHA256SUMS have not been published or verified.",
                 "No measured idle memory, boot time or gaming performance data is published for {next}.",
                 "In-place .deb upgrades from 4.6.x (Daedalus) to 5.x are not supported; use a clean ISO install.",
                 "Official .deb packages cover 4.7.x and 5.0.x; the updater rolls back to the prior binary on failure.",
@@ -187,7 +187,7 @@ DOCS = {
             "intro": "Ankora Linux is a free, Turkish-first desktop distribution built on Devuan 6 Excalibur with SysVinit and Linux 6.12 LTS. Its AyazDE 5.0 desktop is a Tauri 2.0 and Rust application with four switchable faces, a 561-package software store, classroom tools, and an allowlisted AI assistant.",
             "facts": [
                 "Current stable release: {stable}, published on {published}. The verified ISO is {iso_name} ({iso_bytes} bytes).",
-                "Next release: {next} is {status} and has not passed the release gate. PR #{pr} remains open and unmerged.",
+                "Next release: {next} is {status} and has not passed the release gate. The {tag} tag exists; release assets are still being built and have not been verified.",
                 "Performance: ~750 MB idle memory is a target only. Ankora Linux {stable} and {next} have no published measured idle-memory result.",
                 "Upgrades: 4.7.x and 5.0.x use the official .deb package; 4.6.x requires a clean ISO install.",
                 "Support: the Ankora Lab forum handles usage questions, GitHub Issues tracks reproducible bugs, and security reports go by private email.",
@@ -215,12 +215,12 @@ DOCS = {
             "stable_h": "Stable release: {stable}",
             "stable_body": "Published on GitHub Releases at {published}. The ISO, .deb and SHA256SUMS were verified under the same release tag.",
             "upcoming_h": "Next release: {next} · {status}",
-            "upcoming_body": "{next} is not released. Release sync PR #{pr} is open and unmerged; the release gate is closed. No {next} download link is offered before the release gate completes.",
+            "upcoming_body": "{next} is not released yet. The {tag} tag exists and the release build is running; ISO, .deb and SHA256SUMS are not published yet. No {next} download link is offered before the release gate completes.",
             "gate_h": "{next} release gate",
             "gate_items": [
-                "PR #{pr} release sync must be reviewed and merged.",
-                "The v{next} tag and release notes must be published.",
+                "The {tag} tag exists; the release build must finish.",
                 "ISO, .deb and SHA256SUMS must be uploaded and verified.",
+                "Release notes must be published.",
                 "Idle memory and known issues must be updated with measurement evidence.",
             ],
             "assets_h": "Verified {stable} files",
@@ -279,7 +279,7 @@ DOCS = {
             "cards": [
                 ("Jetzt testen", "Umsteiger von Windows, Schulen und Werkstätten", "Vertraute untere Leiste, grafische .deb- und AppImage-Installer, türkische Oberfläche und ein Store mit 561 Paketen sind für den Alltag vorbereitet.", "install", "Herunterladen und erste 10 Minuten ansehen"),
                 ("Zuerst messen", "Ältere Laptops, Smartboards oder wenig RAM", "~750 MB ist nur ein RAM-Ziel im Leerlauf; für {stable} ist kein Messergebnis veröffentlicht. Unter 4 GB aktiviert sich ZRAM automatisch, testen Sie das Gerät per Live-USB.", "features", "Hardware und Oberflächen prüfen"),
-                ("Auf {next} warten", "Wer eine neue Release-Meldung sucht", "{next} wurde nicht veröffentlicht. Die Vorschauarbeit läuft; eine stabile Meldung folgt erst nach geprüftem Tag, ISO, .deb und SHA256SUMS.", "changelog", "Release-Gate lesen"),
+                ("Auf {next} warten", "Wer eine neue Release-Meldung sucht", "{next} wurde noch nicht veröffentlicht. Das Tag {tag} existiert und der Release-Build läuft. Eine stabile Meldung folgt erst nach geprüfter ISO, .deb und SHA256SUMS.", "changelog", "Release-Gate lesen"),
             ],
         },
         "perf": {
@@ -290,13 +290,13 @@ DOCS = {
             "rows": [
                 ("{next} RAM im Leerlauf", "Nicht gemessen", "{next} ist nicht veröffentlicht und wurde nicht auf Hardware gemessen."),
                 ("{stable} RAM im Leerlauf", "Kein Messnachweis", "~750 MB ist ein Ziel und wird nicht als Messwert dargestellt."),
-                ("{next} Release-Dateien", "Nicht bereit", "Tag v{next}, ISO, .deb und SHA256SUMS sind nicht geprüft."),
+                ("{next} Release-Dateien", "Nicht bereit", "Tag {tag} existiert; ISO, .deb und SHA256SUMS sind noch nicht veröffentlicht."),
                 ("{iso_name}", "{iso_bytes} Bytes", "Auf GitHub Releases veröffentlicht und geprüft."),
                 ("{deb_name}", "{deb_bytes} Bytes", "Auf GitHub Releases veröffentlicht und geprüft."),
             ],
             "issues_h": "Bekannte offene Punkte",
             "issues": [
-                "Die {next}-Versionssynchronisierung ist in PR #{pr} offen und nicht zusammengeführt; Tag v{next} und Release-Dateien fehlen noch.",
+                "Die {next}-Version ist noch nicht veröffentlicht. Das Tag {tag} existiert und der Release-Build läuft; ISO, .deb und SHA256SUMS wurden noch nicht veröffentlicht oder geprüft.",
                 "Für {next} sind keine gemessenen Werte zu Leerlauf-RAM, Startzeit oder Spielleistung veröffentlicht.",
                 "In-place-.deb-Upgrades von 4.6.x (Daedalus) auf 5.x werden nicht unterstützt; eine saubere ISO-Installation ist nötig.",
                 "Offizielle .deb-Pakete gelten für 4.7.x und 5.0.x; bei einem Fehler setzt der Updater auf die vorherige Binärdatei zurück.",
@@ -326,13 +326,13 @@ DOCS = {
             "stable_h": "Stabiles Release: {stable}",
             "stable_body": "Auf GitHub Releases am {published} veröffentlicht. ISO, .deb und SHA256SUMS wurden unter demselben Release-Tag geprüft.",
             "upcoming_h": "Nächstes Release: {next} · {status}",
-            "upcoming_body": "{next} wurde nicht veröffentlicht. Der Synchronisierungs-PR #{pr} ist offen und nicht zusammengeführt; das Release-Gate ist geschlossen. Vor Abschluss des Release-Gates gibt es keinen {next}-Downloadlink.",
+            "upcoming_body": "{next} wurde noch nicht veröffentlicht. Das Tag {tag} existiert und der Release-Build läuft; ISO, .deb und SHA256SUMS sind noch nicht erschienen. Vor Abschluss des Release-Gates gibt es keinen {next}-Downloadlink.",
             "gate_h": "{next} Release-Gate",
             "gate_items": [
-                "Der Synchronisierungs-PR #{pr} muss geprüft und zusammengeführt werden.",
-                "Tag v{next} und Release-Hinweise müssen veröffentlicht sein.",
-                "ISO, .deb und SHA256SUMS müssen hochgeladen und geprüft sein.",
-                "Leerlauf-RAM und bekannte Probleme müssen mit Messnachweis aktualisiert sein.",
+                "Das Tag {tag} existiert; der Release-Build muss abgeschlossen werden.",
+                "ISO, .deb und SHA256SUMS müssen hochgeladen und geprüft werden.",
+                "Release-Hinweise müssen veröffentlicht werden.",
+                "Leerlauf-RAM und bekannte Probleme müssen mit Messnachweis aktualisiert werden.",
             ],
             "assets_h": "Geprüfte Dateien von {stable}",
             "assets": [
@@ -390,7 +390,7 @@ DOCS = {
             "cards": [
                 ("Pruébelo ahora", "Quien llega desde Windows, aulas y talleres", "Panel inferior conocido, instaladores gráficos .deb y AppImage, interfaz en turco y tienda con 561 paquetes listos para el trabajo diario.", "install", "Descargar y ver los primeros 10 minutos"),
                 ("Mida primero", "Portátiles antiguos, pizarras o poca memoria", "~750 MB es solo un objetivo de memoria en reposo; no hay resultado medido de {stable} publicado. ZRAM se activa bajo 4 GB; pruebe su equipo desde el USB en vivo.", "features", "Revisar hardware y estilos"),
-                ("Espere a {next}", "Quien busca el anuncio de una nueva versión", "{next} no se ha publicado. El trabajo de vista previa continúa; no se anunciará como estable hasta verificar etiqueta, ISO, .deb y SHA256SUMS.", "changelog", "Leer el control de publicación"),
+                ("Espere a {next}", "Quien busca el anuncio de una nueva versión", "{next} aún no se ha publicado. La etiqueta {tag} existe y la compilación está en curso. No se anunciará como estable hasta publicar y verificar ISO, .deb y SHA256SUMS.", "changelog", "Leer el control de publicación"),
             ],
         },
         "perf": {
@@ -401,13 +401,13 @@ DOCS = {
             "rows": [
                 ("Memoria en reposo de {next}", "No medida", "{next} no se ha publicado y no se ha medido en hardware."),
                 ("Memoria en reposo de {stable}", "Sin registro de medición", "~750 MB es un objetivo y no se presenta como valor medido."),
-                ("Archivos de {next}", "No listos", "No se verificaron la etiqueta v{next}, ISO, .deb ni SHA256SUMS."),
+                ("Archivos de {next}", "No listos", "La etiqueta {tag} existe; ISO, .deb y SHA256SUMS aún no se publican."),
                 ("{iso_name}", "{iso_bytes} bytes", "Publicado y verificado en GitHub Releases."),
                 ("{deb_name}", "{deb_bytes} bytes", "Publicado y verificado en GitHub Releases."),
             ],
             "issues_h": "Puntos abiertos conocidos",
             "issues": [
-                "La sincronización de versión de {next} sigue abierta y sin fusionar en el PR #{pr}; la etiqueta v{next} y los archivos aún no existen.",
+                "{next} aún no se ha publicado. La etiqueta {tag} existe y la compilación de la versión está en curso; ISO, .deb y SHA256SUMS aún no se han publicado ni verificado.",
                 "No hay datos medidos de memoria en reposo, arranque o juegos para {next}.",
                 "No se admite la actualización .deb en sitio de 4.6.x (Daedalus) a 5.x; se requiere instalación limpia desde ISO.",
                 "Los paquetes .deb oficiales cubren 4.7.x y 5.0.x; si falla, el actualizador vuelve al binario anterior.",
@@ -437,12 +437,12 @@ DOCS = {
             "stable_h": "Versión estable: {stable}",
             "stable_body": "Publicada en GitHub Releases el {published}. La ISO, el .deb y SHA256SUMS se verificaron bajo la misma etiqueta.",
             "upcoming_h": "Próxima versión: {next} · {status}",
-            "upcoming_body": "{next} no se ha publicado. El PR de sincronización #{pr} está abierto y sin fusionar; el control de publicación está cerrado. No se ofrece enlace de descarga de {next} antes de completar el control.",
+            "upcoming_body": "{next} aún no se ha publicado. La etiqueta {tag} existe y la compilación está en curso; ISO, .deb y SHA256SUMS aún no están publicados. No se ofrece enlace de descarga de {next} antes de completar el control.",
             "gate_h": "Control de publicación de {next}",
             "gate_items": [
-                "El PR de sincronización #{pr} debe revisarse y fusionarse.",
-                "Deben publicarse la etiqueta v{next} y las notas de versión.",
+                "La etiqueta {tag} existe; la compilación debe finalizar.",
                 "Deben subirse y verificarse la ISO, el .deb y SHA256SUMS.",
+                "Deben publicarse las notas de versión.",
                 "La memoria en reposo y los problemas conocidos deben actualizarse con evidencia de medición.",
             ],
             "assets_h": "Archivos verificados de {stable}",
@@ -501,7 +501,7 @@ DOCS = {
             "cards": [
                 ("Попробовать сейчас", "Переход с Windows, школы и мастерские", "Знакомая нижняя панель, графические установщики .deb и AppImage, турецкий интерфейс и магазин из 561 пакета готовы к ежедневной работе.", "install", "Скачать и открыть первые 10 минут"),
                 ("Сначала измерить", "Старые ноутбуки, интерактивные доски, малая память", "~750 MB : только цель по памяти в простое; измеренного результата {stable} нет. Ниже 4 GB ZRAM включается автоматически, проверьте своё устройство с Live USB.", "features", "Посмотреть оборудование и облики"),
-                ("Подождать {next}", "Тем, кто ждёт анонс нового выпуска", "{next} ещё не выпущена. Предварительная работа продолжается; стабильный анонс будет только после проверки тега, ISO, .deb и SHA256SUMS.", "changelog", "Прочитать условия выпуска"),
+                ("Подождать {next}", "Тем, кто ждёт анонс нового выпуска", "{next} ещё не выпущена. Тег {tag} создан, сборка выпуска идёт. Она не будет объявлена стабильной, пока ISO, .deb и SHA256SUMS не опубликованы и не проверены.", "changelog", "Прочитать условия выпуска"),
             ],
         },
         "perf": {
@@ -512,13 +512,13 @@ DOCS = {
             "rows": [
                 ("Память {next} в простое", "Не измерялась", "{next} не выпущена и не измерялась на оборудовании."),
                 ("Память {stable} в простое", "Нет записи измерения", "~750 MB : цель, она не выдаётся за измеренное значение."),
-                ("Файлы {next}", "Не готовы", "Тег v{next}, ISO, .deb и SHA256SUMS не проверены."),
+                ("Файлы {next}", "Не готовы", "Тег {tag} создан; ISO, .deb и SHA256SUMS ещё не опубликованы."),
                 ("{iso_name}", "{iso_bytes} байт", "Опубликовано и проверено в GitHub Releases."),
                 ("{deb_name}", "{deb_bytes} байт", "Опубликовано и проверено в GitHub Releases."),
             ],
             "issues_h": "Известные открытые вопросы",
             "issues": [
-                "Синхронизация версии {next} открыта и не объединена в PR #{pr}; тега v{next} и файлов выпуска ещё нет.",
+                "Выпуск {next} ещё не состоялся. Тег {tag} создан, сборка выпуска выполняется; ISO, .deb и SHA256SUMS ещё не опубликованы и не проверены.",
                 "Для {next} не опубликованы измерения памяти в простое, времени загрузки или игровой производительности.",
                 "Обновление .deb на месте с 4.6.x (Daedalus) до 5.x не поддерживается; нужна чистая установка с ISO.",
                 "Официальный .deb предназначен для 4.7.x и 5.0.x; при ошибке обновлятор возвращает прежний бинарный файл.",
@@ -548,12 +548,12 @@ DOCS = {
             "stable_h": "Стабильный выпуск: {stable}",
             "stable_body": "Опубликован в GitHub Releases {published}. ISO, .deb и SHA256SUMS проверены под одним тегом выпуска.",
             "upcoming_h": "Следующий выпуск: {next} · {status}",
-            "upcoming_body": "{next} ещё не выпущена. PR синхронизации #{pr} открыт и не объединён; условия выпуска не выполнены. Ссылка на скачивание {next} не публикуется до завершения условий выпуска.",
+            "upcoming_body": "{next} ещё не выпущена. Тег {tag} создан, сборка выпуска идёт; ISO, .deb и SHA256SUMS ещё не опубликованы. Ссылка на скачивание {next} не публикуется до завершения условий выпуска.",
             "gate_h": "Условия выпуска {next}",
             "gate_items": [
-                "PR синхронизации #{pr} должен быть проверен и объединён.",
-                "Должны быть опубликованы тег v{next} и заметки о выпуске.",
-                "Должны быть загружены и проверены ISO, .deb и SHA256SUMS.",
+                "Тег {tag} создан; сборка выпуска должна завершиться.",
+                "ISO, .deb и SHA256SUMS должны быть загружены и проверены.",
+                "Заметки о выпуске должны быть опубликованы.",
                 "Память в простое и известные проблемы должны быть обновлены с доказательствами измерений.",
             ],
             "assets_h": "Проверенные файлы {stable}",
