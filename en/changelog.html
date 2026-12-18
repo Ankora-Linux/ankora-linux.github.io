@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Releases: Ankora Linux 5.0</title>
-<meta name="description" content="Complete release history of Ankora Linux from 01.0 through 5.0.0.">
+<title>Release and Support Center: Ankora Linux 5.0.8 and 5.1 preparation</title>
+<meta name="description" content="Verified Ankora Linux 5.0.8 release files, measured performance and known issues, support channels, and the release gate for 5.1 that is not released yet.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#eef1e2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ankora-linux.github.io/en/changelog.html">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/surum-gecmisi.html">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/changelog.html">
@@ -21,7 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=508">
+<link rel="stylesheet" href="../assets/site-v5.css?v=508">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -30,15 +31,15 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Releases: Ankora Linux 5.0">
-<meta property="og:description" content="Complete release history of Ankora Linux from 01.0 through 5.0.0.">
+<meta property="og:title" content="Release and Support Center: Ankora Linux 5.0.8 and 5.1 preparation">
+<meta property="og:description" content="Verified Ankora Linux 5.0.8 release files, measured performance and known issues, support channels, and the release gate for 5.1 that is not released yet.">
 <meta property="og:url" content="https://ankora-linux.github.io/en/changelog.html">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Releases: Ankora Linux 5.0">
-<meta name="twitter:description" content="Complete release history of Ankora Linux from 01.0 through 5.0.0.">
+<meta name="twitter:title" content="Release and Support Center: Ankora Linux 5.0.8 and 5.1 preparation">
+<meta name="twitter:description" content="Verified Ankora Linux 5.0.8 release files, measured performance and known issues, support channels, and the release gate for 5.1 that is not released yet.">
 <meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -57,7 +58,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Releases",
+      "name": "Releases & Support",
       "item": "https://ankora-linux.github.io/en/changelog.html"
     }
   ]
@@ -78,7 +79,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="features.html">Features</a></li>
           <li><a href="security.html">Security</a></li>
-          <li><a href="changelog.html" aria-current="page">Releases</a></li>
+          <li><a href="changelog.html" aria-current="page">Releases &amp; Support</a></li>
           <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
@@ -117,7 +118,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="features.html">Features</a></li>
           <li><a href="security.html">Security</a></li>
-          <li><a href="changelog.html">Releases</a></li>
+          <li><a href="changelog.html">Releases &amp; Support</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="install.html">Download</a></li>
           <li><a href="faq.html">FAQ</a></li>
@@ -128,25 +129,127 @@
 <main id="main">
   <div class="wrap">
     <div class="page-top">
-      <h1>Releases and Changelog</h1>
-      <p class="lede">Milestones from 01.0 to the latest Ankora Linux 5.0.0 release.</p>
+      <p class="eyebrow">Release and Support Center</p>
+      <h1>Release and Support Center</h1>
+      <p class="lede">5.0.8 is the verified stable release. 5.1 is in preparation and is not shown as stable until the release gate closes.</p>
       <div class="btn-row" style="margin-top:24px">
-        <a class="btn btn-1" data-ankora-iso-dl="1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.2/ankora-linux-5.0.2-ayaz-amd64.iso" rel="noopener">Download Ankora 5.0.2 ISO (1.44 GB)</a>
+        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8" rel="noopener">GitHub Releases</a>
+        <a class="btn btn-2" href="install.html">Download</a>
       </div>
     </div>
   </div>
 
+  <section class="section" id="surum-merkezi">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Stable release, next release and support channels</h2>
+      </div>
+      <div class="support-grid">
+        <article class="support-card">
+          <span class="decision-tag">Ankora Linux 5.0.8 (GPL-3.0)</span>
+          <h3>Stable release: 5.0.8</h3>
+          <p>Published on GitHub Releases at 2026-12-17 19:19:38 UTC. The ISO, .deb and SHA256SUMS were verified under the same release tag.</p>
+          <p><a class="pillar-link" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8" rel="noopener">GitHub Releases &rarr;</a></p>
+        </article>
+        <article class="support-card support-card-next">
+          <span class="decision-tag">5.1 · in preparation</span>
+          <h3>Next release: 5.1 · in preparation</h3>
+          <p>5.1 is not released. Release sync PR #41 is open and unmerged; the release gate is closed. No 5.1 download link is offered before the release gate completes.</p>
+          <h4>5.1 release gate</h4>
+          <ul class="gate-list">
+            <li>PR #41 release sync must be reviewed and merged.</li>
+            <li>The v5.1 tag and release notes must be published.</li>
+            <li>ISO, .deb and SHA256SUMS must be uploaded and verified.</li>
+            <li>Idle memory and known issues must be updated with measurement evidence.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section panel" id="olcum">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Measured performance and known issues</p>
+        <h2>Targets and measurements stay clearly separated</h2>
+        <p class="lede">The table reports only verifiable records. No physical hardware measurement exists for 5.1; ~750 MB is a target, not a measured result.</p>
+      </div>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead>
+            <tr><th scope="col">Item</th><th scope="col">Status</th><th scope="col">Source or scope</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>5.1 idle memory</td><td><span class="status-pill">Not measured</span></td><td>5.1 is not released and has not been measured on hardware.</td></tr>
+            <tr><td>5.0.8 idle memory</td><td><span class="status-pill">No measurement record</span></td><td>~750 MB is a target and is not presented as a measured value.</td></tr>
+            <tr><td>5.1 release files</td><td><span class="status-pill">Not ready</span></td><td>The v5.1 tag, ISO, .deb and SHA256SUMS are not verified.</td></tr>
+            <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bytes</span></td><td>Published and verified on GitHub Releases.</td></tr>
+            <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bytes</span></td><td>Published and verified on GitHub Releases.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="split perf-notes">
+        <div>
+          <h3>Known open points</h3>
+          <ul class="issue-list">
+          <li>5.1 release sync is open and unmerged in PR #41; the v5.1 tag and release files do not exist yet.</li>
+          <li>No measured idle memory, boot time or gaming performance data is published for 5.1.</li>
+          <li>In-place .deb upgrades from 4.6.x (Daedalus) to 5.x are not supported; use a clean ISO install.</li>
+          <li>Official .deb packages cover 4.7.x and 5.0.x; the updater rolls back to the prior binary on failure.</li>
+          <li>HARDWARE.md tables are support targets; no new physical-device verification is published for 5.1.</li>
+          </ul>
+        </div>
+        <div class="note">
+          <p>If a measurement is added later, publish the device, kernel, desktop face, command, and raw output together. Numbers without a source are not published.</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
+      <div class="section-head">
+        <h2>Verified 5.0.8 files</h2>
+      </div>
+      <div class="asset-list">
+          <div class="asset-row"><strong>ISO</strong><span>ankora-linux-5.0.8-ayaz-amd64.iso · 1215168512 bytes</span></div>
+          <div class="asset-row"><strong>Desktop package</strong><span>ayaz-de-latest-amd64.deb · 11860180 bytes</span></div>
+          <div class="asset-row"><strong>Checksums</strong><span>SHA256SUMS · ISO and .deb SHA-256 values</span></div>
+      </div>
+      <p class="hash-note">ISO SHA-256: dc6838efe3e0de1630beca854f49939fffef72f69b96ddb7697ac274792eecaa · .deb SHA-256: d2580974de3db572aed5ed4d580e8050e891b9bd94edb78ad586f5c2ffaf0b48</p>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Support channels</h2>
+      </div>
       <ul class="rows">
-        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>5.0.0: AyazDE 5.0</b><small>Default Bostan face, four prototype-aligned Anti-Slop faces (Bostan, Bakır, Cıvata, Arduvaz) plus preserved 4.7 Classic; per-face Ankora AI chat bubble; 6-turn AI memory; full contrast and layout audit across all 20 windows on Devuan 6 and Linux 6.12 LTS.</small></span><span class="go">get</span></a></li>
+          <li><a href="https://ankalab.flarum.cloud" rel="noopener"><span><b>Ankora Lab forum</b><small>Community help for installation, drivers, and daily use.</small></span><span class="go">&#8599;</span></a></li>
+          <li><a href="https://github.com/Ankora-Linux/Ankora/issues" rel="noopener"><span><b>GitHub Issues</b><small>Reproducible bugs and hardware reports.</small></span><span class="go">&#8599;</span></a></li>
+          <li><a href="mailto:linuxankora@gmail.com"><span><b>Security email</b><small>Private security disclosure before any public issue.</small></span><span class="go">&#8599;</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Release history (archive)</h2>
+        <p class="lede">Rows below are the historical record of previous releases. The current stable release is 5.0.8; the next target is 5.1 in preparation.</p>
+      </div>
+      <ul class="rows">
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>5.0.8: AyazDE 5.0</b><small>login box and X11 window focus fixes, Light Mode for 4 GB and lower devices, developer tools, and store updates.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.7.0: Bora</b><small>Devuan 6.0 Excalibur and Tauri 2.0 (WebKitGTK 4.1) migration, unified /usr/bin/ayaz-de binary, rollback-safe hardened updater, 4 photographic wallpapers, pinned GPG checks, and QEMU CI smoke tests.</small></span><span class="go">get</span></a></li>
-        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.6.0: Karayel</b><small>ZRAM compression tuning, 559-package store growth, polkit privilege fixes, synced desktop clock, and light-theme contrast fixes.</small></span><span class="go">get</span></a></li>
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.6.0: Karayel</b><small>ZRAM compression tuning, 561-package store growth, polkit privilege fixes, synced desktop clock, and light-theme contrast fixes.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.0: AyazDE</b><small>Republic Day release: lock screen rate limiter, clipboard hardening, hybrid ISO check, and Cumhuriyet theme.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.7: AyazDE</b><small>Desktop category folders, live weather, clean MEB cert removal, and .deb update channel.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.6: AyazDE</b><small>Menu-bar File Manager, USB/ISO flasher, and ETAP smartboard support.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.5: AyazDE</b><small>Eco RAM mode under 4 GB, udisks automount, and 30-second window DOM cleanup.</small></span><span class="go">get</span></a></li>
-        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.0: AyazDE</b><small>Initial Rust and Tauri 1.5 core on SysVinit.</small></span><span class="go">get</span></a></li>
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.0: AyazDE</b><small>Initial Rust and Tauri core on SysVinit.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>2.0: AyazDE</b><small>Introduction of AyazDE desktop environment.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>01.0: First Release</b><small>Clean, telemetry-free foundation.</small></span><span class="go">get</span></a></li>
       </ul>
@@ -162,7 +265,7 @@
           <img src="../assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
           <span>Ankora Linux</span>
         </a>
-        <p>Turkish desktop distribution built on Devuan 6 Excalibur, Linux 6.12 LTS, and AyazDE 5.0.</p>
+        <p>Ankora Linux 5.0.8: AyazDE 5.0 on Devuan 6 Excalibur and Linux 6.12 LTS. 5.1 is in preparation; the stable release is signed by verified GitHub assets.</p>
         <div class="soc"><a href="https://www.instagram.com/ankoralinux/" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-instagram"></use></svg></a>
           <a href="https://x.com/ankoralinux" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-x"></use></svg></a>
           <a href="https://www.youtube.com/@AnkoraLinux" rel="noopener" aria-label="YouTube" title="YouTube"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-youtube"></use></svg></a>
@@ -174,7 +277,7 @@
           <li><a href="features.html">Features</a></li>
           <li><a href="install.html">Download</a></li>
           <li><a href="security.html">Security</a></li>
-          <li><a href="changelog.html">Releases</a></li>
+          <li><a href="changelog.html">Releases &amp; Support</a></li>
         </ul>
       </div>
       <div>
@@ -195,12 +298,13 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0 (GPL-3.0)</span>
+      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
       <span><a href="../sitemap.xml">Sitemap</a></span>
     </div>
   </div>
 </footer>
 
-<script src="../assets/site.js" defer></script>
+<script src="../assets/site.js?v=508" defer></script>
+<script src="../assets/site-v5.js?v=508" defer></script>
 </body>
 </html>

@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Güvenlik: Ankora Linux 5.0</title>
+<title>Güvenlik: Ankora Linux 5.0.8</title>
 <meta name="description" content="Rust çekirdek güvenliği: 33 sabit izinli komut, 59 yasaklı ikili, tek kullanımlık jetonlu 18 AI eylemi, pkexec ve WebKit bwrap sandbox.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f8fafc">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ankora-linux.github.io/guvenlik.html">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/guvenlik.html">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/security.html">
@@ -16,10 +17,12 @@
 <link rel="alternate" hreflang="es" href="https://ankora-linux.github.io/es/seguridad.html">
 <link rel="alternate" hreflang="ru" href="https://ankora-linux.github.io/ru/bezopasnost.html">
 <link rel="alternate" hreflang="x-default" href="https://ankora-linux.github.io/guvenlik.html">
+<script>(function(){var r=document.documentElement;function g(k){var v=null;try{v=localStorage.getItem(k)}catch(e){}if(!v){var m=(document.cookie||'').match(new RegExp('(?:^|; )'+k+'=([^;]*)'));if(m){try{v=decodeURIComponent(m[1])}catch(e){v=m[1]}}}return v}var t=g('ankora-theme')||'bostan';if(t==='light')t='bostan';if(t==='dark')t='bakir';if(['bostan','bakir','civata','arduvaz','auto'].indexOf(t)<0)t='bostan';r.dataset.themePref=t;r.dataset.theme=(t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'bakir':'bostan'):t);})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=509">
+<link rel="stylesheet" href="assets/site.css?v=508">
+<link rel="stylesheet" href="assets/site-v5.css?v=508">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -28,14 +31,14 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Güvenlik: Ankora Linux 5.0">
+<meta property="og:title" content="Güvenlik: Ankora Linux 5.0.8">
 <meta property="og:description" content="Rust çekirdek güvenliği: 33 sabit izinli komut, 59 yasaklı ikili, tek kullanımlık jetonlu 18 AI eylemi, pkexec ve WebKit bwrap sandbox.">
 <meta property="og:url" content="https://ankora-linux.github.io/guvenlik.html">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Güvenlik: Ankora Linux 5.0">
+<meta name="twitter:title" content="Güvenlik: Ankora Linux 5.0.8">
 <meta name="twitter:description" content="Rust çekirdek güvenliği: 33 sabit izinli komut, 59 yasaklı ikili, tek kullanımlık jetonlu 18 AI eylemi, pkexec ve WebKit bwrap sandbox.">
 <meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -71,7 +74,15 @@
       <img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
       <span>Ankora Linux</span>
     </a>
-    <nav class="nav" aria-label="Ana gezinme"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="guvenlik.html" aria-current="page">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li><li><a href="iletisim.html">İletişim</a></li></ul></nav>
+    <nav class="nav" aria-label="Ana gezinme">
+      <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="ozellikler.html">Özellikler</a></li>
+          <li><a href="guvenlik.html" aria-current="page">Güvenlik</a></li>
+          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
     <a class="btn btn-1 head-cta" href="kurulum.html">İndir</a>
     <details class="langmenu">
       <summary aria-label="Dil" title="Dil">
@@ -86,6 +97,15 @@
             <li><a href="ru/bezopasnost.html" hreflang="ru" lang="ru">Русский</a></li>
       </ul>
     </details>
+    <div class="tools">
+      <button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Yüz / Tema" title="Yüz / Tema">
+        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg>
+        <span data-theme-label>Bostan</span>
+      </button>
+      <div class="tpanel" id="theme-panel" hidden>
+        <h4>Site ve Masaüstü Yüzü</h4>
+        <div class="trow"><button class="tset" type="button" data-set-theme="bostan" aria-pressed="false">Bostan</button><button class="tset" type="button" data-set-theme="bakir" aria-pressed="false">Bakır</button><button class="tset" type="button" data-set-theme="civata" aria-pressed="false">Cıvata</button><button class="tset" type="button" data-set-theme="arduvaz" aria-pressed="false">Arduvaz</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="false">Sistem</button></div>
+      </div>
     </div>
     <button class="menu-btn" type="button" data-menu-btn aria-expanded="false"
             aria-controls="menu-sheet" aria-label="Menüyü aç">
@@ -98,7 +118,7 @@
           <li><a href="index.html">Ana sayfa</a></li>
           <li><a href="ozellikler.html">Özellikler</a></li>
           <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürümler</a></li>
+          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
           <li><a href="kurulum.html">İndir</a></li>
           <li><a href="sss.html">SSS</a></li>
@@ -109,8 +129,8 @@
 <main id="main">
   <div class="wrap">
     <div class="page-top">
-      <h1>Ankora Linux 5.0 Güvenlik Mimarisi</h1>
-      <p class="lede">148 Tauri IPC komutu arayüzle çekirdeği ayırır. AI ajanının önerdiği komutlar Rust beyaz listesi ve 60 saniyelik onay jetonuyla denetlenir.</p>
+      <h1>Ankora Linux 5.0.8 Güvenlik Mimarisi</h1>
+      <p class="lede">193 Tauri IPC komutu arayüzle çekirdeği ayırır. AI ajanının önerdiği komutlar Rust beyaz listesi ve 60 saniyelik onay jetonuyla denetlenir.</p>
     </div>
   </div>
 
@@ -137,7 +157,7 @@
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>FORBIDDEN_LAUNCH_BINARIES listesi 59 ağ ve yönetim ikilisinin doğrudan başlatılmasını engeller.</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>ALLOWED_AGENT_ACTIONS listesi 18 izinli AI eylemiyle sınırlıdır ve her biri 60 saniyelik tek kullanımlık jeton gerektirir.</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Belge görüntüleyici 20 güvenli uzantıyı açar ve 19 hassas dosya desenine (.vault_secret dahil) erişimi reddeder.</span></li>
-        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>148 Tauri IPC komutu, 19 Rust birim testi ve bwrap WebKit sandbox’ı arayüz köprüsünü korur.</span></li>
+        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>193 Tauri IPC komutu, 31 Rust birim testi ve bwrap WebKit sandbox’ı arayüz köprüsünü korur.</span></li>
       </ul>
       <p style="margin-top:28px">Güvenlik açığı bulursanız herkese açık kayıt açmadan <a href="mailto:linuxankora@gmail.com">linuxankora@gmail.com</a> adresine yazın (48 saat içinde yanıtlanır).</p>
     </div>
@@ -163,13 +183,16 @@
           <li><a href="ozellikler.html">Özellikler</a></li>
           <li><a href="kurulum.html">İndir</a></li>
           <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürümler</a></li>
+          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
         </ul>
       </div>
       <div>
         <h2>Yardım</h2>
         <ul>
           <li><a href="sss.html">SSS</a></li>
+          <li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
           <li><a href="https://ankalab.flarum.cloud" rel="noopener">Ankora Lab forumu</a></li>
         </ul>
@@ -184,12 +207,13 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0 (GPL-3.0)</span>
+      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
       <span><a href="sitemap.xml">Site haritası</a></span>
     </div>
   </div>
 </footer>
 
-<script src="assets/site.js?v=509" defer></script>
+<script src="assets/site.js?v=508" defer></script>
+<script src="assets/site-v5.js?v=508" defer></script>
 </body>
 </html>

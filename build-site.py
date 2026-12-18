@@ -7,8 +7,28 @@ ve yedi ana sayfa ile SEO/denetim dosyalarini olusturur.
 
 import json
 import pathlib
+import re
 
 ROOT = pathlib.Path(__file__).parent
+VERSION_DATA = json.loads((ROOT / "data/version.json").read_text("utf-8"))
+STABLE = VERSION_DATA["stable"]
+STABLE_TAG = VERSION_DATA["stable_tag"]
+STABLE_DATE = VERSION_DATA["stable_date"]
+STABLE_PUBLISHED = VERSION_DATA["stable_published_at"]
+NEXT = VERSION_DATA["next"]
+NEXT_READY = bool(VERSION_DATA["next_release_ready"])
+NEXT_PR = VERSION_DATA["next_pr"]
+NEXT_PR_STATE = VERSION_DATA.get("next_pr_state", "open")
+NEXT_PR_MERGEABLE = VERSION_DATA.get("next_pr_mergeable_state", "unstable")
+RELEASE_URL = VERSION_DATA["release_url"]
+ISO_NAME = VERSION_DATA["iso_name"]
+ISO_BYTES = str(VERSION_DATA["iso_bytes"])
+ISO_SHA256 = VERSION_DATA["iso_sha256"]
+DEB_NAME = VERSION_DATA["deb_name"]
+DEB_BYTES = str(VERSION_DATA["deb_bytes"])
+DEB_SHA256 = VERSION_DATA["deb_sha256"]
+CHECKSUMS_NAME = VERSION_DATA["checksums_name"]
+ASSET_V = STABLE.replace(".", "")
 SITE = "https://ankora-linux.github.io/"
 REPO = "https://github.com/Ankora-Linux/Ankora"
 REL = REPO + "/releases"
@@ -506,8 +526,97 @@ T = {
 }
 
 import i18n_extra
+import site_docs
 
 T.update(i18n_extra.EXTRA)
+
+VFMT_BASE = {
+    "stable": STABLE, "next": NEXT,
+    "published": STABLE_PUBLISHED.replace("T", " ").replace("Z", " UTC"),
+    "iso_name": ISO_NAME, "iso_bytes": ISO_BYTES, "deb_name": DEB_NAME,
+    "deb_bytes": DEB_BYTES, "checksums_name": CHECKSUMS_NAME,
+    "iso_sha256": ISO_SHA256, "deb_sha256": DEB_SHA256,
+    "release_url": RELEASE_URL, "pr": NEXT_PR,
+}
+
+
+def _fmt_obj(obj, mapping):
+    if isinstance(obj, str):
+        return obj.format(**mapping)
+    if isinstance(obj, list):
+        return [_fmt_obj(x, mapping) for x in obj]
+    if isinstance(obj, tuple):
+        return tuple(_fmt_obj(x, mapping) for x in obj)
+    if isinstance(obj, dict):
+        return {k: _fmt_obj(v, mapping) for k, v in obj.items()}
+    return obj
+
+
+DOCS_FMT = {
+    lang: _fmt_obj(site_docs.DOCS[lang], {**VFMT_BASE, "status": site_docs.DOCS[lang]["status"]})
+    for lang in LANGS
+}
+
+
+def D(lang, key):
+    return DOCS_FMT[lang][key]
+
+
+def _sanitize_text(text):
+    s = text.replace("559", "561")
+    s = re.sub(r"\b148\b", "193", s)
+    s = s.replace("19 Rust birim testi", "31 Rust birim testi")
+    s = s.replace("19 automated Rust unit tests", "31 automated Rust unit tests")
+    s = s.replace("19 automatisierte Rust-Modultests", "31 automatisierte Rust-Modultests")
+    s = s.replace("19 pruebas unitarias en Rust", "31 pruebas unitarias en Rust")
+    s = s.replace("19 модульных тестов Rust", "31 модульных тестов Rust")
+    s = s.replace("5.0.0", STABLE)
+    s = s.replace("Tauri 1.5", "Tauri")
+    s = re.sub(r"Ankora Linux 5\.0(?!\.\d)", f"Ankora Linux {STABLE}", s)
+    s = re.sub(r"Ankora 5\.0(?!\.\d)", f"Ankora {STABLE}", s)
+    return s
+
+
+def _sanitize_T(obj):
+    if isinstance(obj, str):
+        return _sanitize_text(obj)
+    if isinstance(obj, list):
+        return [_sanitize_T(x) for x in obj]
+    if isinstance(obj, tuple):
+        return tuple(_sanitize_T(x) for x in obj)
+    if isinstance(obj, dict):
+        return {k: _sanitize_T(v) for k, v in obj.items()}
+    return obj
+
+
+T = _sanitize_T(T)
+for _lang in LANGS:
+    _t = T[_lang]
+    _docs = DOCS_FMT[_lang]
+    _t["m_home"] = _docs["meta_home"]
+    _t["m_install"] = _docs["meta_install"]
+    _t["m_changelog"] = _docs["meta_changelog"]
+    _t["m_features"] = (
+        f"Features: Ankora Linux {STABLE}" if _lang == "en" else _t["m_features"],
+        f"AyazDE 5.0 features, four desktop faces, 561-package store and security boundaries for Ankora Linux {STABLE}."
+        if _lang == "en" else _t["m_features"][1],
+    )
+    _old = [r for r in _t["c_rows"] if r[0] not in (STABLE, "5.0.0", "5.0.7")]
+    _hist = _docs["support"]["history_row"]
+    _hist_desc = _hist.split(": ", 1)[1] if ": " in _hist else _hist
+    _t["c_rows"] = [(STABLE, "AyazDE 5.0", _hist_desc)] + _old
+    U[_lang]["short"] = f"Ankora Linux {STABLE} (GPL-3.0)"
+    U[_lang]["about"] = (
+        f"Ankora Linux {STABLE}: AyazDE 5.0 on Devuan 6 Excalibur and Linux 6.12 LTS. "
+        f"{NEXT} is in preparation; the stable release is signed by verified GitHub assets."
+        if _lang == "en" else U[_lang]["about"]
+    )
+
+NAVL["tr"]["changelog"] = "Sürüm ve Destek"
+NAVL["en"]["changelog"] = "Releases & Support"
+NAVL["de"]["changelog"] = "Release & Support"
+NAVL["es"]["changelog"] = "Versiones y soporte"
+NAVL["ru"]["changelog"] = "Версии и поддержка"
 
 FOOTL = {
     "tr": {"forum": "Ankora Lab forumu", "repo": "GitHub deposu", "rel": "Sürümler", "lic": "GPL-3.0 lisansı"},
@@ -658,10 +767,11 @@ def jsonld_software(lang):
     return {
         "@context": "https://schema.org", "@type": "SoftwareApplication",
         "name": "Ankora Linux", "applicationCategory": "OperatingSystem",
-        "operatingSystem": "Linux", "softwareVersion": "5.0.0",
+        "operatingSystem": "Linux", "softwareVersion": STABLE,
         "inLanguage": INLANG[lang], "isAccessibleForFree": True,
         "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-        "downloadUrl": REL, "codeRepository": REPO,
+        "downloadUrl": f"{REPO}/releases/download/{STABLE_TAG}/{ISO_NAME}",
+        "releaseNotes": RELEASE_URL, "codeRepository": REPO,
         "author": {"@id": SITE + "#org"},
     }
 
@@ -709,15 +819,16 @@ def head(lang, key, blocks):
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#eef1e2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="{canon(lang, key)}">
 {alts}
 {THEME_SCRIPT}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONT_CSS}">
-<link rel="stylesheet" href="{asset(lang, "assets/site.css")}">
+<link rel="stylesheet" href="{asset(lang, "assets/site.css")}?v={ASSET_V}">
+<link rel="stylesheet" href="{asset(lang, "assets/site-v5.css")}?v={ASSET_V}">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -830,6 +941,13 @@ def footer(lang):
             (local(lang, "security"), n["security"]), (local(lang, "changelog"), n["changelog"])]
     help_ = [(local(lang, "faq"), n["faq"]), (local(lang, "contact"), n["contact"]),
              (FORUM, f["forum"])]
+    if lang == "tr":
+        help_ = [(local(lang, "faq"), n["faq"]),
+                 ("bilgi-bankasi.html", "Bilgi Bankası"),
+                 ("haberler.html", "Haberler"),
+                 ("hakkimizda.html", "Hakkımızda"),
+                 (local(lang, "contact"), n["contact"]),
+                 (FORUM, f["forum"])]
     src = [(REPO, f["repo"]), (REL, f["rel"]), (LICENSE, f["lic"])]
     icons = asset(lang, "assets/img/icons.svg")
     soc = [("https://www.instagram.com/ankoralinux/", "Instagram", "i-instagram"),
@@ -866,7 +984,8 @@ def footer(lang):
   </div>
 </footer>
 
-<script src="{asset(lang, "assets/site.js")}" defer></script>
+<script src="{asset(lang, "assets/site.js")}?v={ASSET_V}" defer></script>
+<script src="{asset(lang, "assets/site-v5.js")}?v={ASSET_V}" defer></script>
 </body>
 </html>
 """
@@ -1368,8 +1487,453 @@ def contact(lang):
 </main>"""
 
 
-CONTENT = {"home": home, "features": features, "install": install,
-           "security": security, "changelog": changelog, "faq": faq, "contact": contact}
+def gallery_section(lang):
+    g = D(lang, "gallery")
+    faces = g["faces"]
+    tabs = []
+    for i, (key, title, desc, badge, alt) in enumerate(faces):
+        pr = "true" if i == 0 else "false"
+        tabs.append(
+            f'<button class="face-tab" type="button" role="tab" aria-selected="{pr}" '
+            f'data-face-tab="{e(key)}" data-face-src="{asset(lang, "assets/img/ayaz-" + key + ".png")}" '
+            f'data-face-alt="{e(alt)}" data-face-title="{e(title)}" '
+            f'data-face-desc="{e(desc)}" data-face-badge="{e(badge)}">{e(title)}</button>'
+        )
+    key0, title0, desc0, badge0, alt0 = faces[0]
+    return f"""
+  <section class="section faces-section" id="yuzler">
+    <div class="wrap">
+      <div class="faces-head">
+        <div class="section-head">
+          <p class="eyebrow">{e(g["eyebrow"])}</p>
+          <h2>{e(g["h2"])}</h2>
+          <p class="lede">{e(g["lede"])}</p>
+        </div>
+        <div class="faces-tabs" role="tablist" aria-label="{e(g["eyebrow"])}">
+          {"".join(tabs)}
+        </div>
+      </div>
+      <figure class="face-stage">
+        <img id="face-stage-img" src="{asset(lang, "assets/img/ayaz-" + key0 + ".png")}" width="1280" height="800" alt="{e(alt0)}">
+        <figcaption class="face-stage-cap">
+          <div>
+            <strong id="face-stage-title">{e(title0)}</strong>
+            <span id="face-stage-desc"> · {e(desc0)}</span>
+          </div>
+          <span class="face-stage-badge" id="face-stage-badge">{e(badge0)}</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>"""
+
+
+def decision_section(lang):
+    d = D(lang, "decision")
+    cards = []
+    for tag, title, body, link_key, link_label in d["cards"]:
+        cards.append(f"""
+        <article class="decision-card">
+          <span class="decision-tag">{e(tag)}</span>
+          <h3>{e(title)}</h3>
+          <p>{e(body)}</p>
+          <a class="pillar-link" href="{local(lang, link_key)}">{e(link_label)} &rarr;</a>
+        </article>""")
+    return f"""
+  <section class="section" id="decision">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">{e(d["eyebrow"])}</p>
+        <h2>{e(d["h2"])}</h2>
+        <p class="lede">{e(d["lede"])}</p>
+      </div>
+      <div class="decision-grid">{"".join(cards)}
+      </div>
+    </div>
+  </section>"""
+
+
+def one_page_section(lang):
+    op = D(lang, "one_page")
+    if not op:
+        return ""
+    facts = "\n            ".join(li_check(lang, x) for x in op["facts"])
+    return f"""
+  <section class="section panel" id="one-page-intro">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">{e(op["eyebrow"])}</p>
+        <h2>{e(op["h2"])}</h2>
+        <p class="lede">{e(op["intro"])}</p>
+      </div>
+      <ul class="checklist two-col">
+            {facts}
+      </ul>
+      <p class="cmp-note">{e(op["note"])}</p>
+    </div>
+  </section>"""
+
+
+def perf_section(lang, link_to_support=True, panel=True):
+    p = D(lang, "perf")
+    rows = "\n            ".join(
+        f'<tr><td>{e(metric)}</td><td><span class="status-pill">{e(val)}</span></td><td>{e(source)}</td></tr>'
+        for metric, val, source in p["rows"]
+    )
+    issues = "\n          ".join(f"<li>{e(x)}</li>" for x in p["issues"])
+    link = ""
+    if link_to_support:
+        s = D(lang, "support")
+        link = (f'<div class="btn-row" style="margin-top:24px">'
+                f'<a class="btn btn-2" href="{local(lang, "changelog")}#olcum">{e(s["eyebrow"])}</a></div>')
+    cls = "section panel" if panel else "section"
+    return f"""
+  <section class="{cls}" id="olcum">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">{e(p["eyebrow"])}</p>
+        <h2>{e(p["h2"])}</h2>
+        <p class="lede">{e(p["lede"])}</p>
+      </div>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead>
+            <tr><th scope="col">{e(p["headers"][0])}</th><th scope="col">{e(p["headers"][1])}</th><th scope="col">{e(p["headers"][2])}</th></tr>
+          </thead>
+          <tbody>
+            {rows}
+          </tbody>
+        </table>
+      </div>
+      <div class="split perf-notes">
+        <div>
+          <h3>{e(p["issues_h"])}</h3>
+          <ul class="issue-list">
+          {issues}
+          </ul>
+        </div>
+        <div class="note">
+          <p>{e(p["note"])}</p>
+        </div>
+      </div>
+      {link}
+    </div>
+  </section>"""
+
+
+def home_v2(lang):
+    t = T[lang]
+    u = U[lang]
+    docs = DOCS_FMT[lang]
+    hm = t["hero_meta"]
+    hero_facts = "\n          ".join(
+        f'<span><strong>{e(val)}</strong> {e(lbl)}</span>' for val, lbl in docs["stats"][:3]
+    )
+    stats = "\n        ".join(
+        f'<div class="stat-box"><div class="stat-num">{e(val)}</div><div class="stat-label">{e(lbl)}</div></div>'
+        for val, lbl in docs["stats"]
+    )
+    inside = "\n            ".join(li_check(lang, x) for x in t["inside"])
+    steps = "\n        ".join(step(a, b) for a, b in t["steps3"])
+    faq = "\n        ".join(faq_item(q, a, i == 0) for i, (q, a) in enumerate(t["faq4"]))
+    cmp_rows = "\n          ".join(
+        f'<tr{" data-self=\"true\"" if i == 0 else ""}><td>{e(nm)}</td><td>{e(val)}</td></tr>'
+        for i, (nm, val) in enumerate(t["cmp_rows"]))
+    alt, cap_title, cap_meta = [x.replace("5.0", STABLE) for x in HERO_SHOWCASE[lang]]
+    return f"""
+<main id="main">
+  <section class="hero-ankora">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hero-meta"><strong>{e(hm[0])}</strong><span>{e(hm[1])}</span><span>{e(hm[2])}</span><span>{e(hm[3])}</span></p>
+        <h1>{e(t["h1"])}</h1>
+        <p class="lede">{e(t["lede"])}</p>
+        <div class="hero-actions">
+          <a class="btn btn-1" href="{local(lang, "install")}">{e(u["download"])}</a>
+          <a class="btn btn-2" href="{local(lang, "features")}">{e(NAVL[lang]["features"])}</a>
+          <a class="btn btn-2" href="{local(lang, "changelog")}">{e(NAVL[lang]["changelog"])}</a>
+        </div>
+        <div class="hero-facts">
+          {hero_facts}
+        </div>
+      </div>
+      <figure class="hero-frame">
+        <img src="{asset(lang, "assets/img/ankora-masaustuler.png")}" width="2400" height="940" alt="{e(alt)}">
+        <figcaption class="hero-frame-cap"><strong>{e(cap_title)}</strong><span>{e(cap_meta)}</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats-strip" aria-label="{e(docs["stats"][2][1])}">
+    <div class="wrap">
+      <div class="stats-row">
+        {stats}
+      </div>
+    </div>
+  </section>
+
+  {decision_section(lang)}
+  {one_page_section(lang)}
+  {gallery_section(lang)}
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow">{e(t["inside_eyebrow"])}</p>
+          <h2>{e(t["inside_h2"])}</h2>
+          <p class="lede">{e(t["inside_lede"])}</p>
+          <ul class="checklist" style="margin-top:24px">
+            {inside}
+          </ul>
+        </div>
+        {shot(lang, "ankora-magaza.png", t["inside_alt"], 1280, 800)}
+      </div>
+    </div>
+  </section>
+
+  {perf_section(lang, link_to_support=True, panel=True)}
+
+  <section class="section panel">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">{e(t["cmp_eyebrow"])}</p>
+        <h2>{e(t["cmp_h2"])}</h2>
+        <p class="lede">{e(t["cmp_lede"])}</p>
+      </div>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead>
+            <tr><th scope="col">{e(t["cmp_head"][0])}</th><th scope="col">{e(t["cmp_head"][1])}</th></tr>
+          </thead>
+          <tbody>
+          {cmp_rows}
+          </tbody>
+        </table>
+      </div>
+      <p class="cmp-note">{e(t["cmp_note"])}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">{e(t["step_eyebrow"])}</p>
+        <h2>{e(t["step_h2"])}</h2>
+      </div>
+      <ol class="steps">
+        {steps}
+      </ol>
+      <div class="btn-row" style="margin-top:32px">
+        <a class="btn btn-1" href="{local(lang, "install")}">{e(u["download"])}</a>
+        <a class="btn btn-2" href="{local(lang, "install")}#first-10-minutes">{e(D(lang, "first10")["eyebrow"])}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">{e(t["faq_eyebrow"])}</p>
+        <h2>{e(t["faq_h2"])}</h2>
+      </div>
+      <div class="faq" style="margin-inline:auto">
+        {faq}
+      </div>
+      <p style="text-align:center;margin-top:32px"><a class="btn btn-2" href="{local(lang, "faq")}">{e(t["all_q"])}</a></p>
+    </div>
+  </section>
+</main>"""
+
+
+def install_v2(lang):
+    t = T[lang]
+    u = U[lang]
+    req = "\n        ".join(li_check(lang, x) for x in t["i_req"])
+    steps = "\n        ".join(step(a, b) for a, b in t["i_steps"])
+    f10 = D(lang, "first10")
+    ten = "\n        ".join(step(a, b) for a, b in f10["steps"])
+    tabs = t["dl_tabs"]
+    tab_btns = "\n        ".join(
+        f'<button type="button" class="chip" data-dl-tab="{tk}" '
+        f'aria-pressed="{"true" if i == 0 else "false"}" '
+        f'data-cmd="{e(tcmd)}" data-note="{e(tnote)}">{e(tlbl)}</button>'
+        for i, (tk, tlbl, tcmd, tnote) in enumerate(tabs)
+    )
+    first = tabs[0]
+    return f"""
+<main id="main">
+  <div class="wrap">
+    <div class="page-top">
+      <p class="eyebrow">{e(f10["eyebrow"])}</p>
+      <h1>{e(t["i_h1"])}</h1>
+      <p class="lede">{e(t["i_lede"])}</p>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn btn-1" href="{REL}" rel="noopener">{e(t["i_dl"])}</a>
+        <a class="btn btn-2" href="{REPO}" rel="noopener">{e(t["i_src"])}</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">{e(t["i_req_eyebrow"])}</p>
+        <h2>{e(t["i_req_h2"])}</h2>
+      </div>
+      <ul class="checklist">
+        {req}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">{e(t["i_step_eyebrow"])}</p>
+        <h2>{e(t["i_step_h2"])}</h2>
+      </div>
+      <ol class="steps">
+        {steps}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="first-10-minutes">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">{e(f10["eyebrow"])}</p>
+        <h2>{e(f10["h2"])}</h2>
+        <p class="lede">{e(f10["lede"])}</p>
+      </div>
+      <ol class="steps ten-steps">
+        {ten}
+      </ol>
+      <p class="cmp-note">{e(f10["note"])}</p>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">{e(t["i_cli_eyebrow"])}</p>
+        <h2>{e(t["i_cli_h2"])}</h2>
+      </div>
+      <div class="chip-row" role="group" aria-label="{e(t["i_cli_h2"])}">
+        {tab_btns}
+      </div>
+      <div class="code">
+        <pre id="dl-cmd"><code>{e(first[2])}</code></pre>
+        <button class="copy" type="button" data-copy data-done="{e(u["copied"])}">{e(u["copy"])}</button>
+      </div>
+      <p id="dl-note" style="margin-top:12px;font-size:14px;color:var(--ink-2)">{e(first[3])}</p>
+      <div class="note">
+        <b>{e(t["i_note_b"])}</b>
+        <p>{e(t["i_note_p"])}</p>
+      </div>
+    </div>
+  </section>
+</main>"""
+
+
+def changelog_v2(lang):
+    t = T[lang]
+    s = D(lang, "support")
+    gates = "\n            ".join(f"<li>{e(x)}</li>" for x in s["gate_items"])
+    assets = "\n          ".join(
+        f'<div class="asset-row"><strong>{e(label)}</strong><span>{e(value)}</span></div>'
+        for label, value in s["assets"]
+    )
+    channel_urls = [FORUM, ISSUES, f"mailto:{SECMAIL}"]
+    channels = "\n          ".join(
+        f'<li><a href="{channel_urls[i]}"{" rel=\"noopener\"" if channel_urls[i].startswith("http") else ""}>'
+        f'<span><b>{e(title)}</b><small>{e(desc)}</small></span><span class="go">&#8599;</span></a></li>'
+        for i, (title, desc) in enumerate(s["channels"])
+    )
+    rows = "\n        ".join(
+        f'<li><a href="{REL}" rel="noopener"><span><b>{e(v)}: {e(nm)}</b><small>{e(d)}</small></span>'
+        f'<span class="go">{e(t["row_go"])}</span></a></li>'
+        for v, nm, d in t["c_rows"])
+    return f"""
+<main id="main">
+  <div class="wrap">
+    <div class="page-top">
+      <p class="eyebrow">{e(s["eyebrow"])}</p>
+      <h1>{e(s["eyebrow"])}</h1>
+      <p class="lede">{e(s["lede"])}</p>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn btn-1" href="{RELEASE_URL}" rel="noopener">GitHub Releases</a>
+        <a class="btn btn-2" href="{local(lang, "install")}">{e(U[lang]["download"])}</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" id="surum-merkezi">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>{e(s["h2"])}</h2>
+      </div>
+      <div class="support-grid">
+        <article class="support-card">
+          <span class="decision-tag">{e(U[lang]["short"])}</span>
+          <h3>{e(s["stable_h"])}</h3>
+          <p>{e(s["stable_body"])}</p>
+          <p><a class="pillar-link" href="{RELEASE_URL}" rel="noopener">GitHub Releases &rarr;</a></p>
+        </article>
+        <article class="support-card support-card-next">
+          <span class="decision-tag">{e(NEXT)} · {e(D(lang, "status"))}</span>
+          <h3>{e(s["upcoming_h"])}</h3>
+          <p>{e(s["upcoming_body"])}</p>
+          <h4>{e(s["gate_h"])}</h4>
+          <ul class="gate-list">
+            {gates}
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  {perf_section(lang, link_to_support=False, panel=True)}
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>{e(s["assets_h"])}</h2>
+      </div>
+      <div class="asset-list">
+          {assets}
+      </div>
+      <p class="hash-note">{e(s["checksums_note"])}</p>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>{e(s["channels_h"])}</h2>
+      </div>
+      <ul class="rows">
+          {channels}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>{e(s["history_h"])}</h2>
+        <p class="lede">{e(s["history_lede"])}</p>
+      </div>
+      <ul class="rows">
+        {rows}
+      </ul>
+      <p style="margin-top:28px">{e(t["c_foot"])} <a href="{REL}" rel="noopener">GitHub Releases</a>.</p>
+    </div>
+  </section>
+</main>"""
+
+
+CONTENT = {"home": home_v2, "features": features, "install": install_v2,
+           "security": security, "changelog": changelog_v2, "faq": faq, "contact": contact}
 
 
 def render(lang, key):
@@ -1391,22 +1955,23 @@ def page404():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sayfa bulunamadı: Ankora Linux 5.0</title>
-<meta name="description" content="Aradığınız sayfa bulunamadı. Ankora Linux 5.0 ana sayfa, özellikler, kurulum, güvenlik ve iletişim bağlantıları.">
+<title>Sayfa bulunamadı: Ankora Linux {STABLE}</title>
+<meta name="description" content="Aradığınız sayfa bulunamadı. Ankora Linux {STABLE} ana sayfa, özellikler, kurulum, güvenlik ve iletişim bağlantıları.">
 <meta name="robots" content="noindex, follow">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#eef1e2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
 <base href="/">
 <link rel="canonical" href="{SITE}404.html">
 {THEME_SCRIPT}
 <link rel="stylesheet" href="{FONT_CSS}">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v={ASSET_V}">
+<link rel="stylesheet" href="assets/site-v5.css?v={ASSET_V}">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="Sayfa bulunamadı: Ankora Linux 5.0">
+<meta property="og:title" content="Sayfa bulunamadı: Ankora Linux {STABLE}">
 <meta property="og:image" content="{SITE}assets/img/ayaz-masaustu.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -1464,7 +2029,7 @@ def page404():
     <div class="wrap">
       <ul class="rows">
         <li><a href="./"><span><b>{e(NAVL["tr"]["home"])}</b><small>Genel bakış ve masaüstü yüzleri</small></span><span class="go">index</span></a></li>
-        <li><a href="{FILES["tr"]["features"]}"><span><b>{e(NAVL["tr"]["features"])}</b><small>AyazDE 5.0, Ankora AI ve 559 paket</small></span><span class="go">ozellikler</span></a></li>
+        <li><a href="{FILES["tr"]["features"]}"><span><b>{e(NAVL["tr"]["features"])}</b><small>AyazDE 5.0, Ankora AI ve 561 paket</small></span><span class="go">ozellikler</span></a></li>
         <li><a href="{FILES["tr"]["install"]}"><span><b>{e(u["download"])}</b><small>ISO kurulum ve .deb yükseltme</small></span><span class="go">kurulum</span></a></li>
         <li><a href="{FILES["tr"]["security"]}"><span><b>{e(NAVL["tr"]["security"])}</b><small>Rust beyaz listeleri ve yalıtım</small></span><span class="go">guvenlik</span></a></li>
       </ul>
@@ -1477,7 +2042,7 @@ def page404():
 
 def sitemap():
     prio = {"home": "1.0", "features": "0.9", "install": "0.9", "security": "0.8",
-            "changelog": "0.7", "faq": "0.8", "contact": "0.6"}
+            "changelog": "0.8", "faq": "0.8", "contact": "0.6"}
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
            '        xmlns:xhtml="http://www.w3.org/1999/xhtml">']
@@ -1485,31 +2050,44 @@ def sitemap():
         for lang in LANGS:
             out.append("  <url>")
             out.append(f"    <loc>{canon(lang, key)}</loc>")
+            out.append(f"    <lastmod>{STABLE_DATE}</lastmod>")
             for L in LANGS:
                 out.append(f'    <xhtml:link rel="alternate" hreflang="{L}" href="{canon(L, key)}"/>')
             out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{canon("tr", key)}"/>')
             out.append("    <changefreq>monthly</changefreq>")
             out.append(f"    <priority>{prio[key]}</priority>")
             out.append("  </url>")
+    for page, pr in (("bilgi-bankasi.html", "0.6"), ("haberler.html", "0.5"),
+                     ("hakkimizda.html", "0.5")):
+        out.append("  <url>")
+        out.append(f"    <loc>{SITE}{page}</loc>")
+        out.append(f"    <lastmod>{STABLE_DATE}</lastmod>")
+        out.append("    <changefreq>monthly</changefreq>")
+        out.append(f"    <priority>{pr}</priority>")
+        out.append("  </url>")
     out.append("</urlset>")
     return "\n".join(out) + "\n"
 
 
 def robots():
-    return f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n"
+    return f"User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {SITE}sitemap.xml\n"
 
 
 def llms():
     pages_tr = "\n".join(f"- [{T['tr']['m_' + k][0]}]({canon('tr', k)})" for k in KEYS)
+    pages_tr += (f"\n- [Bilgi Bankası]({SITE}bilgi-bankasi.html)"
+                 f"\n- [Haberler]({SITE}haberler.html)"
+                 f"\n- [Hakkımızda]({SITE}hakkimizda.html)")
     pages_en = "\n".join(f"- [{T['en']['m_' + k][0]}]({canon('en', k)})" for k in KEYS)
     langs = ", ".join(CODELABEL[L] for L in LANGS)
-    return f"""# Ankora Linux 5.0
+    return f"""# Ankora Linux {STABLE}
 
-> Ankora Linux 5.0; Devuan 6.0 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde çalışan,
+> Ankora Linux {STABLE}; Devuan 6 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde çalışan,
 > ücretsiz ve Türkçe bir masaüstü dağıtımıdır. Tauri 2.0 / Rust tabanlı AyazDE 5.0 masaüstü
 > ortamıyla gelir ve GPL-3.0 lisanslıdır.
+> Güncel kararlı sürüm: {STABLE} ({RELEASE_URL})
+> Sonraki sürüm: {NEXT} hazırlık aşamasında, henüz yayınlanmadı.
 > Depo: {REPO}
-> Sürümler: {REL}
 > Forum: {FORUM}
 > Güvenlik: {SECMAIL}
 > Diller: {langs}
@@ -1517,10 +2095,10 @@ def llms():
 
 ## Temel Bileşenler
 
-20 yerleşik pencere, 559 paketli yazılım mağazası (FAZ 1/2/3 eta-touchdrv, MEB sertifikası,
-CUPS/SANE dahil), 24 sistem teması, ZRAM (zstd/lz4) bellek sıkıştırma, ~750 MB canlı sistem
-boşta bellek hedefi, yerel Ollama ve bulut uçlu beyaz liste denetimli Ankora AI (33 sabit komut,
-26 yardımcı araç, 18 ajan eylemi, 148 Tauri IPC komutu).
+20 yerleşik pencere, 561 paketli yazılım mağazası (FAZ 1/2/3 eta-touchdrv, MEB sertifikası,
+CUPS/SANE dahil), 24 sistem teması, ZRAM (zstd/lz4) bellek sıkıştırma, ~750 MB boşta bellek
+hedefi (ölçüm değil), yerel Ollama ve bulut uçlu beyaz liste denetimli Ankora AI (33 sabit komut,
+26 yardımcı araç, 18 ajan eylemi, 193 Tauri IPC komutu, 31 Rust birim testi).
 
 ## Sayfalar (Türkçe)
 
@@ -1534,11 +2112,11 @@ boşta bellek hedefi, yerel Ollama ve bulut uçlu beyaz liste denetimli Ankora A
 
 def webmanifest():
     return json.dumps({
-        "name": "Ankora Linux 5.0", "short_name": "Ankora",
-        "description": "Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0 masaüstü ile Türkçe Linux dağıtımı.",
+        "name": f"Ankora Linux {STABLE}", "short_name": "Ankora",
+        "description": f"Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0 masaüstü ile Türkçe Linux dağıtımı. Güncel kararlı sürüm {STABLE}.",
         "lang": "tr", "dir": "ltr", "start_url": "./", "scope": "./", "id": "./",
         "display": "browser", "orientation": "any",
-        "background_color": "#eef1e2", "theme_color": "#2b5822",
+        "background_color": "#ffffff", "theme_color": "#050507",
         "categories": ["os", "utilities"],
         "icons": [
             {"src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
@@ -1559,7 +2137,7 @@ def build():
             path = ROOT / (FILES[lang][key] if lang == "tr" else lang + "/" + FILES[lang][key])
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(out, encoding="utf-8")
-    print("Tum dosyalar Ankora 5.0 icin uretildi.")
+    print(f"Tum dosyalar Ankora {STABLE} icin uretildi.")
 
 
 if __name__ == "__main__":

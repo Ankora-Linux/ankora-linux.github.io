@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "ankora-5-0-8-surumu",
+      "title": "Ankora Linux 5.0.8 yayımlandı",
+      "date": "2026-12-17",
+      "category": "Surum",
+      "author": "Ankora Linux Ekibi",
+      "summary": "5.0.8 kararlı sürümü GitHub Releases üzerinde yayınlandı; ISO, .deb ve SHA256SUMS doğrulandı. 5.1 hazırlık aşamasında.",
+      "body": "Güncel kararlı sürüm 5.0.8. Yeni kurulumlar için ISO ve SHA256SUMS, 4.7.x ve 5.0.x sistemler için resmi .deb paketi GitHub Releases üzerinden indirilebilir. 5.1 henüz yayınlanmadı; etiket, ISO, .deb ve SHA256SUMS doğrulanmadan duyurulmayacak."
+    },
+    {
       "id": "ankora-5-0-6-surumu",
       "title": "Ankora Linux 5.0.6 yayimlandi",
       "date": "2026-12-13",
@@ -19,13 +28,13 @@
       "body": "Yeni kullanicilar indirme oncesinde AyazDE yuzlerini tarayicida deneyebilir, Bilgi Bankasi'ndan adim adim kurulum ve sorun giderme rehberlerine ulasabilir."
     },
     {
-      "id": "5.0.7 Çıktı!",
-      "title": "Ankora 5.0.7 Güncellemesi Ve Yaması Yayımlandı",
+      "id": "ankora-5-0-7-guncellemesi",
+      "title": "Ankora 5.0.7 Güncellemesi ve Yaması Yayımlandı",
       "date": "2026-12-17",
       "category": "Duyuru",
       "author": "Ankora Linux Ekibi",
-      "summary": "Ankora Lİnux 5.0.7 Yaması Yayımlandı \nSon İSO yu Ve KOdlarına Github Ve Sitemizden ULaşabilirsiniz.",
-      "body": "Yamayla Birlikte Gelen Son Değişiklikler:\n- Ankora Ai Düzeltmesi\n- Uygulamaların Birleştirilmesi Ve Mağazadaki Sorunların Düzeltilmesi\n- MEB Sertifika Hatasının Çözümü"
+      "summary": "Ankora Linux 5.0.7 yaması yayımlandı. Son ISO ve kaynak kodu GitHub ile sitemizden edinebilirsiniz.",
+      "body": "Yamayla gelen değişiklikler:\n- Ankora AI düzeltmesi\n- Uygulamaların birleştirilmesi ve mağaza sorunlarının düzeltilmesi\n- MEB sertifika hatasının çözümü"
     }
   ]
 }

@@ -1,4 +1,4 @@
-/* Ankora Linux 5.0.7 web davranislari: canli GitHub indirme sayaci, Bilgi Bankasi ve XSS-guvenli Haberler. */
+/* Ankora Linux web davranislari: canli GitHub indirme sayaci, Bilgi Bankasi ve XSS-guvenli Haberler. */
 (function () {
   "use strict";
   var doc = document;

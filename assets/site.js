@@ -1,4 +1,4 @@
-/* Ankora Linux 5.0 web sitesi: dort yuz temasi, mobil menu, ekran vitrini, AI ve magaza araclari. */
+/* Ankora Linux resmi web sitesi: dort yuz temasi, mobil menu, ekran vitrini, AI ve magaza araclari. */
 (function () {
   "use strict";
 
@@ -31,6 +31,85 @@
       writeCookie(key, value);
     }
   };
+
+  /* ------------------------------------------------------------------ Yuz / Tema Secici */
+  var themeBtn = doc.querySelector("[data-theme-btn]");
+  var themePanel = doc.getElementById("theme-panel");
+  var themeSets = Array.prototype.slice.call(doc.querySelectorAll("[data-set-theme]"));
+  var panelSets = themePanel
+    ? Array.prototype.slice.call(themePanel.querySelectorAll("[data-set-theme]"))
+    : themeSets;
+  var themeLabel = doc.querySelector("[data-theme-label]");
+  var darkQuery = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+  function normalizeTheme(value) {
+    if (value === "light") return "bostan";
+    if (value === "dark") return "bakir";
+    return VALID_THEMES.indexOf(value) !== -1 ? value : "bostan";
+  }
+
+  function resolvedTheme(pref) {
+    if (pref === "auto") return darkQuery && darkQuery.matches ? "bakir" : "bostan";
+    return pref;
+  }
+
+  function setTheme(pref, persist) {
+    pref = normalizeTheme(pref);
+    root.dataset.themePref = pref;
+    root.dataset.theme = resolvedTheme(pref);
+    if (persist !== false) store.set("ankora-theme", pref);
+    themeSets.forEach(function (btn) {
+      btn.setAttribute("aria-pressed", btn.getAttribute("data-set-theme") === pref ? "true" : "false");
+    });
+    if (themeLabel) {
+      var active = null;
+      panelSets.forEach(function (btn) {
+        if (btn.getAttribute("data-set-theme") === pref) active = btn;
+      });
+      themeLabel.textContent = active ? active.textContent.trim() : pref.charAt(0).toUpperCase() + pref.slice(1);
+    }
+  }
+
+  function setPanel(open) {
+    if (!themeBtn || !themePanel) return;
+    themeBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    themePanel.hidden = !open;
+  }
+
+  if (themeBtn && themePanel) {
+    themeBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setPanel(themePanel.hidden);
+    });
+    themeSets.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setTheme(btn.getAttribute("data-set-theme"), true);
+        setPanel(false);
+        if (themeBtn) themeBtn.focus();
+      });
+    });
+    doc.addEventListener("click", function (e) {
+      if (themePanel.hidden) return;
+      if (themePanel.contains(e.target) || themeBtn.contains(e.target)) return;
+      setPanel(false);
+    });
+    doc.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !themePanel.hidden) {
+        setPanel(false);
+        themeBtn.focus();
+      }
+    });
+  }
+
+  setTheme(store.get("ankora-theme") || root.dataset.themePref || "bostan", false);
+
+  if (darkQuery) {
+    var onSchemeChange = function () {
+      if (root.dataset.themePref === "auto") setTheme("auto", false);
+    };
+    if (darkQuery.addEventListener) darkQuery.addEventListener("change", onSchemeChange);
+    else if (darkQuery.addListener) darkQuery.addListener(onSchemeChange);
+  }
 
   /* ------------------------------------------------------------------ Mobil Menu */
   var menuBtn = doc.querySelector("[data-menu-btn]");

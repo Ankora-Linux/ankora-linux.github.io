@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Versiones: Ankora Linux 5.0</title>
-<meta name="description" content="Historial de Ankora Linux hasta la versión 5.0.0: Bostan por defecto, cuatro estilos visuales, Tauri 2.0 y Devuan 6 Excalibur.">
+<title>Centro de versiones y soporte: Ankora Linux 5.0.8 y preparación de 5.1</title>
+<meta name="description" content="Archivos verificados de Ankora Linux 5.0.8, rendimiento medido y problemas conocidos, canales de soporte y control de publicación de 5.1 aún no publicado.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#eef1e2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ankora-linux.github.io/es/versiones.html">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/surum-gecmisi.html">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/changelog.html">
@@ -21,7 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=508">
+<link rel="stylesheet" href="../assets/site-v5.css?v=508">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -30,15 +31,15 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Versiones: Ankora Linux 5.0">
-<meta property="og:description" content="Historial de Ankora Linux hasta la versión 5.0.0: Bostan por defecto, cuatro estilos visuales, Tauri 2.0 y Devuan 6 Excalibur.">
+<meta property="og:title" content="Centro de versiones y soporte: Ankora Linux 5.0.8 y preparación de 5.1">
+<meta property="og:description" content="Archivos verificados de Ankora Linux 5.0.8, rendimiento medido y problemas conocidos, canales de soporte y control de publicación de 5.1 aún no publicado.">
 <meta property="og:url" content="https://ankora-linux.github.io/es/versiones.html">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Versiones: Ankora Linux 5.0">
-<meta name="twitter:description" content="Historial de Ankora Linux hasta la versión 5.0.0: Bostan por defecto, cuatro estilos visuales, Tauri 2.0 y Devuan 6 Excalibur.">
+<meta name="twitter:title" content="Centro de versiones y soporte: Ankora Linux 5.0.8 y preparación de 5.1">
+<meta name="twitter:description" content="Archivos verificados de Ankora Linux 5.0.8, rendimiento medido y problemas conocidos, canales de soporte y control de publicación de 5.1 aún no publicado.">
 <meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -57,7 +58,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Versiones",
+      "name": "Versiones y soporte",
       "item": "https://ankora-linux.github.io/es/versiones.html"
     }
   ]
@@ -78,7 +79,7 @@
           <li><a href="index.html">Inicio</a></li>
           <li><a href="funciones.html">Funciones</a></li>
           <li><a href="seguridad.html">Seguridad</a></li>
-          <li><a href="versiones.html" aria-current="page">Versiones</a></li>
+          <li><a href="versiones.html" aria-current="page">Versiones y soporte</a></li>
           <li><a href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
@@ -117,7 +118,7 @@
           <li><a href="index.html">Inicio</a></li>
           <li><a href="funciones.html">Funciones</a></li>
           <li><a href="seguridad.html">Seguridad</a></li>
-          <li><a href="versiones.html">Versiones</a></li>
+          <li><a href="versiones.html">Versiones y soporte</a></li>
           <li><a href="contacto.html">Contacto</a></li>
           <li><a href="instalar.html">Descargar</a></li>
           <li><a href="faq.html">Preguntas</a></li>
@@ -128,25 +129,127 @@
 <main id="main">
   <div class="wrap">
     <div class="page-top">
-      <h1>Versiones y registro de cambios</h1>
-      <p class="lede">Hitos desde 01.0 hasta Ankora Linux 5.0.0.</p>
+      <p class="eyebrow">Centro de versiones y soporte</p>
+      <h1>Centro de versiones y soporte</h1>
+      <p class="lede">5.0.8 es la versión estable verificada. 5.1 está en preparación y no se mostrará como estable hasta cerrar el control de publicación.</p>
       <div class="btn-row" style="margin-top:24px">
-        <a class="btn btn-1" data-ankora-iso-dl="1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.2/ankora-linux-5.0.2-ayaz-amd64.iso" rel="noopener">Descargar Ankora 5.0.2 ISO (1,44 GB)</a>
+        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8" rel="noopener">GitHub Releases</a>
+        <a class="btn btn-2" href="instalar.html">Descargar</a>
       </div>
     </div>
   </div>
 
+  <section class="section" id="surum-merkezi">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Versión estable, próxima versión y canales de soporte</h2>
+      </div>
+      <div class="support-grid">
+        <article class="support-card">
+          <span class="decision-tag">Ankora Linux 5.0.8 (GPL-3.0)</span>
+          <h3>Versión estable: 5.0.8</h3>
+          <p>Publicada en GitHub Releases el 2026-12-17 19:19:38 UTC. La ISO, el .deb y SHA256SUMS se verificaron bajo la misma etiqueta.</p>
+          <p><a class="pillar-link" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8" rel="noopener">GitHub Releases &rarr;</a></p>
+        </article>
+        <article class="support-card support-card-next">
+          <span class="decision-tag">5.1 · en preparación</span>
+          <h3>Próxima versión: 5.1 · en preparación</h3>
+          <p>5.1 no se ha publicado. El PR de sincronización #41 está abierto y sin fusionar; el control de publicación está cerrado. No se ofrece enlace de descarga de 5.1 antes de completar el control.</p>
+          <h4>Control de publicación de 5.1</h4>
+          <ul class="gate-list">
+            <li>El PR de sincronización #41 debe revisarse y fusionarse.</li>
+            <li>Deben publicarse la etiqueta v5.1 y las notas de versión.</li>
+            <li>Deben subirse y verificarse la ISO, el .deb y SHA256SUMS.</li>
+            <li>La memoria en reposo y los problemas conocidos deben actualizarse con evidencia de medición.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section panel" id="olcum">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Rendimiento medido y problemas conocidos</p>
+        <h2>Objetivos y mediciones se muestran por separado</h2>
+        <p class="lede">La tabla solo recoge registros verificables. No existe medición en hardware físico para 5.1; ~750 MB es un objetivo, no un resultado medido.</p>
+      </div>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead>
+            <tr><th scope="col">Punto</th><th scope="col">Estado</th><th scope="col">Fuente o alcance</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Memoria en reposo de 5.1</td><td><span class="status-pill">No medida</span></td><td>5.1 no se ha publicado y no se ha medido en hardware.</td></tr>
+            <tr><td>Memoria en reposo de 5.0.8</td><td><span class="status-pill">Sin registro de medición</span></td><td>~750 MB es un objetivo y no se presenta como valor medido.</td></tr>
+            <tr><td>Archivos de 5.1</td><td><span class="status-pill">No listos</span></td><td>No se verificaron la etiqueta v5.1, ISO, .deb ni SHA256SUMS.</td></tr>
+            <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bytes</span></td><td>Publicado y verificado en GitHub Releases.</td></tr>
+            <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bytes</span></td><td>Publicado y verificado en GitHub Releases.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="split perf-notes">
+        <div>
+          <h3>Puntos abiertos conocidos</h3>
+          <ul class="issue-list">
+          <li>La sincronización de versión de 5.1 sigue abierta y sin fusionar en el PR #41; la etiqueta v5.1 y los archivos aún no existen.</li>
+          <li>No hay datos medidos de memoria en reposo, arranque o juegos para 5.1.</li>
+          <li>No se admite la actualización .deb en sitio de 4.6.x (Daedalus) a 5.x; se requiere instalación limpia desde ISO.</li>
+          <li>Los paquetes .deb oficiales cubren 4.7.x y 5.0.x; si falla, el actualizador vuelve al binario anterior.</li>
+          <li>Las tablas de HARDWARE.md son objetivos de soporte; no hay nueva verificación física publicada para 5.1.</li>
+          </ul>
+        </div>
+        <div class="note">
+          <p>Si se añade una medición, publique juntos equipo, núcleo, estilo de escritorio, comando y salida sin procesar. No publicamos cifras sin fuente.</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
+      <div class="section-head">
+        <h2>Archivos verificados de 5.0.8</h2>
+      </div>
+      <div class="asset-list">
+          <div class="asset-row"><strong>ISO</strong><span>ankora-linux-5.0.8-ayaz-amd64.iso · 1215168512 bytes</span></div>
+          <div class="asset-row"><strong>Paquete de escritorio</strong><span>ayaz-de-latest-amd64.deb · 11860180 bytes</span></div>
+          <div class="asset-row"><strong>Sumas de verificación</strong><span>SHA256SUMS · valores SHA-256 de ISO y .deb</span></div>
+      </div>
+      <p class="hash-note">ISO SHA-256: dc6838efe3e0de1630beca854f49939fffef72f69b96ddb7697ac274792eecaa · .deb SHA-256: d2580974de3db572aed5ed4d580e8050e891b9bd94edb78ad586f5c2ffaf0b48</p>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Canales de soporte</h2>
+      </div>
       <ul class="rows">
-        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>5.0.0: AyazDE 5.0</b><small>Bostan como predeterminado, 4 arquitecturas anti-slop (Bostan, Bakır, Cıvata, Arduvaz) más 4.7 Clásico, burbuja Ankora IA en cada estilo, contexto de 6 turnos y auditoría visual en las 20 ventanas sobre Devuan 6 y Linux 6.12 LTS.</small></span><span class="go">ver</span></a></li>
+          <li><a href="https://ankalab.flarum.cloud" rel="noopener"><span><b>Foro Ankora Lab</b><small>Ayuda comunitaria para instalación, controladores y uso diario.</small></span><span class="go">&#8599;</span></a></li>
+          <li><a href="https://github.com/Ankora-Linux/Ankora/issues" rel="noopener"><span><b>GitHub Issues</b><small>Errores reproducibles e informes de hardware.</small></span><span class="go">&#8599;</span></a></li>
+          <li><a href="mailto:linuxankora@gmail.com"><span><b>Correo de seguridad</b><small>Aviso privado antes de abrir un reporte público.</small></span><span class="go">&#8599;</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Historial de versiones (archivo)</h2>
+        <p class="lede">Las filas siguientes son el registro histórico de versiones anteriores. La versión estable actual es 5.0.8; el próximo objetivo es 5.1 en preparación.</p>
+      </div>
+      <ul class="rows">
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>5.0.8: AyazDE 5.0</b><small>correcciones de inicio de sesión y foco X11, Modo Ligero para equipos de 4 GB o menos, herramientas de desarrollo y novedades de tienda.</small></span><span class="go">ver</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.7.0: Bora</b><small>Migración a Devuan 6.0 Excalibur y Tauri 2.0 (WebKitGTK 4.1), binario único /usr/bin/ayaz-de, actualizador con rollback, 4 fondos fotográficos, GPG fijado y pruebas QEMU.</small></span><span class="go">ver</span></a></li>
-        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.6.0: Karayel</b><small>Optimización ZRAM, tienda de 559 paquetes, correcciones polkit, reloj sincronizado y contraste de menús.</small></span><span class="go">ver</span></a></li>
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.6.0: Karayel</b><small>Optimización ZRAM, tienda de 561 paquetes, correcciones polkit, reloj sincronizado y contraste de menús.</small></span><span class="go">ver</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.0: AyazDE</b><small>Edición 29 de octubre: limitador de pantalla de bloqueo, portapapeles protegido, ISO híbrida y tema Cumhuriyet.</small></span><span class="go">ver</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.7: AyazDE</b><small>Carpetas en el escritorio, clima en vivo, desinstalación limpia de certificado MEB y canal .deb.</small></span><span class="go">ver</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.6: AyazDE</b><small>Gestor de archivos mejorado, grabador USB/ISO y soporte ETAP.</small></span><span class="go">ver</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.5: AyazDE</b><small>Modo Eco RAM bajo 4 GB, automontaje udisks y descarga DOM en 30 s.</small></span><span class="go">ver</span></a></li>
-        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.0: AyazDE</b><small>Primer núcleo Rust Tauri 1.5 sobre SysVinit.</small></span><span class="go">ver</span></a></li>
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.0: AyazDE</b><small>Primer núcleo Rust Tauri sobre SysVinit.</small></span><span class="go">ver</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>2.0: AyazDE</b><small>Nacimiento del entorno Ayaz DE.</small></span><span class="go">ver</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>01.0: Primera versión</b><small>Base ligera sin telemetría.</small></span><span class="go">ver</span></a></li>
       </ul>
@@ -174,7 +277,7 @@
           <li><a href="funciones.html">Funciones</a></li>
           <li><a href="instalar.html">Descargar</a></li>
           <li><a href="seguridad.html">Seguridad</a></li>
-          <li><a href="versiones.html">Versiones</a></li>
+          <li><a href="versiones.html">Versiones y soporte</a></li>
         </ul>
       </div>
       <div>
@@ -195,12 +298,13 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0 (GPL-3.0)</span>
+      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
       <span><a href="../sitemap.xml">Mapa del sitio</a></span>
     </div>
   </div>
 </footer>
 
-<script src="../assets/site.js" defer></script>
+<script src="../assets/site.js?v=508" defer></script>
+<script src="../assets/site-v5.js?v=508" defer></script>
 </body>
 </html>

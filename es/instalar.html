@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Descargar e instalar: Ankora Linux 5.0</title>
-<meta name="description" content="Instale Ankora Linux 5.0 mediante ISO limpia, actualización .deb desde 4.7.x o instalación local de Ollama.">
+<title>Descargar, instalar y primeros 10 minutos: Ankora Linux 5.0.8</title>
+<meta name="description" content="Verifique la ISO de Ankora Linux 5.0.8, créela en USB, actualice 4.7.x y 5.0.x con el paquete .deb y siga los primeros 10 minutos tras instalar.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#eef1e2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ankora-linux.github.io/es/instalar.html">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/kurulum.html">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/install.html">
@@ -21,7 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=508">
+<link rel="stylesheet" href="../assets/site-v5.css?v=508">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -30,15 +31,15 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Descargar e instalar: Ankora Linux 5.0">
-<meta property="og:description" content="Instale Ankora Linux 5.0 mediante ISO limpia, actualización .deb desde 4.7.x o instalación local de Ollama.">
+<meta property="og:title" content="Descargar, instalar y primeros 10 minutos: Ankora Linux 5.0.8">
+<meta property="og:description" content="Verifique la ISO de Ankora Linux 5.0.8, créela en USB, actualice 4.7.x y 5.0.x con el paquete .deb y siga los primeros 10 minutos tras instalar.">
 <meta property="og:url" content="https://ankora-linux.github.io/es/instalar.html">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Descargar e instalar: Ankora Linux 5.0">
-<meta name="twitter:description" content="Instale Ankora Linux 5.0 mediante ISO limpia, actualización .deb desde 4.7.x o instalación local de Ollama.">
+<meta name="twitter:title" content="Descargar, instalar y primeros 10 minutos: Ankora Linux 5.0.8">
+<meta name="twitter:description" content="Verifique la ISO de Ankora Linux 5.0.8, créela en USB, actualice 4.7.x y 5.0.x con el paquete .deb y siga los primeros 10 minutos tras instalar.">
 <meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -78,7 +79,7 @@
           <li><a href="index.html">Inicio</a></li>
           <li><a href="funciones.html">Funciones</a></li>
           <li><a href="seguridad.html">Seguridad</a></li>
-          <li><a href="versiones.html">Versiones</a></li>
+          <li><a href="versiones.html">Versiones y soporte</a></li>
           <li><a href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
@@ -117,7 +118,7 @@
           <li><a href="index.html">Inicio</a></li>
           <li><a href="funciones.html">Funciones</a></li>
           <li><a href="seguridad.html">Seguridad</a></li>
-          <li><a href="versiones.html">Versiones</a></li>
+          <li><a href="versiones.html">Versiones y soporte</a></li>
           <li><a href="contacto.html">Contacto</a></li>
           <li><a href="instalar.html">Descargar</a></li>
           <li><a href="faq.html">Preguntas</a></li>
@@ -128,10 +129,11 @@
 <main id="main">
   <div class="wrap">
     <div class="page-top">
+      <p class="eyebrow">Primeros 10 minutos</p>
       <h1>Descargar e instalar</h1>
       <p class="lede">Elija instalación limpia mediante ISO, actualización .deb desde 4.7.x o configuración de Ollama local.</p>
       <div class="btn-row" style="margin-top:24px">
-        <a class="btn btn-1" data-ankora-iso-dl="1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.2/ankora-linux-5.0.2-ayaz-amd64.iso" rel="noopener">Descargar Ankora 5.0.2 ISO (1,44 GB)</a>
+        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener">Abrir lanzamientos 5.0</a>
         <a class="btn btn-2" href="https://github.com/Ankora-Linux/Ankora" rel="noopener">Código en GitHub</a>
       </div>
     </div>
@@ -140,6 +142,7 @@
   <section class="section">
     <div class="wrap">
       <div class="section-head">
+        <p class="eyebrow">Requisitos</p>
         <h2>Perfil de hardware</h2>
       </div>
       <ul class="checklist">
@@ -154,6 +157,7 @@
   <section class="section panel">
     <div class="wrap">
       <div class="section-head">
+        <p class="eyebrow">Pasos</p>
         <h2>Listo en tres pasos</h2>
       </div>
       <ol class="steps">
@@ -164,9 +168,29 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" id="first-10-minutes">
     <div class="wrap">
       <div class="section-head">
+        <p class="eyebrow">Primeros 10 minutos</p>
+        <h2>Sus primeros diez minutos tras instalar</h2>
+        <p class="lede">Seis pasos breves para una instalación nueva de Ankora. No hace falta memorizar comandos; todo se completa desde ventanas de AyazDE.</p>
+      </div>
+      <ol class="steps ten-steps">
+        <li><h3>Verifique el USB en vivo</h3><p>Compruebe SHA256SUMS antes de escribir, arranque desde USB y pruebe pantalla, red y sonido.</p></li>
+        <li><h3>Revise red y reloj</h3><p>Conecte Wi-Fi o Ethernet y confirme fecha, zona horaria y distribución del teclado.</p></li>
+        <li><h3>Ejecute actualizaciones</h3><p>Abra Ayaz Updater y aplique las actualizaciones. No apague antes de terminar.</p></li>
+        <li><h3>Elija su estilo</h3><p>Pruebe Bostan, Bakır, Cıvata y Arduvaz; ajuste legibilidad y posición del panel.</p></li>
+        <li><h3>Instale aplicaciones diarias</h3><p>Añada navegador, oficina y multimedia desde Software Center. Ollama local se recomienda solo con 8 GB de RAM o más.</p></li>
+        <li><h3>Guarde copia y pida ayuda</h3><p>Respalde sus archivos; si necesita ayuda, incluya Ankora Report y los pasos exactos en el foro.</p></li>
+      </ol>
+      <p class="cmp-note">Los comandos detallados y las notas de actualización de 4.6.x, 4.7.x y 5.0.x continúan más abajo en esta página.</p>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Terminal</p>
         <h2>Comandos de instalación y mejora</h2>
       </div>
       <div class="chip-row" role="group" aria-label="Comandos de instalación y mejora">
@@ -213,7 +237,7 @@ lsblk -o NAME,SIZE,TRAN,RM</code></pre>
           <li><a href="funciones.html">Funciones</a></li>
           <li><a href="instalar.html">Descargar</a></li>
           <li><a href="seguridad.html">Seguridad</a></li>
-          <li><a href="versiones.html">Versiones</a></li>
+          <li><a href="versiones.html">Versiones y soporte</a></li>
         </ul>
       </div>
       <div>
@@ -234,12 +258,13 @@ lsblk -o NAME,SIZE,TRAN,RM</code></pre>
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0 (GPL-3.0)</span>
+      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
       <span><a href="../sitemap.xml">Mapa del sitio</a></span>
     </div>
   </div>
 </footer>
 
-<script src="../assets/site.js" defer></script>
+<script src="../assets/site.js?v=508" defer></script>
+<script src="../assets/site-v5.js?v=508" defer></script>
 </body>
 </html>

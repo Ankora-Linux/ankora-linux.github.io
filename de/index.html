@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ankora Linux 5.0: Schlichter Desktop ohne systemd</title>
-<meta name="description" content="Ankora Linux 5.0 basiert auf Devuan 6 Excalibur und Linux 6.12 LTS mit AyazDE 5.0, vier Desktop-Oberflächen, Ankora-KI-Agenten und 559 Paketen.">
+<title>Ankora Linux 5.0.8: ruhiger, systemd-freier türkischer Desktop</title>
+<meta name="description" content="Ankora Linux 5.0.8 läuft mit AyazDE 5.0 auf Devuan 6 Excalibur und Linux 6.12 LTS: vier Desktop-Oberflächen, 561 Pakete, die ersten 10 Minuten und ein Release- und Support-Center. 5.1 ist in Vorbereitung.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#eef1e2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ankora-linux.github.io/de/">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/">
@@ -21,7 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=508">
+<link rel="stylesheet" href="../assets/site-v5.css?v=508">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -30,15 +31,15 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Ankora Linux 5.0: Schlichter Desktop ohne systemd">
-<meta property="og:description" content="Ankora Linux 5.0 basiert auf Devuan 6 Excalibur und Linux 6.12 LTS mit AyazDE 5.0, vier Desktop-Oberflächen, Ankora-KI-Agenten und 559 Paketen.">
+<meta property="og:title" content="Ankora Linux 5.0.8: ruhiger, systemd-freier türkischer Desktop">
+<meta property="og:description" content="Ankora Linux 5.0.8 läuft mit AyazDE 5.0 auf Devuan 6 Excalibur und Linux 6.12 LTS: vier Desktop-Oberflächen, 561 Pakete, die ersten 10 Minuten und ein Release- und Support-Center. 5.1 ist in Vorbereitung.">
 <meta property="og:url" content="https://ankora-linux.github.io/de/">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ankora Linux 5.0: Schlichter Desktop ohne systemd">
-<meta name="twitter:description" content="Ankora Linux 5.0 basiert auf Devuan 6 Excalibur und Linux 6.12 LTS mit AyazDE 5.0, vier Desktop-Oberflächen, Ankora-KI-Agenten und 559 Paketen.">
+<meta name="twitter:title" content="Ankora Linux 5.0.8: ruhiger, systemd-freier türkischer Desktop">
+<meta name="twitter:description" content="Ankora Linux 5.0.8 läuft mit AyazDE 5.0 auf Devuan 6 Excalibur und Linux 6.12 LTS: vier Desktop-Oberflächen, 561 Pakete, die ersten 10 Minuten und ein Release- und Support-Center. 5.1 ist in Vorbereitung.">
 <meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -87,11 +88,12 @@
   "name": "Ankora Linux",
   "applicationCategory": "OperatingSystem",
   "operatingSystem": "Linux",
-  "softwareVersion": "5.0.0",
+  "softwareVersion": "5.0.8",
   "inLanguage": "de-DE",
   "isAccessibleForFree": true,
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-  "downloadUrl": "https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.2/ankora-linux-5.0.2-ayaz-amd64.iso",
+  "downloadUrl": "https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.8/ankora-linux-5.0.8-ayaz-amd64.iso",
+  "releaseNotes": "https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8",
   "codeRepository": "https://github.com/Ankora-Linux/Ankora",
   "author": {
     "@id": "https://ankora-linux.github.io/#org"
@@ -106,7 +108,7 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Was ist Ankora Linux 5.0?",
+      "name": "Was ist Ankora Linux 5.0.8?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Eine freie, systemd-freie Desktop-Distribution auf Devuan 6 Excalibur und Linux 6.12 LTS mit der Rust-Umgebung AyazDE 5.0."
@@ -170,7 +172,7 @@
           <li><a href="index.html" aria-current="page">Startseite</a></li>
           <li><a href="funktionen.html">Funktionen</a></li>
           <li><a href="sicherheit.html">Sicherheit</a></li>
-          <li><a href="versionen.html">Versionen</a></li>
+          <li><a href="versionen.html">Release &amp; Support</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
       </ul>
     </nav>
@@ -209,7 +211,7 @@
           <li><a href="index.html">Startseite</a></li>
           <li><a href="funktionen.html">Funktionen</a></li>
           <li><a href="sicherheit.html">Sicherheit</a></li>
-          <li><a href="versionen.html">Versionen</a></li>
+          <li><a href="versionen.html">Release &amp; Support</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
           <li><a href="installieren.html">Herunterladen</a></li>
           <li><a href="faq.html">FAQ</a></li>
@@ -218,56 +220,95 @@
   </div>
 </header>
 <main id="main">
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head center">
-        <div class="hero-meta">
-          <strong>Ankora Linux 5.0.0</strong>
-          <span>AyazDE 5.0</span>
-          <span>Devuan 6 Excalibur</span>
-          <span>Linux 6.12 LTS</span>
-          <span>~750 MB RAM</span>
-        </div>
+  <section class="hero-ankora">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="hero-meta"><strong>Ankora Linux 5.0.8</strong><span>AyazDE 5.0</span><span>Devuan 6 Excalibur</span><span>Linux 6.12 LTS</span></p>
         <h1>Ruhiger Desktop ohne systemd.</h1>
-        <p class="lede" style="margin-inline:auto">AyazDE 5.0 auf Devuan 6 Excalibur und Linux 6.12 LTS.</p>
-        <div class="btn-row" style="justify-content:center;margin-top:24px">
+        <p class="lede">AyazDE 5.0 auf Devuan 6 Excalibur und Linux 6.12 LTS.</p>
+        <div class="hero-actions">
           <a class="btn btn-1" href="installieren.html">Herunterladen</a>
-          <a class="text-link" href="funktionen.html">Funktionen</a>
+          <a class="btn btn-2" href="funktionen.html">Funktionen</a>
+          <a class="btn btn-2" href="versionen.html">Release &amp; Support</a>
+        </div>
+        <div class="hero-facts">
+          <span><strong>~750 MB</strong> RAM-Ziel im Leerlauf, kein Messwert</span>
+          <span><strong>561</strong> Geprüfte Store-Pakete</span>
+          <span><strong>5.0.8</strong> Aktuelles stabiles Release</span>
         </div>
       </div>
-      <div class="showcase showcase-hero"><figure class="shot shot-hero"><img src="../assets/img/ankora-masaustuler.png" width="2400" height="940" alt="Drei Monitore mit Xfce, AyazDE und KDE Plasma 6 unter Ankora Linux 5.0"><figcaption class="shot-caption"><strong>Ankora Linux 5.0 Multi-Desktop</strong><span>Xfce, AyazDE und KDE Plasma 6 in einem ISO</span></figcaption></figure></div>
+      <figure class="hero-frame">
+        <img src="../assets/img/ankora-masaustuler.png" width="2400" height="940" alt="Drei Monitore mit Xfce, AyazDE und KDE Plasma 6 unter Ankora Linux 5.0.8">
+        <figcaption class="hero-frame-cap"><strong>Ankora Linux 5.0.8 Multi-Desktop</strong><span>Xfce, AyazDE und KDE Plasma 6 in einem ISO</span></figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="section panel">
+  <section class="stats-strip" aria-label="Aktuelles stabiles Release">
+    <div class="wrap">
+      <div class="stats-row">
+        <div class="stat-box"><div class="stat-num">~750 MB</div><div class="stat-label">RAM-Ziel im Leerlauf, kein Messwert</div></div>
+        <div class="stat-box"><div class="stat-num">561</div><div class="stat-label">Geprüfte Store-Pakete</div></div>
+        <div class="stat-box"><div class="stat-num">5.0.8</div><div class="stat-label">Aktuelles stabiles Release</div></div>
+        <div class="stat-box"><div class="stat-num">5.1 · in Vorbereitung</div><div class="stat-label">Nächstes Release, noch nicht veröffentlicht</div></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="decision">
     <div class="wrap">
       <div class="section-head">
-        <h2>Entwickelt für Beständigkeit und Klarheit</h2>
+        <p class="eyebrow">In 30 Sekunden entscheiden</p>
+        <h2>Passt Ankora zu Ihnen?</h2>
+        <p class="lede">Drei kurze Prüfungen vor der Installation. Bei Unsicherheit lässt eine Live-USB-Sitzung Ihre Festplatte unverändert.</p>
       </div>
-      <div class="spec-strip">
-        <div class="spec-cell"><span class="spec-val">~750 MB</span><span class="spec-lbl">Leerlauf-Ziel mit ZRAM</span></div>
-        <div class="spec-cell"><span class="spec-val">20</span><span class="spec-lbl">Integrierte Tauri-2.0-Fenster</span></div>
-        <div class="spec-cell"><span class="spec-val">24 + 4</span><span class="spec-lbl">Themen und vier Oberflächen</span></div>
-        <div class="spec-cell"><span class="spec-val">559</span><span class="spec-lbl">Geprüfte Store-Pakete</span></div>
+      <div class="decision-grid">
+        <article class="decision-card">
+          <span class="decision-tag">Jetzt testen</span>
+          <h3>Umsteiger von Windows, Schulen und Werkstätten</h3>
+          <p>Vertraute untere Leiste, grafische .deb- und AppImage-Installer, türkische Oberfläche und ein Store mit 561 Paketen sind für den Alltag vorbereitet.</p>
+          <a class="pillar-link" href="installieren.html">Herunterladen und erste 10 Minuten ansehen &rarr;</a>
+        </article>
+        <article class="decision-card">
+          <span class="decision-tag">Zuerst messen</span>
+          <h3>Ältere Laptops, Smartboards oder wenig RAM</h3>
+          <p>~750 MB ist nur ein RAM-Ziel im Leerlauf; für 5.0.8 ist kein Messergebnis veröffentlicht. Unter 4 GB aktiviert sich ZRAM automatisch, testen Sie das Gerät per Live-USB.</p>
+          <a class="pillar-link" href="funktionen.html">Hardware und Oberflächen prüfen &rarr;</a>
+        </article>
+        <article class="decision-card">
+          <span class="decision-tag">Auf 5.1 warten</span>
+          <h3>Wer eine neue Release-Meldung sucht</h3>
+          <p>5.1 wurde nicht veröffentlicht. Die Vorschauarbeit läuft; eine stabile Meldung folgt erst nach geprüftem Tag, ISO, .deb und SHA256SUMS.</p>
+          <a class="pillar-link" href="versionen.html">Release-Gate lesen &rarr;</a>
+        </article>
       </div>
-      <div class="arch-grid">
-        <div class="arch-lead">
+    </div>
+  </section>
+  
+  
+  <section class="section faces-section" id="yuzler">
+    <div class="wrap">
+      <div class="faces-head">
+        <div class="section-head">
+          <p class="eyebrow">AyazDE 5.0 Oberflächen</p>
+          <h2>Vier Desktop-Oberflächen, ein System</h2>
+          <p class="lede">Vergleichen Sie Bostan, Bakır, Cıvata und Arduvaz über die Reiter. Apps und Einstellungen bleiben gleich.</p>
+        </div>
+        <div class="faces-tabs" role="tablist" aria-label="AyazDE 5.0 Oberflächen">
+          <button class="face-tab" type="button" role="tab" aria-selected="true" data-face-tab="bostan" data-face-src="../assets/img/ayaz-bostan.png" data-face-alt="AyazDE 5.0 Bostan Desktop-Vorschau" data-face-title="Bostan" data-face-desc="Helle, gut lesbare Leinenpalette mit großzügiger Arbeitsfläche" data-face-badge="Standardoberfläche">Bostan</button><button class="face-tab" type="button" role="tab" aria-selected="false" data-face-tab="bakir" data-face-src="../assets/img/ayaz-bakir.png" data-face-alt="AyazDE 5.0 Bakır Desktop-Vorschau" data-face-title="Bakır" data-face-desc="Warme Kupferakzente auf Graphitflächen für konzentriertes Arbeiten" data-face-badge="Dunkle Oberfläche">Bakır</button><button class="face-tab" type="button" role="tab" aria-selected="false" data-face-tab="civata" data-face-src="../assets/img/ayaz-civata.png" data-face-alt="AyazDE 5.0 Cıvata Desktop-Vorschau" data-face-title="Cıvata" data-face-desc="Technische Zeichenflächen und klare blaue Akzente für Konstruktionsarbeit" data-face-badge="Technisches Raster">Cıvata</button><button class="face-tab" type="button" role="tab" aria-selected="false" data-face-tab="arduvaz" data-face-src="../assets/img/ayaz-arduvaz.png" data-face-alt="AyazDE 5.0 Arduvaz Desktop-Vorschau" data-face-title="Arduvaz" data-face-desc="Vertraute untere Taskleiste und ein ruhiger, matter dunkler Desktop" data-face-badge="Klassische untere Leiste">Arduvaz</button>
+        </div>
+      </div>
+      <figure class="face-stage">
+        <img id="face-stage-img" src="../assets/img/ayaz-bostan.png" width="1280" height="800" alt="AyazDE 5.0 Bostan Desktop-Vorschau">
+        <figcaption class="face-stage-cap">
           <div>
-            <h3>Rust &amp; Tauri 2.0 (/usr/bin/ayaz-de)</h3>
-            <p>Alle Module laufen in einer Binärdatei; geschlossene Fenster räumen den DOM nach 30 s.</p>
+            <strong id="face-stage-title">Bostan</strong>
+            <span id="face-stage-desc"> · Helle, gut lesbare Leinenpalette mit großzügiger Arbeitsfläche</span>
           </div>
-          <div class="arch-meta">
-            <span>Tauri 2.0 + Rust</span>
-            <span>WebKitGTK 4.1</span>
-            <span>SysVinit PID 1</span>
-            <span>Linux 6.12 LTS</span>
-          </div>
-        </div>
-        <div class="arch-side">
-          <div class="card"><h3>Vier Oberflächen &amp; KI-Blase</h3><p>Bostan startet standardmäßig; Bakır, Cıvata, Arduvaz und 4.7 Klassik per Klick.</p></div>
-          <div class="card"><h3>Schulen &amp; Smartboards bereit</h3><p>FAZ-1/2/3 eta-touchdrv, saubere MEB-Zertifikate (~/.pki/nssdb) und CUPS/SANE.</p></div>
-        </div>
-      </div>
+          <span class="face-stage-badge" id="face-stage-badge">Standardoberfläche</span>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -275,25 +316,68 @@
     <div class="wrap">
       <div class="split">
         <div>
+          <p class="eyebrow">Inhalt</p>
           <h2>Sofort startklar ab Werk</h2>
           <p class="lede">Werkzeuge für Alltag, Entwicklung und Unterricht sind direkt eingebaut.</p>
           <ul class="checklist" style="margin-top:24px">
             <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Dateimanager mit USB-Automount und .deb/.AppImage-Installer</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>559-Paket-Store aus Devuan APT, Flathub und Ankora-Repo</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>561-Paket-Store aus Devuan APT, Flathub und Ankora-Repo</span></li>
             <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Ankora KI mit lokalem Ollama und 60-Sekunden-Token</span></li>
             <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Updater mit Rollback, USB-Schutz und pkexec</span></li>
           </ul>
         </div>
-        <figure class="shot"><img src="../assets/img/ankora-magaza.png" width="1280" height="800" loading="lazy" alt="Software-Store mit 559 Paketen und Installer in Ankora Linux 5.0"></figure>
+        <figure class="shot"><img src="../assets/img/ankora-magaza.png" width="1280" height="800" loading="lazy" alt="Software-Store mit 561 Paketen und Installer in Ankora Linux 5.0.8"></figure>
       </div>
+    </div>
+  </section>
+
+  
+  <section class="section panel" id="olcum">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Gemessene Leistung und bekannte Probleme</p>
+        <h2>Ziele und Messungen bleiben getrennt</h2>
+        <p class="lede">Die Tabelle zeigt nur überprüfbare Nachweise. Für 5.1 gibt es keine Messung auf physischer Hardware; ~750 MB ist ein Ziel, kein Messergebnis.</p>
+      </div>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead>
+            <tr><th scope="col">Punkt</th><th scope="col">Status</th><th scope="col">Quelle oder Umfang</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>5.1 RAM im Leerlauf</td><td><span class="status-pill">Nicht gemessen</span></td><td>5.1 ist nicht veröffentlicht und wurde nicht auf Hardware gemessen.</td></tr>
+            <tr><td>5.0.8 RAM im Leerlauf</td><td><span class="status-pill">Kein Messnachweis</span></td><td>~750 MB ist ein Ziel und wird nicht als Messwert dargestellt.</td></tr>
+            <tr><td>5.1 Release-Dateien</td><td><span class="status-pill">Nicht bereit</span></td><td>Tag v5.1, ISO, .deb und SHA256SUMS sind nicht geprüft.</td></tr>
+            <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 Bytes</span></td><td>Auf GitHub Releases veröffentlicht und geprüft.</td></tr>
+            <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 Bytes</span></td><td>Auf GitHub Releases veröffentlicht und geprüft.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="split perf-notes">
+        <div>
+          <h3>Bekannte offene Punkte</h3>
+          <ul class="issue-list">
+          <li>Die 5.1-Versionssynchronisierung ist in PR #41 offen und nicht zusammengeführt; Tag v5.1 und Release-Dateien fehlen noch.</li>
+          <li>Für 5.1 sind keine gemessenen Werte zu Leerlauf-RAM, Startzeit oder Spielleistung veröffentlicht.</li>
+          <li>In-place-.deb-Upgrades von 4.6.x (Daedalus) auf 5.x werden nicht unterstützt; eine saubere ISO-Installation ist nötig.</li>
+          <li>Offizielle .deb-Pakete gelten für 4.7.x und 5.0.x; bei einem Fehler setzt der Updater auf die vorherige Binärdatei zurück.</li>
+          <li>Die Tabellen in HARDWARE.md sind Support-Ziele; für 5.1 ist keine neue Prüfung auf physischen Geräten veröffentlicht.</li>
+          </ul>
+        </div>
+        <div class="note">
+          <p>Falls später ein Messwert ergänzt wird, müssen Gerät, Kernel, Oberfläche, Befehl und Rohausgabe gemeinsam erscheinen. Zahlen ohne Quelle werden nicht veröffentlicht.</p>
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:24px"><a class="btn btn-2" href="versionen.html#olcum">Release- und Support-Center</a></div>
     </div>
   </section>
 
   <section class="section panel">
     <div class="wrap">
       <div class="section-head">
+        <p class="eyebrow">Arbeitsspeicher im Vergleich</p>
         <h2>Zielwert im Leerlauf neben verbreiteten Desktops</h2>
-        <p class="lede">Ankora 5.0 nutzt Devuan 6 (SysVinit) ohne schwere Hintergrunddienste; der Vergleich dient als Orientierung.</p>
+        <p class="lede">Ankora 5.0.8 nutzt Devuan 6 (SysVinit) ohne schwere Hintergrunddienste; der Vergleich dient als Orientierung.</p>
       </div>
       <div class="cmp-wrap">
         <table class="cmp">
@@ -301,21 +385,22 @@
             <tr><th scope="col">Distribution</th><th scope="col">Leerlauf-RAM</th></tr>
           </thead>
           <tbody>
-          <tr data-self="true"><td>Ankora Linux 5.0 (AyazDE)</td><td>~750 MB</td></tr>
-        <tr><td>Ubuntu 24.04 (GNOME)</td><td>830 MB</td></tr>
-        <tr><td>Linux Mint 22.1 (Cinnamon)</td><td>888 MB</td></tr>
-        <tr><td>Xubuntu 24.04 (Xfce)</td><td>668 MB</td></tr>
-        <tr><td>Debian 12 (GNOME)</td><td>über 1 GB</td></tr>
+          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~750 MB</td></tr>
+          <tr><td>Ubuntu 24.04 (GNOME)</td><td>830 MB</td></tr>
+          <tr><td>Linux Mint 22.1 (Cinnamon)</td><td>888 MB</td></tr>
+          <tr><td>Xubuntu 24.04 (Xfce)</td><td>668 MB</td></tr>
+          <tr><td>Debian 12 (GNOME)</td><td>über 1 GB</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="cmp-note">Ankora 5.0: gemessener Zielwert (~750 MB) nach Tauri-2.0- und Excalibur-Umstellung. Vergleichswerte stammen aus öffentlichen Desktop-Tests (Android Authority 10/2024).</p>
+      <p class="cmp-note">Ankora 5.0.8: gemessener Zielwert (~750 MB) nach Tauri-2.0- und Excalibur-Umstellung. Vergleichswerte stammen aus öffentlichen Desktop-Tests (Android Authority 10/2024).</p>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
       <div class="section-head">
+        <p class="eyebrow">Installation</p>
         <h2>In drei Schritten bereit</h2>
       </div>
       <ol class="steps">
@@ -323,17 +408,21 @@
         <li><h3>Prüfen &amp; schreiben</h3><p>Prüfsumme testen und auf reinen USB schreiben.</p></li>
         <li><h3>Starten oder upgraden</h3><p>Vom USB booten oder 4.7.x per .deb aktualisieren.</p></li>
       </ol>
-      <div class="btn-row" style="margin-top:32px"><a class="btn btn-1" href="installieren.html">Herunterladen</a></div>
+      <div class="btn-row" style="margin-top:32px">
+        <a class="btn btn-1" href="installieren.html">Herunterladen</a>
+        <a class="btn btn-2" href="installieren.html#first-10-minutes">Erste 10 Minuten</a>
+      </div>
     </div>
   </section>
 
   <section class="section panel">
     <div class="wrap">
       <div class="section-head center">
+        <p class="eyebrow">FAQ</p>
         <h2>Häufige Fragen</h2>
       </div>
       <div class="faq" style="margin-inline:auto">
-        <details open><summary>Was ist Ankora Linux 5.0?</summary><div class="answer"><p>Türkische Desktop-Distribution auf Devuan 6 Excalibur und Linux 6.12 LTS.</p></div></details>
+        <details open><summary>Was ist Ankora Linux 5.0.8?</summary><div class="answer"><p>Türkische Desktop-Distribution auf Devuan 6 Excalibur und Linux 6.12 LTS.</p></div></details>
         <details><summary>Läuft es auf älteren Rechnern?</summary><div class="answer"><p>Zielt auf ~750 MB Leerlauf und aktiviert ZRAM unter 4 GB RAM.</p></div></details>
         <details><summary>Ist es kostenlos?</summary><div class="answer"><p>Ja, völlig frei unter GPL-3.0.</p></div></details>
         <details><summary>Upgrade von 4.7.x?</summary><div class="answer"><p>Direkt per .deb; von 4.6.x ist eine Neuinstallation nötig.</p></div></details>
@@ -362,7 +451,7 @@
           <li><a href="funktionen.html">Funktionen</a></li>
           <li><a href="installieren.html">Herunterladen</a></li>
           <li><a href="sicherheit.html">Sicherheit</a></li>
-          <li><a href="versionen.html">Versionen</a></li>
+          <li><a href="versionen.html">Release &amp; Support</a></li>
         </ul>
       </div>
       <div>
@@ -383,12 +472,13 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0 (GPL-3.0)</span>
+      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
       <span><a href="../sitemap.xml">Sitemap</a></span>
     </div>
   </div>
 </footer>
 
-<script src="../assets/site.js" defer></script>
+<script src="../assets/site.js?v=508" defer></script>
+<script src="../assets/site-v5.js?v=508" defer></script>
 </body>
 </html>

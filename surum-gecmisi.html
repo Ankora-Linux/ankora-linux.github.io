@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sürümler: Ankora Linux 5.0</title>
-<meta name="description" content="Ankora Linux 01.0’dan 5.0.0’a kadar tüm sürümler ve yenilikler.">
+<title>Sürüm ve Destek Merkezi: Ankora Linux 5.0.8 ve 5.1 hazırlık</title>
+<meta name="description" content="Ankora Linux 5.0.8 doğrulanmış sürüm dosyaları, ölçülen performans ve bilinen sorunlar, destek kanalları ve henüz yayınlanmayan 5.1 sürüm kapısı.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f8fafc">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ankora-linux.github.io/surum-gecmisi.html">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/surum-gecmisi.html">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/changelog.html">
@@ -16,10 +17,12 @@
 <link rel="alternate" hreflang="es" href="https://ankora-linux.github.io/es/versiones.html">
 <link rel="alternate" hreflang="ru" href="https://ankora-linux.github.io/ru/versii.html">
 <link rel="alternate" hreflang="x-default" href="https://ankora-linux.github.io/surum-gecmisi.html">
+<script>(function(){var r=document.documentElement;function g(k){var v=null;try{v=localStorage.getItem(k)}catch(e){}if(!v){var m=(document.cookie||'').match(new RegExp('(?:^|; )'+k+'=([^;]*)'));if(m){try{v=decodeURIComponent(m[1])}catch(e){v=m[1]}}}return v}var t=g('ankora-theme')||'bostan';if(t==='light')t='bostan';if(t==='dark')t='bakir';if(['bostan','bakir','civata','arduvaz','auto'].indexOf(t)<0)t='bostan';r.dataset.themePref=t;r.dataset.theme=(t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'bakir':'bostan'):t);})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=509">
+<link rel="stylesheet" href="assets/site.css?v=508">
+<link rel="stylesheet" href="assets/site-v5.css?v=508">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -28,15 +31,15 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Sürümler: Ankora Linux 5.0">
-<meta property="og:description" content="Ankora Linux 01.0’dan 5.0.0’a kadar tüm sürümler ve yenilikler.">
+<meta property="og:title" content="Sürüm ve Destek Merkezi: Ankora Linux 5.0.8 ve 5.1 hazırlık">
+<meta property="og:description" content="Ankora Linux 5.0.8 doğrulanmış sürüm dosyaları, ölçülen performans ve bilinen sorunlar, destek kanalları ve henüz yayınlanmayan 5.1 sürüm kapısı.">
 <meta property="og:url" content="https://ankora-linux.github.io/surum-gecmisi.html">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sürümler: Ankora Linux 5.0">
-<meta name="twitter:description" content="Ankora Linux 01.0’dan 5.0.0’a kadar tüm sürümler ve yenilikler.">
+<meta name="twitter:title" content="Sürüm ve Destek Merkezi: Ankora Linux 5.0.8 ve 5.1 hazırlık">
+<meta name="twitter:description" content="Ankora Linux 5.0.8 doğrulanmış sürüm dosyaları, ölçülen performans ve bilinen sorunlar, destek kanalları ve henüz yayınlanmayan 5.1 sürüm kapısı.">
 <meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -55,7 +58,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Sürümler",
+      "name": "Sürüm ve Destek",
       "item": "https://ankora-linux.github.io/surum-gecmisi.html"
     }
   ]
@@ -71,7 +74,15 @@
       <img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
       <span>Ankora Linux</span>
     </a>
-    <nav class="nav" aria-label="Ana gezinme"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html" aria-current="page">Sürümler</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li><li><a href="iletisim.html">İletişim</a></li></ul></nav>
+    <nav class="nav" aria-label="Ana gezinme">
+      <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="ozellikler.html">Özellikler</a></li>
+          <li><a href="guvenlik.html">Güvenlik</a></li>
+          <li><a href="surum-gecmisi.html" aria-current="page">Sürüm ve Destek</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
     <a class="btn btn-1 head-cta" href="kurulum.html">İndir</a>
     <details class="langmenu">
       <summary aria-label="Dil" title="Dil">
@@ -86,6 +97,15 @@
             <li><a href="ru/versii.html" hreflang="ru" lang="ru">Русский</a></li>
       </ul>
     </details>
+    <div class="tools">
+      <button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Yüz / Tema" title="Yüz / Tema">
+        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg>
+        <span data-theme-label>Bostan</span>
+      </button>
+      <div class="tpanel" id="theme-panel" hidden>
+        <h4>Site ve Masaüstü Yüzü</h4>
+        <div class="trow"><button class="tset" type="button" data-set-theme="bostan" aria-pressed="false">Bostan</button><button class="tset" type="button" data-set-theme="bakir" aria-pressed="false">Bakır</button><button class="tset" type="button" data-set-theme="civata" aria-pressed="false">Cıvata</button><button class="tset" type="button" data-set-theme="arduvaz" aria-pressed="false">Arduvaz</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="false">Sistem</button></div>
+      </div>
     </div>
     <button class="menu-btn" type="button" data-menu-btn aria-expanded="false"
             aria-controls="menu-sheet" aria-label="Menüyü aç">
@@ -98,7 +118,7 @@
           <li><a href="index.html">Ana sayfa</a></li>
           <li><a href="ozellikler.html">Özellikler</a></li>
           <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürümler</a></li>
+          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
           <li><a href="kurulum.html">İndir</a></li>
           <li><a href="sss.html">SSS</a></li>
@@ -109,25 +129,127 @@
 <main id="main">
   <div class="wrap">
     <div class="page-top">
-      <h1>Sürümler ve Değişiklikler</h1>
-      <p class="lede">01.0’dan güncel Ankora Linux 5.0.0 sürümüne kadar gelişim geçmişi.</p>
+      <p class="eyebrow">Sürüm ve Destek Merkezi</p>
+      <h1>Sürüm ve Destek Merkezi</h1>
+      <p class="lede">5.0.8 doğrulanmış kararlı sürümdür. 5.1 hazırlık aşamasındadır ve yayın kapısı kapanmadan kararlı sürüm olarak gösterilmez.</p>
       <div class="btn-row" style="margin-top:24px">
-        <a class="btn btn-1" data-ankora-iso-dl="1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.2/ankora-linux-5.0.2-ayaz-amd64.iso" rel="noopener">Ankora 5.0.2 ISO İndir (1.44 GB)</a>
+        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8" rel="noopener">GitHub Releases</a>
+        <a class="btn btn-2" href="kurulum.html">İndir</a>
       </div>
     </div>
   </div>
 
+  <section class="section" id="surum-merkezi">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Kararlı sürüm, sonraki sürüm ve destek kanalları</h2>
+      </div>
+      <div class="support-grid">
+        <article class="support-card">
+          <span class="decision-tag">Ankora Linux 5.0.8 (GPL-3.0)</span>
+          <h3>Kararlı sürüm: 5.0.8</h3>
+          <p>GitHub Releases üzerinde 2026-12-17 19:19:38 UTC zamanında yayınlandı. ISO, .deb ve SHA256SUMS aynı sürüm etiketi altında doğrulandı.</p>
+          <p><a class="pillar-link" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8" rel="noopener">GitHub Releases &rarr;</a></p>
+        </article>
+        <article class="support-card support-card-next">
+          <span class="decision-tag">5.1 · hazırlık</span>
+          <h3>Sonraki sürüm: 5.1 · hazırlık</h3>
+          <p>5.1 henüz yayınlanmadı. Sürüm eşitleme PR'ı #41 açık ve birleştirilmemiş; yayın kapısı kapalı. Sürüm kapısı tamamlanmadan 5.1 indirme bağlantısı verilmez.</p>
+          <h4>5.1 yayın kapısı</h4>
+          <ul class="gate-list">
+            <li>PR #41 sürüm eşitlemesi gözden geçirilip birleştirilmeli.</li>
+            <li>v5.1 etiketi ve sürüm notları yayınlanmalı.</li>
+            <li>ISO, .deb ve SHA256SUMS dosyaları yüklenip doğrulanmalı.</li>
+            <li>Boşta bellek ve bilinen sorunlar ölçüm kanıtıyla güncellenmeli.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section panel" id="olcum">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Ölçülen performans ve bilinen sorunlar</p>
+        <h2>Hedef ile ölçümü aynı yerde ayırıyoruz</h2>
+        <p class="lede">Aşağıdaki tablo yalnızca doğrulanabilen kayıtları gösterir. 5.1 için fiziksel donanım ölçümü yapılmadı; ~750 MB bir hedeftir, ölçüm sonucu değildir.</p>
+      </div>
+      <div class="cmp-wrap">
+        <table class="cmp">
+          <thead>
+            <tr><th scope="col">Başlık</th><th scope="col">Durum</th><th scope="col">Kaynak veya kapsam</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>5.1 boşta bellek</td><td><span class="status-pill">Ölçülmedi</span></td><td>5.1 henüz yayınlanmadı ve donanımda ölçülmedi.</td></tr>
+            <tr><td>5.0.8 boşta bellek</td><td><span class="status-pill">Ölçüm kaydı yok</span></td><td>~750 MB hedef; ölçülmüş değer gibi kullanılmaz.</td></tr>
+            <tr><td>5.1 sürüm dosyaları</td><td><span class="status-pill">Hazır değil</span></td><td>v5.1 etiketi, ISO, .deb ve SHA256SUMS doğrulanmadı.</td></tr>
+            <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bayt</span></td><td>GitHub Releases üzerinde yayınlanmış ve doğrulanmıştır.</td></tr>
+            <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bayt</span></td><td>GitHub Releases üzerinde yayınlanmış ve doğrulanmıştır.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="split perf-notes">
+        <div>
+          <h3>Bilinen açık noktalar</h3>
+          <ul class="issue-list">
+          <li>5.1 sürüm eşitlemesi PR #41 üzerinde açık ve birleştirilmemiş; v5.1 etiketi ve sürüm dosyaları henüz yok.</li>
+          <li>5.1 için ölçülmüş boşta bellek, önyükleme süresi veya oyun performansı verisi yayınlanmadı.</li>
+          <li>4.6.x (Daedalus) tabanından 5.x’e yerinde .deb yükseltmesi desteklenmez; temiz ISO kurulumu gerekir.</li>
+          <li>4.7.x ve 5.0.x için resmi .deb paketi kullanılır; hata halinde güncelleyici önceki ikiliye döner.</li>
+          <li>HARDWARE.md donanım tabloları destek hedefidir; 5.1 için yeni fiziksel cihaz doğrulaması yayınlanmadı.</li>
+          </ul>
+        </div>
+        <div class="note">
+          <p>Ölçüm eklenecekse cihaz, çekirdek, masaüstü yüzü, ölçüm komutu ve ham çıktı birlikte yayınlanmalıdır. Kaynaksız sayı yayınlamıyoruz.</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
+      <div class="section-head">
+        <h2>5.0.8 doğrulanmış dosyaları</h2>
+      </div>
+      <div class="asset-list">
+          <div class="asset-row"><strong>ISO</strong><span>ankora-linux-5.0.8-ayaz-amd64.iso · 1215168512 bayt</span></div>
+          <div class="asset-row"><strong>Masaüstü paketi</strong><span>ayaz-de-latest-amd64.deb · 11860180 bayt</span></div>
+          <div class="asset-row"><strong>Sağlama toplamları</strong><span>SHA256SUMS · ISO ve .deb SHA-256 değerleri</span></div>
+      </div>
+      <p class="hash-note">ISO SHA-256: dc6838efe3e0de1630beca854f49939fffef72f69b96ddb7697ac274792eecaa · .deb SHA-256: d2580974de3db572aed5ed4d580e8050e891b9bd94edb78ad586f5c2ffaf0b48</p>
+    </div>
+  </section>
+
+  <section class="section panel">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Destek kanalları</h2>
+      </div>
       <ul class="rows">
-        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>5.0.0: AyazDE 5.0</b><small>Varsayılan Bostan yüzü, dört hizalanmış Anti-Slop masaüstü mimarisi (Bostan, Bakır, Cıvata, Arduvaz) ve korunan 4.7 Klasik; her yüze uyumlu Ankora AI konuşma balonu; son 6 turluk ajan bağlamı; Devuan 6 Excalibur + Linux 6.12 LTS üzerinde 20 pencere kontrast denetimi.</small></span><span class="go">indir</span></a></li>
+          <li><a href="https://ankalab.flarum.cloud" rel="noopener"><span><b>Ankora Lab forumu</b><small>Kurulum, sürücü ve kullanım soruları için topluluk.</small></span><span class="go">&#8599;</span></a></li>
+          <li><a href="https://github.com/Ankora-Linux/Ankora/issues" rel="noopener"><span><b>GitHub Issues</b><small>Yeniden üretilebilir hatalar ve donanım raporları.</small></span><span class="go">&#8599;</span></a></li>
+          <li><a href="mailto:linuxankora@gmail.com"><span><b>Güvenlik e-postası</b><small>Herkese açık kayıt açmadan özel güvenlik bildirimi.</small></span><span class="go">&#8599;</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Sürüm geçmişi (arşiv)</h2>
+        <p class="lede">Aşağıdaki satırlar önceki sürümlerin tarihsel kaydıdır. Güncel kararlı sürüm 5.0.8, sonraki hedef 5.1 hazırlık sürümüdür.</p>
+      </div>
+      <ul class="rows">
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>5.0.8: AyazDE 5.0</b><small>giriş kutusu ve X11 pencere odağı düzeltmeleri, 4 GB ve altı cihazlar için Hafif Mod, geliştirici araçları ve mağaza güncellemeleri.</small></span><span class="go">indir</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.7.0: Bora</b><small>Devuan 6.0 Excalibur ve Tauri 2.0 (WebKitGTK 4.1) geçişi, tek ikili /usr/bin/ayaz-de, geri dönüşlü (rollback) sertleştirilmiş güncelleyici, 4 yeni fotoğraf duvar kâğıdı, sabit GPG parmak izi doğrulaması ve QEMU BIOS/UEFI CI.</small></span><span class="go">indir</span></a></li>
-        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.6.0: Karayel</b><small>ZRAM bellek sıkıştırma iyileştirmesi, 559 paketli mağaza kataloğu, polkit düzeltmeleri, senkronize saat widget’ı ve açık tema kontrast onarımları.</small></span><span class="go">indir</span></a></li>
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.6.0: Karayel</b><small>ZRAM bellek sıkıştırma iyileştirmesi, 561 paketli mağaza kataloğu, polkit düzeltmeleri, senkronize saat widget’ı ve açık tema kontrast onarımları.</small></span><span class="go">indir</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.0: AyazDE</b><small>29 Ekim sürümü: kilit ekranı hız sınırlayıcı, pano koruması, hibrit ISO doğrulama ve Cumhuriyet teması.</small></span><span class="go">indir</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.7: AyazDE</b><small>Masaüstü kategori klasörleri, canlı hava durumu, temiz MEB sertifika kaldırıcı ve .deb güncelleyici.</small></span><span class="go">indir</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.6: AyazDE</b><small>Menü çubuklu Dosyalar yöneticisi, USB/ISO yazıcı ve ETAP akıllı tahta sürücüleri.</small></span><span class="go">indir</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.5: AyazDE</b><small>4 GB altında Eco RAM kipi, udisks otomatik bağlama ve 30 sn DOM bellek boşaltma.</small></span><span class="go">indir</span></a></li>
-        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.0: AyazDE</b><small>SysVinit üzerinde ilk Rust ve Tauri 1.5 masaüstü çekirdeği.</small></span><span class="go">indir</span></a></li>
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>3.0: AyazDE</b><small>SysVinit üzerinde ilk Rust ve Tauri masaüstü çekirdeği.</small></span><span class="go">indir</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>2.0: AyazDE</b><small>AyazDE masaüstü ortamının doğuşu ve sadeleşme.</small></span><span class="go">indir</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>01.0: İlk Sürüm</b><small>Telemetrisiz, sade temel masaüstü.</small></span><span class="go">indir</span></a></li>
       </ul>
@@ -155,13 +277,16 @@
           <li><a href="ozellikler.html">Özellikler</a></li>
           <li><a href="kurulum.html">İndir</a></li>
           <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürümler</a></li>
+          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
         </ul>
       </div>
       <div>
         <h2>Yardım</h2>
         <ul>
           <li><a href="sss.html">SSS</a></li>
+          <li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
           <li><a href="https://ankalab.flarum.cloud" rel="noopener">Ankora Lab forumu</a></li>
         </ul>
@@ -176,12 +301,13 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0 (GPL-3.0)</span>
+      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
       <span><a href="sitemap.xml">Site haritası</a></span>
     </div>
   </div>
 </footer>
 
-<script src="assets/site.js?v=509" defer></script>
+<script src="assets/site.js?v=508" defer></script>
+<script src="assets/site-v5.js?v=508" defer></script>
 </body>
 </html>

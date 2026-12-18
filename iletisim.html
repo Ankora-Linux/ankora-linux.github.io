@@ -7,8 +7,9 @@
 <meta name="description" content="Ankora Linux topluluğu: Ankora Lab forumu, e-posta, GitHub hata bildirimi ve güvenlik kanalları.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#f8fafc">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#050507" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ankora-linux.github.io/iletisim.html">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/iletisim.html">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/contact.html">
@@ -16,10 +17,12 @@
 <link rel="alternate" hreflang="es" href="https://ankora-linux.github.io/es/contacto.html">
 <link rel="alternate" hreflang="ru" href="https://ankora-linux.github.io/ru/kontakty.html">
 <link rel="alternate" hreflang="x-default" href="https://ankora-linux.github.io/iletisim.html">
+<script>(function(){var r=document.documentElement;function g(k){var v=null;try{v=localStorage.getItem(k)}catch(e){}if(!v){var m=(document.cookie||'').match(new RegExp('(?:^|; )'+k+'=([^;]*)'));if(m){try{v=decodeURIComponent(m[1])}catch(e){v=m[1]}}}return v}var t=g('ankora-theme')||'bostan';if(t==='light')t='bostan';if(t==='dark')t='bakir';if(['bostan','bakir','civata','arduvaz','auto'].indexOf(t)<0)t='bostan';r.dataset.themePref=t;r.dataset.theme=(t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'bakir':'bostan'):t);})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=509">
+<link rel="stylesheet" href="assets/site.css?v=508">
+<link rel="stylesheet" href="assets/site-v5.css?v=508">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -71,7 +74,15 @@
       <img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
       <span>Ankora Linux</span>
     </a>
-    <nav class="nav" aria-label="Ana gezinme"><ul><li><a href="index.html">Ana sayfa</a></li><li><a href="ozellikler.html">Özellikler</a></li><li><a href="guvenlik.html">Güvenlik</a></li><li><a href="surum-gecmisi.html">Sürümler</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li><li><a href="iletisim.html" aria-current="page">İletişim</a></li></ul></nav>
+    <nav class="nav" aria-label="Ana gezinme">
+      <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="ozellikler.html">Özellikler</a></li>
+          <li><a href="guvenlik.html">Güvenlik</a></li>
+          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
+          <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+      </ul>
+    </nav>
     <a class="btn btn-1 head-cta" href="kurulum.html">İndir</a>
     <details class="langmenu">
       <summary aria-label="Dil" title="Dil">
@@ -86,6 +97,15 @@
             <li><a href="ru/kontakty.html" hreflang="ru" lang="ru">Русский</a></li>
       </ul>
     </details>
+    <div class="tools">
+      <button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Yüz / Tema" title="Yüz / Tema">
+        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg>
+        <span data-theme-label>Bostan</span>
+      </button>
+      <div class="tpanel" id="theme-panel" hidden>
+        <h4>Site ve Masaüstü Yüzü</h4>
+        <div class="trow"><button class="tset" type="button" data-set-theme="bostan" aria-pressed="false">Bostan</button><button class="tset" type="button" data-set-theme="bakir" aria-pressed="false">Bakır</button><button class="tset" type="button" data-set-theme="civata" aria-pressed="false">Cıvata</button><button class="tset" type="button" data-set-theme="arduvaz" aria-pressed="false">Arduvaz</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="false">Sistem</button></div>
+      </div>
     </div>
     <button class="menu-btn" type="button" data-menu-btn aria-expanded="false"
             aria-controls="menu-sheet" aria-label="Menüyü aç">
@@ -98,7 +118,7 @@
           <li><a href="index.html">Ana sayfa</a></li>
           <li><a href="ozellikler.html">Özellikler</a></li>
           <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürümler</a></li>
+          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
           <li><a href="kurulum.html">İndir</a></li>
           <li><a href="sss.html">SSS</a></li>
@@ -131,7 +151,7 @@
         <h2>Daha hızlı çözüm için şunları ekleyin</h2>
       </div>
       <ul class="checklist">
-        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Ankora sürümü (örn. 5.0.0) ve aktif masaüstü yüzü</span></li>
+        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Ankora sürümü (örn. 5.0.8) ve aktif masaüstü yüzü</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Ankora Report Markdown çıktısı veya hata günlüğü</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Hatayı yeniden oluşturma adımları</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>İşlemci ve RAM bilgisi (HARDWARE.md geri bildirimi dahil)</span></li>
@@ -159,13 +179,16 @@
           <li><a href="ozellikler.html">Özellikler</a></li>
           <li><a href="kurulum.html">İndir</a></li>
           <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürümler</a></li>
+          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
         </ul>
       </div>
       <div>
         <h2>Yardım</h2>
         <ul>
           <li><a href="sss.html">SSS</a></li>
+          <li><a href="bilgi-bankasi.html">Bilgi Bankası</a></li>
+          <li><a href="haberler.html">Haberler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
           <li><a href="https://ankalab.flarum.cloud" rel="noopener">Ankora Lab forumu</a></li>
         </ul>
@@ -180,12 +203,13 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0 (GPL-3.0)</span>
+      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
       <span><a href="sitemap.xml">Site haritası</a></span>
     </div>
   </div>
 </footer>
 
-<script src="assets/site.js?v=509" defer></script>
+<script src="assets/site.js?v=508" defer></script>
+<script src="assets/site-v5.js?v=508" defer></script>
 </body>
 </html>
