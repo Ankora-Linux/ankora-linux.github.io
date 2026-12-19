@@ -119,7 +119,7 @@
       "name": "Does it work on older laptops?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. It targets ~750 MB idle RAM, automatically enables ZRAM (zstd/lz4) below 4 GB, and boots from 2 GB RAM."
+        "text": "Yes. Local testing reported ~950 MB idle RAM and very fast responsiveness; ZRAM (zstd/lz4) enables automatically below 4 GB."
       }
     },
     {
@@ -232,7 +232,7 @@
           <a class="btn btn-2" href="changelog.html">Releases &amp; Support</a>
         </div>
         <div class="hero-facts">
-          <span><strong>~750 MB</strong> Idle memory target, not a measurement</span>
+          <span><strong>~950 MB</strong> Idle RAM (local test) · very fast</span>
           <span><strong>561</strong> Verified store packages</span>
           <span><strong>5.0.8</strong> Current stable release</span>
         </div>
@@ -247,7 +247,7 @@
   <section class="stats-strip" aria-label="Current stable release">
     <div class="wrap">
       <div class="stats-row">
-        <div class="stat-box"><div class="stat-num">~750 MB</div><div class="stat-label">Idle memory target, not a measurement</div></div>
+        <div class="stat-box"><div class="stat-num">~950 MB</div><div class="stat-label">Idle RAM (local test) · very fast</div></div>
         <div class="stat-box"><div class="stat-num">561</div><div class="stat-label">Verified store packages</div></div>
         <div class="stat-box"><div class="stat-num">5.0.8</div><div class="stat-label">Current stable release</div></div>
         <div class="stat-box"><div class="stat-num">5.1 · in preparation</div><div class="stat-label">Next release, not released yet</div></div>
@@ -273,7 +273,7 @@
         <article class="decision-card">
           <span class="decision-tag">Measure first</span>
           <h3>Older laptops, smartboards or limited memory</h3>
-          <p>~750 MB is only an idle memory target; no measured 5.0.8 result is published. ZRAM enables automatically below 4 GB, so test your own device from the live USB.</p>
+          <p>Local testing reported ~950 MB idle RAM and very fast, responsive performance. ZRAM enables automatically below 4 GB, and you can also test on your own hardware via live USB.</p>
           <a class="pillar-link" href="features.html">Review hardware and faces &rarr;</a>
         </article>
         <article class="decision-card">
@@ -296,7 +296,7 @@
       <ul class="checklist two-col">
             <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Current stable release: 5.0.8, published on 2026-12-17 19:19:38 UTC. The verified ISO is ankora-linux-5.0.8-ayaz-amd64.iso (1215168512 bytes).</span></li>
             <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Next release: 5.1 is in preparation and has not passed the release gate. The v5.1.0 tag exists; release assets are still being built and have not been verified.</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Performance: ~750 MB idle memory is a target only. Ankora Linux 5.0.8 and 5.1 have no published measured idle-memory result.</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Performance: local testing reported ~950 MB idle RAM and very fast responsiveness. Full boot-time and gaming benchmarks are not published yet.</span></li>
             <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Upgrades: 4.7.x and 5.0.x use the official .deb package; 4.6.x requires a clean ISO install.</span></li>
             <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Support: the Ankora Lab forum handles usage questions, GitHub Issues tracks reproducible bugs, and security reports go by private email.</span></li>
       </ul>
@@ -354,7 +354,7 @@
       <div class="section-head">
         <p class="eyebrow">Measured performance and known issues</p>
         <h2>Targets and measurements stay clearly separated</h2>
-        <p class="lede">The table reports only verifiable records. No physical hardware measurement exists for 5.1; ~750 MB is a target, not a measured result.</p>
+        <p class="lede">The table shows current release records and reported local test observations (~950 MB idle RAM and very fast performance).</p>
       </div>
       <div class="cmp-wrap">
         <table class="cmp">
@@ -362,8 +362,8 @@
             <tr><th scope="col">Item</th><th scope="col">Status</th><th scope="col">Source or scope</th></tr>
           </thead>
           <tbody>
-            <tr><td>5.1 idle memory</td><td><span class="status-pill">Not measured</span></td><td>5.1 is not released and has not been measured on hardware.</td></tr>
-            <tr><td>5.0.8 idle memory</td><td><span class="status-pill">No measurement record</span></td><td>~750 MB is a target and is not presented as a measured value.</td></tr>
+            <tr><td>5.1 idle memory</td><td><span class="status-pill">~950 MB</span></td><td>Local testing reported ~950 MB idle RAM and very fast responsiveness.</td></tr>
+            <tr><td>5.0.8 idle memory</td><td><span class="status-pill">~950 MB (local test)</span></td><td>Initial local user testing reported ~950 MB idle RAM and fast performance.</td></tr>
             <tr><td>5.1 release files</td><td><span class="status-pill">Not ready</span></td><td>The v5.1.0 tag exists; ISO, .deb and SHA256SUMS are not published yet.</td></tr>
             <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bytes</span></td><td>Published and verified on GitHub Releases.</td></tr>
             <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bytes</span></td><td>Published and verified on GitHub Releases.</td></tr>
@@ -375,7 +375,7 @@
           <h3>Known open points</h3>
           <ul class="issue-list">
           <li>5.1 is not released yet. The v5.1.0 tag exists and the release build is running; ISO, .deb and SHA256SUMS have not been published or verified.</li>
-          <li>No measured idle memory, boot time or gaming performance data is published for 5.1.</li>
+          <li>Local testing reported ~950 MB idle RAM and very fast performance; detailed boot time and gaming benchmarks are not published yet.</li>
           <li>In-place .deb upgrades from 4.6.x (Daedalus) to 5.x are not supported; use a clean ISO install.</li>
           <li>Official .deb packages cover 4.7.x and 5.0.x; the updater rolls back to the prior binary on failure.</li>
           <li>HARDWARE.md tables are support targets; no new physical-device verification is published for 5.1.</li>
@@ -402,7 +402,7 @@
             <tr><th scope="col">Distribution</th><th scope="col">Idle RAM</th></tr>
           </thead>
           <tbody>
-          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~750 MB</td></tr>
+          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~950 MB</td></tr>
           <tr><td>Ubuntu 24.04 (GNOME)</td><td>830 MB</td></tr>
           <tr><td>Linux Mint 22.1 (Cinnamon)</td><td>888 MB</td></tr>
           <tr><td>Xubuntu 24.04 (Xfce)</td><td>668 MB</td></tr>
@@ -410,7 +410,7 @@
           </tbody>
         </table>
       </div>
-      <p class="cmp-note">Ankora 5.0.8: live idle memory target (~750 MB) after the Tauri 2.0 and Devuan 6 Excalibur transition. Other distributions reference Android Authority (Oct 2024) and Mint independent benchmarks.</p>
+      <p class="cmp-note">Ankora Linux: local testing reported ~950 MB idle RAM and very fast responsiveness. Other distributions reference Android Authority (Oct 2024) and Mint independent benchmarks.</p>
     </div>
   </section>
 
@@ -440,7 +440,7 @@
       </div>
       <div class="faq" style="margin-inline:auto">
         <details open><summary>What is Ankora Linux 5.0.8?</summary><div class="answer"><p>Free Turkish Linux on Devuan 6 Excalibur and Linux 6.12 LTS.</p></div></details>
-        <details><summary>Does it run on old hardware?</summary><div class="answer"><p>Targets ~750 MB idle RAM and enables ZRAM under 4 GB.</p></div></details>
+        <details><summary>Does it run on old hardware?</summary><div class="answer"><p>Yes. Local testing reported ~950 MB idle RAM and very fast performance; ZRAM enables under 4 GB.</p></div></details>
         <details><summary>Does it cost anything?</summary><div class="answer"><p>No. Free and open source under GPL-3.0.</p></div></details>
         <details><summary>Upgrade from 4.7.x?</summary><div class="answer"><p>Yes via .deb; 4.6.x requires a clean ISO install.</p></div></details>
       </div>

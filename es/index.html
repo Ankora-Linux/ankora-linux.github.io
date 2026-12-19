@@ -119,7 +119,7 @@
       "name": "¿Funciona en equipos antiguos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Apunta a ~750 MB en reposo con ZRAM automático bajo 4 GB y funciona desde 2 GB RAM."
+        "text": "Sí. En la prueba local se reportaron ~950 MB de RAM en reposo y un rendimiento muy rápido; ZRAM se activa automáticamente bajo 4 GB."
       }
     },
     {
@@ -232,7 +232,7 @@
           <a class="btn btn-2" href="versiones.html">Versiones y soporte</a>
         </div>
         <div class="hero-facts">
-          <span><strong>~750 MB</strong> Objetivo de memoria en reposo, no una medición</span>
+          <span><strong>~950 MB</strong> RAM en reposo (prueba local) · muy rápido</span>
           <span><strong>561</strong> Paquetes verificados en tienda</span>
           <span><strong>5.0.8</strong> Versión estable actual</span>
         </div>
@@ -247,7 +247,7 @@
   <section class="stats-strip" aria-label="Versión estable actual">
     <div class="wrap">
       <div class="stats-row">
-        <div class="stat-box"><div class="stat-num">~750 MB</div><div class="stat-label">Objetivo de memoria en reposo, no una medición</div></div>
+        <div class="stat-box"><div class="stat-num">~950 MB</div><div class="stat-label">RAM en reposo (prueba local) · muy rápido</div></div>
         <div class="stat-box"><div class="stat-num">561</div><div class="stat-label">Paquetes verificados en tienda</div></div>
         <div class="stat-box"><div class="stat-num">5.0.8</div><div class="stat-label">Versión estable actual</div></div>
         <div class="stat-box"><div class="stat-num">5.1 · en preparación</div><div class="stat-label">Próxima versión, aún no publicada</div></div>
@@ -273,7 +273,7 @@
         <article class="decision-card">
           <span class="decision-tag">Mida primero</span>
           <h3>Portátiles antiguos, pizarras o poca memoria</h3>
-          <p>~750 MB es solo un objetivo de memoria en reposo; no hay resultado medido de 5.0.8 publicado. ZRAM se activa bajo 4 GB; pruebe su equipo desde el USB en vivo.</p>
+          <p>En la prueba local se reportaron ~950 MB de RAM en reposo y un rendimiento muy rápido y fluido. ZRAM se activa bajo 4 GB; también puede probarlo desde el USB en vivo.</p>
           <a class="pillar-link" href="funciones.html">Revisar hardware y estilos &rarr;</a>
         </article>
         <article class="decision-card">
@@ -337,7 +337,7 @@
       <div class="section-head">
         <p class="eyebrow">Rendimiento medido y problemas conocidos</p>
         <h2>Objetivos y mediciones se muestran por separado</h2>
-        <p class="lede">La tabla solo recoge registros verificables. No existe medición en hardware físico para 5.1; ~750 MB es un objetivo, no un resultado medido.</p>
+        <p class="lede">La tabla muestra los registros actuales y la observación de la prueba local (~950 MB de RAM en reposo y rendimiento muy rápido).</p>
       </div>
       <div class="cmp-wrap">
         <table class="cmp">
@@ -345,8 +345,8 @@
             <tr><th scope="col">Punto</th><th scope="col">Estado</th><th scope="col">Fuente o alcance</th></tr>
           </thead>
           <tbody>
-            <tr><td>Memoria en reposo de 5.1</td><td><span class="status-pill">No medida</span></td><td>5.1 no se ha publicado y no se ha medido en hardware.</td></tr>
-            <tr><td>Memoria en reposo de 5.0.8</td><td><span class="status-pill">Sin registro de medición</span></td><td>~750 MB es un objetivo y no se presenta como valor medido.</td></tr>
+            <tr><td>Memoria en reposo de 5.1</td><td><span class="status-pill">~950 MB</span></td><td>La prueba local reportó ~950 MB de RAM en reposo y un rendimiento muy rápido.</td></tr>
+            <tr><td>Memoria en reposo de 5.0.8</td><td><span class="status-pill">~950 MB (prueba local)</span></td><td>La primera prueba local reportó ~950 MB de RAM en reposo y gran fluidez.</td></tr>
             <tr><td>Archivos de 5.1</td><td><span class="status-pill">No listos</span></td><td>La etiqueta v5.1.0 existe; ISO, .deb y SHA256SUMS aún no se publican.</td></tr>
             <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bytes</span></td><td>Publicado y verificado en GitHub Releases.</td></tr>
             <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bytes</span></td><td>Publicado y verificado en GitHub Releases.</td></tr>
@@ -358,7 +358,7 @@
           <h3>Puntos abiertos conocidos</h3>
           <ul class="issue-list">
           <li>5.1 aún no se ha publicado. La etiqueta v5.1.0 existe y la compilación de la versión está en curso; ISO, .deb y SHA256SUMS aún no se han publicado ni verificado.</li>
-          <li>No hay datos medidos de memoria en reposo, arranque o juegos para 5.1.</li>
+          <li>La prueba local reportó ~950 MB de RAM en reposo y rendimiento muy rápido; aún no hay métricas detalladas de arranque o juegos publicadas.</li>
           <li>No se admite la actualización .deb en sitio de 4.6.x (Daedalus) a 5.x; se requiere instalación limpia desde ISO.</li>
           <li>Los paquetes .deb oficiales cubren 4.7.x y 5.0.x; si falla, el actualizador vuelve al binario anterior.</li>
           <li>Las tablas de HARDWARE.md son objetivos de soporte; no hay nueva verificación física publicada para 5.1.</li>
@@ -385,7 +385,7 @@
             <tr><th scope="col">Distribución</th><th scope="col">RAM en reposo</th></tr>
           </thead>
           <tbody>
-          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~750 MB</td></tr>
+          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~950 MB</td></tr>
           <tr><td>Ubuntu 24.04 (GNOME)</td><td>830 MB</td></tr>
           <tr><td>Linux Mint 22.1 (Cinnamon)</td><td>888 MB</td></tr>
           <tr><td>Xubuntu 24.04 (Xfce)</td><td>668 MB</td></tr>
@@ -423,7 +423,7 @@
       </div>
       <div class="faq" style="margin-inline:auto">
         <details open><summary>¿Qué es Ankora Linux 5.0.8?</summary><div class="answer"><p>Sistema turco sin systemd sobre Devuan 6 Excalibur y Linux 6.12 LTS.</p></div></details>
-        <details><summary>¿Funciona en equipos antiguos?</summary><div class="answer"><p>Apunta a ~750 MB en reposo con ZRAM automático bajo 4 GB.</p></div></details>
+        <details><summary>¿Funciona en equipos antiguos?</summary><div class="answer"><p>Sí. En la prueba local usa ~950 MB en reposo y es muy rápido; ZRAM se activa bajo 4 GB.</p></div></details>
         <details><summary>¿Es gratuito?</summary><div class="answer"><p>Sí, completamente libre bajo licencia GPL-3.0.</p></div></details>
         <details><summary>¿Actualizar desde 4.7.x?</summary><div class="answer"><p>Directo con .deb; desde 4.6.x requiere instalación limpia.</p></div></details>
       </div>

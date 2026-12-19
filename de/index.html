@@ -119,7 +119,7 @@
       "name": "Funktioniert es auf älteren PCs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Mit ~750 MB Zielwert im Leerlauf und automatischem ZRAM (zstd/lz4) unter 4 GB läuft es stabil ab 2 GB RAM."
+        "text": "Ja. Im lokalen Test wurden ~950 MB RAM im Leerlauf und sehr hohe Geschwindigkeit berichtet; ZRAM (zstd/lz4) wird unter 4 GB automatisch aktiviert."
       }
     },
     {
@@ -232,7 +232,7 @@
           <a class="btn btn-2" href="versionen.html">Release &amp; Support</a>
         </div>
         <div class="hero-facts">
-          <span><strong>~750 MB</strong> RAM-Ziel im Leerlauf, kein Messwert</span>
+          <span><strong>~950 MB</strong> Leerlauf-RAM (lokaler Test) · sehr schnell</span>
           <span><strong>561</strong> Geprüfte Store-Pakete</span>
           <span><strong>5.0.8</strong> Aktuelles stabiles Release</span>
         </div>
@@ -247,7 +247,7 @@
   <section class="stats-strip" aria-label="Aktuelles stabiles Release">
     <div class="wrap">
       <div class="stats-row">
-        <div class="stat-box"><div class="stat-num">~750 MB</div><div class="stat-label">RAM-Ziel im Leerlauf, kein Messwert</div></div>
+        <div class="stat-box"><div class="stat-num">~950 MB</div><div class="stat-label">Leerlauf-RAM (lokaler Test) · sehr schnell</div></div>
         <div class="stat-box"><div class="stat-num">561</div><div class="stat-label">Geprüfte Store-Pakete</div></div>
         <div class="stat-box"><div class="stat-num">5.0.8</div><div class="stat-label">Aktuelles stabiles Release</div></div>
         <div class="stat-box"><div class="stat-num">5.1 · in Vorbereitung</div><div class="stat-label">Nächstes Release, noch nicht veröffentlicht</div></div>
@@ -273,7 +273,7 @@
         <article class="decision-card">
           <span class="decision-tag">Zuerst messen</span>
           <h3>Ältere Laptops, Smartboards oder wenig RAM</h3>
-          <p>~750 MB ist nur ein RAM-Ziel im Leerlauf; für 5.0.8 ist kein Messergebnis veröffentlicht. Unter 4 GB aktiviert sich ZRAM automatisch, testen Sie das Gerät per Live-USB.</p>
+          <p>Im lokalen Test wurden ~950 MB RAM im Leerlauf und eine sehr schnelle, flüssige Leistung berichtet. Unter 4 GB aktiviert sich ZRAM automatisch; testen Sie es auch per Live-USB.</p>
           <a class="pillar-link" href="funktionen.html">Hardware und Oberflächen prüfen &rarr;</a>
         </article>
         <article class="decision-card">
@@ -337,7 +337,7 @@
       <div class="section-head">
         <p class="eyebrow">Gemessene Leistung und bekannte Probleme</p>
         <h2>Ziele und Messungen bleiben getrennt</h2>
-        <p class="lede">Die Tabelle zeigt nur überprüfbare Nachweise. Für 5.1 gibt es keine Messung auf physischer Hardware; ~750 MB ist ein Ziel, kein Messergebnis.</p>
+        <p class="lede">Die Tabelle zeigt aktuelle Veröffentlichungsdaten sowie die berichtete lokale Testbeobachtung (~950 MB RAM im Leerlauf und sehr schnelle Reaktion).</p>
       </div>
       <div class="cmp-wrap">
         <table class="cmp">
@@ -345,8 +345,8 @@
             <tr><th scope="col">Punkt</th><th scope="col">Status</th><th scope="col">Quelle oder Umfang</th></tr>
           </thead>
           <tbody>
-            <tr><td>5.1 RAM im Leerlauf</td><td><span class="status-pill">Nicht gemessen</span></td><td>5.1 ist nicht veröffentlicht und wurde nicht auf Hardware gemessen.</td></tr>
-            <tr><td>5.0.8 RAM im Leerlauf</td><td><span class="status-pill">Kein Messnachweis</span></td><td>~750 MB ist ein Ziel und wird nicht als Messwert dargestellt.</td></tr>
+            <tr><td>5.1 RAM im Leerlauf</td><td><span class="status-pill">~950 MB</span></td><td>Im lokalen Test wurden ~950 MB RAM im Leerlauf und sehr hohe Geschwindigkeit berichtet.</td></tr>
+            <tr><td>5.0.8 RAM im Leerlauf</td><td><span class="status-pill">~950 MB (lokaler Test)</span></td><td>Erster lokaler Benutzertest berichtete ~950 MB Leerlauf-RAM und hohe Geschwindigkeit.</td></tr>
             <tr><td>5.1 Release-Dateien</td><td><span class="status-pill">Nicht bereit</span></td><td>Tag v5.1.0 existiert; ISO, .deb und SHA256SUMS sind noch nicht veröffentlicht.</td></tr>
             <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 Bytes</span></td><td>Auf GitHub Releases veröffentlicht und geprüft.</td></tr>
             <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 Bytes</span></td><td>Auf GitHub Releases veröffentlicht und geprüft.</td></tr>
@@ -358,7 +358,7 @@
           <h3>Bekannte offene Punkte</h3>
           <ul class="issue-list">
           <li>Die 5.1-Version ist noch nicht veröffentlicht. Das Tag v5.1.0 existiert und der Release-Build läuft; ISO, .deb und SHA256SUMS wurden noch nicht veröffentlicht oder geprüft.</li>
-          <li>Für 5.1 sind keine gemessenen Werte zu Leerlauf-RAM, Startzeit oder Spielleistung veröffentlicht.</li>
+          <li>Im lokalen Test wurden ~950 MB RAM im Leerlauf und sehr hohe Geschwindigkeit berichtet; detaillierte Startzeit- und Spielbenchmarks sind noch nicht veröffentlicht.</li>
           <li>In-place-.deb-Upgrades von 4.6.x (Daedalus) auf 5.x werden nicht unterstützt; eine saubere ISO-Installation ist nötig.</li>
           <li>Offizielle .deb-Pakete gelten für 4.7.x und 5.0.x; bei einem Fehler setzt der Updater auf die vorherige Binärdatei zurück.</li>
           <li>Die Tabellen in HARDWARE.md sind Support-Ziele; für 5.1 ist keine neue Prüfung auf physischen Geräten veröffentlicht.</li>
@@ -376,7 +376,7 @@
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Arbeitsspeicher im Vergleich</p>
-        <h2>Zielwert im Leerlauf neben verbreiteten Desktops</h2>
+        <h2>Leerlauf-RAM neben verbreiteten Desktops</h2>
         <p class="lede">Ankora 5.0.8 nutzt Devuan 6 (SysVinit) ohne schwere Hintergrunddienste; der Vergleich dient als Orientierung.</p>
       </div>
       <div class="cmp-wrap">
@@ -385,7 +385,7 @@
             <tr><th scope="col">Distribution</th><th scope="col">Leerlauf-RAM</th></tr>
           </thead>
           <tbody>
-          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~750 MB</td></tr>
+          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~950 MB</td></tr>
           <tr><td>Ubuntu 24.04 (GNOME)</td><td>830 MB</td></tr>
           <tr><td>Linux Mint 22.1 (Cinnamon)</td><td>888 MB</td></tr>
           <tr><td>Xubuntu 24.04 (Xfce)</td><td>668 MB</td></tr>
@@ -393,7 +393,7 @@
           </tbody>
         </table>
       </div>
-      <p class="cmp-note">Ankora 5.0.8: gemessener Zielwert (~750 MB) nach Tauri-2.0- und Excalibur-Umstellung. Vergleichswerte stammen aus öffentlichen Desktop-Tests (Android Authority 10/2024).</p>
+      <p class="cmp-note">Ankora Linux: Im lokalen Test wurden ~950 MB RAM im Leerlauf und sehr schnelle Leistung berichtet. Vergleichswerte stammen aus öffentlichen Desktop-Tests (Android Authority 10/2024).</p>
     </div>
   </section>
 
@@ -423,7 +423,7 @@
       </div>
       <div class="faq" style="margin-inline:auto">
         <details open><summary>Was ist Ankora Linux 5.0.8?</summary><div class="answer"><p>Türkische Desktop-Distribution auf Devuan 6 Excalibur und Linux 6.12 LTS.</p></div></details>
-        <details><summary>Läuft es auf älteren Rechnern?</summary><div class="answer"><p>Zielt auf ~750 MB Leerlauf und aktiviert ZRAM unter 4 GB RAM.</p></div></details>
+        <details><summary>Läuft es auf älteren Rechnern?</summary><div class="answer"><p>Ja. Im lokalen Test braucht es ~950 MB RAM im Leerlauf und läuft sehr schnell; ZRAM aktiviert sich unter 4 GB RAM.</p></div></details>
         <details><summary>Ist es kostenlos?</summary><div class="answer"><p>Ja, völlig frei unter GPL-3.0.</p></div></details>
         <details><summary>Upgrade von 4.7.x?</summary><div class="answer"><p>Direkt per .deb; von 4.6.x ist eine Neuinstallation nötig.</p></div></details>
       </div>

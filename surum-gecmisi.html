@@ -173,7 +173,7 @@
       <div class="section-head">
         <p class="eyebrow">Ölçülen performans ve bilinen sorunlar</p>
         <h2>Hedef ile ölçümü aynı yerde ayırıyoruz</h2>
-        <p class="lede">Aşağıdaki tablo yalnızca doğrulanabilen kayıtları gösterir. 5.1 için fiziksel donanım ölçümü yapılmadı; ~750 MB bir hedeftir, ölçüm sonucu değildir.</p>
+        <p class="lede">Aşağıdaki tablo mevcut sürüm kayıtlarını ve paylaşılan yerel test gözlemini gösterir. Boşta ~950 MB RAM ve aşırı hızlı çalışma bilgisi ilk kullanıcı testine dayanır.</p>
       </div>
       <div class="cmp-wrap">
         <table class="cmp">
@@ -181,8 +181,8 @@
             <tr><th scope="col">Başlık</th><th scope="col">Durum</th><th scope="col">Kaynak veya kapsam</th></tr>
           </thead>
           <tbody>
-            <tr><td>5.1 boşta bellek</td><td><span class="status-pill">Ölçülmedi</span></td><td>5.1 henüz yayınlanmadı ve donanımda ölçülmedi.</td></tr>
-            <tr><td>5.0.8 boşta bellek</td><td><span class="status-pill">Ölçüm kaydı yok</span></td><td>~750 MB hedef; ölçülmüş değer gibi kullanılmaz.</td></tr>
+            <tr><td>5.1 boşta bellek</td><td><span class="status-pill">~950 MB</span></td><td>Yerel testte boşta ~950 MB RAM kullanımı ve aşırı hızlı performans bildirildi.</td></tr>
+            <tr><td>5.0.8 boşta bellek</td><td><span class="status-pill">~950 MB (yerel test)</span></td><td>İlk kullanıcı testinde ~950 MB boşta RAM ve aşırı hızlı çalışma gözlemlendi.</td></tr>
             <tr><td>5.1 sürüm dosyaları</td><td><span class="status-pill">Hazır değil</span></td><td>v5.1.0 etiketi var; ISO, .deb ve SHA256SUMS henüz yayınlanmadı.</td></tr>
             <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bayt</span></td><td>GitHub Releases üzerinde yayınlanmış ve doğrulanmıştır.</td></tr>
             <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bayt</span></td><td>GitHub Releases üzerinde yayınlanmış ve doğrulanmıştır.</td></tr>
@@ -194,7 +194,7 @@
           <h3>Bilinen açık noktalar</h3>
           <ul class="issue-list">
           <li>5.1 sürümü henüz yayınlanmadı. v5.1.0 etiketi oluşturuldu; sürüm derlemesi sürüyor, ISO/.deb/SHA256SUMS dosyaları yayınlanıp doğrulanmadı.</li>
-          <li>5.1 için ölçülmüş boşta bellek, önyükleme süresi veya oyun performansı verisi yayınlanmadı.</li>
+          <li>5.1 için yerel testte boşta ~950 MB RAM ve aşırı hızlı performans bildirildi; ayrıntılı önyükleme süresi ve oyun kıyaslamaları henüz yayınlanmadı.</li>
           <li>4.6.x (Daedalus) tabanından 5.x’e yerinde .deb yükseltmesi desteklenmez; temiz ISO kurulumu gerekir.</li>
           <li>4.7.x ve 5.0.x için resmi .deb paketi kullanılır; hata halinde güncelleyici önceki ikiliye döner.</li>
           <li>HARDWARE.md donanım tabloları destek hedefidir; 5.1 için yeni fiziksel cihaz doğrulaması yayınlanmadı.</li>

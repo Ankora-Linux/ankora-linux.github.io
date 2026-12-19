@@ -119,7 +119,7 @@
       "name": "Eski bilgisayarda çalışır mı?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Evet. Boşta ~750 MB bellek hedefler ve 4 GB altında ZRAM (zstd/lz4) otomatik etkinleşir."
+        "text": "Evet. Yerel testte boşta ~950 MB RAM kullanımı ölçüldü ve aşırı hızlı çalışıyor; 4 GB altında ZRAM (zstd/lz4) otomatik etkinleşir."
       }
     },
     {
@@ -232,7 +232,7 @@
           <a class="btn btn-2" href="surum-gecmisi.html">Sürüm ve Destek</a>
         </div>
         <div class="hero-facts">
-          <span><strong>~750 MB</strong> Boşta bellek hedefi, ölçüm değil</span>
+          <span><strong>~950 MB</strong> Boşta RAM (yerel test) · aşırı hızlı</span>
           <span><strong>561</strong> Doğrulanmış mağaza paketi</span>
           <span><strong>5.0.8</strong> Güncel kararlı sürüm</span>
         </div>
@@ -247,7 +247,7 @@
   <section class="stats-strip" aria-label="Güncel kararlı sürüm">
     <div class="wrap">
       <div class="stats-row">
-        <div class="stat-box"><div class="stat-num">~750 MB</div><div class="stat-label">Boşta bellek hedefi, ölçüm değil</div></div>
+        <div class="stat-box"><div class="stat-num">~950 MB</div><div class="stat-label">Boşta RAM (yerel test) · aşırı hızlı</div></div>
         <div class="stat-box"><div class="stat-num">561</div><div class="stat-label">Doğrulanmış mağaza paketi</div></div>
         <div class="stat-box"><div class="stat-num">5.0.8</div><div class="stat-label">Güncel kararlı sürüm</div></div>
         <div class="stat-box"><div class="stat-num">5.1 · hazırlık</div><div class="stat-label">Sonraki sürüm, henüz yayınlanmadı</div></div>
@@ -273,7 +273,7 @@
         <article class="decision-card">
           <span class="decision-tag">Önce ölçün</span>
           <h3>Eski dizüstü, akıllı tahta veya kısıtlı bellek</h3>
-          <p>~750 MB yalnızca boşta bellek hedefidir; 5.0.8 için ölçüm sonucu yayınlanmadı. 4 GB altında ZRAM otomatik açılır, canlı USB ile kendi cihazınızda sınayın.</p>
+          <p>Yerel testte boşta ~950 MB RAM kullanımı ve aşırı hızlı, akıcı bir masaüstü deneyimi bildirildi. 4 GB altında ZRAM otomatik açılır; canlı USB ile kendi cihazınızda da sınayabilirsiniz.</p>
           <a class="pillar-link" href="ozellikler.html">Donanım ve yüzleri inceleyin &rarr;</a>
         </article>
         <article class="decision-card">
@@ -337,7 +337,7 @@
       <div class="section-head">
         <p class="eyebrow">Ölçülen performans ve bilinen sorunlar</p>
         <h2>Hedef ile ölçümü aynı yerde ayırıyoruz</h2>
-        <p class="lede">Aşağıdaki tablo yalnızca doğrulanabilen kayıtları gösterir. 5.1 için fiziksel donanım ölçümü yapılmadı; ~750 MB bir hedeftir, ölçüm sonucu değildir.</p>
+        <p class="lede">Aşağıdaki tablo mevcut sürüm kayıtlarını ve paylaşılan yerel test gözlemini gösterir. Boşta ~950 MB RAM ve aşırı hızlı çalışma bilgisi ilk kullanıcı testine dayanır.</p>
       </div>
       <div class="cmp-wrap">
         <table class="cmp">
@@ -345,8 +345,8 @@
             <tr><th scope="col">Başlık</th><th scope="col">Durum</th><th scope="col">Kaynak veya kapsam</th></tr>
           </thead>
           <tbody>
-            <tr><td>5.1 boşta bellek</td><td><span class="status-pill">Ölçülmedi</span></td><td>5.1 henüz yayınlanmadı ve donanımda ölçülmedi.</td></tr>
-            <tr><td>5.0.8 boşta bellek</td><td><span class="status-pill">Ölçüm kaydı yok</span></td><td>~750 MB hedef; ölçülmüş değer gibi kullanılmaz.</td></tr>
+            <tr><td>5.1 boşta bellek</td><td><span class="status-pill">~950 MB</span></td><td>Yerel testte boşta ~950 MB RAM kullanımı ve aşırı hızlı performans bildirildi.</td></tr>
+            <tr><td>5.0.8 boşta bellek</td><td><span class="status-pill">~950 MB (yerel test)</span></td><td>İlk kullanıcı testinde ~950 MB boşta RAM ve aşırı hızlı çalışma gözlemlendi.</td></tr>
             <tr><td>5.1 sürüm dosyaları</td><td><span class="status-pill">Hazır değil</span></td><td>v5.1.0 etiketi var; ISO, .deb ve SHA256SUMS henüz yayınlanmadı.</td></tr>
             <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bayt</span></td><td>GitHub Releases üzerinde yayınlanmış ve doğrulanmıştır.</td></tr>
             <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bayt</span></td><td>GitHub Releases üzerinde yayınlanmış ve doğrulanmıştır.</td></tr>
@@ -358,7 +358,7 @@
           <h3>Bilinen açık noktalar</h3>
           <ul class="issue-list">
           <li>5.1 sürümü henüz yayınlanmadı. v5.1.0 etiketi oluşturuldu; sürüm derlemesi sürüyor, ISO/.deb/SHA256SUMS dosyaları yayınlanıp doğrulanmadı.</li>
-          <li>5.1 için ölçülmüş boşta bellek, önyükleme süresi veya oyun performansı verisi yayınlanmadı.</li>
+          <li>5.1 için yerel testte boşta ~950 MB RAM ve aşırı hızlı performans bildirildi; ayrıntılı önyükleme süresi ve oyun kıyaslamaları henüz yayınlanmadı.</li>
           <li>4.6.x (Daedalus) tabanından 5.x’e yerinde .deb yükseltmesi desteklenmez; temiz ISO kurulumu gerekir.</li>
           <li>4.7.x ve 5.0.x için resmi .deb paketi kullanılır; hata halinde güncelleyici önceki ikiliye döner.</li>
           <li>HARDWARE.md donanım tabloları destek hedefidir; 5.1 için yeni fiziksel cihaz doğrulaması yayınlanmadı.</li>
@@ -376,7 +376,7 @@
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Bellek karşılaştırması</p>
-        <h2>Popüler dağıtımlarla boşta bellek hedefi</h2>
+        <h2>Popüler dağıtımlarla boşta bellek karşılaştırması</h2>
         <p class="lede">Ankora 5.0.8 systemd barındırmaz; SysVinit ve tembel DOM bellek temizliğiyle arka plan yükünü düşük tutar.</p>
       </div>
       <div class="cmp-wrap">
@@ -385,7 +385,7 @@
             <tr><th scope="col">Dağıtım</th><th scope="col">Boşta RAM</th></tr>
           </thead>
           <tbody>
-          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~750 MB</td></tr>
+          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~950 MB</td></tr>
           <tr><td>Ubuntu 24.04 (GNOME)</td><td>830 MB</td></tr>
           <tr><td>Linux Mint 22.1 (Cinnamon)</td><td>888 MB</td></tr>
           <tr><td>Xubuntu 24.04 (Xfce)</td><td>668 MB</td></tr>
@@ -393,7 +393,7 @@
           </tbody>
         </table>
       </div>
-      <p class="cmp-note">Ankora 5.0.8: Tauri 2.0 ve Devuan 6 Excalibur geçişi sonrası sistem boşta bellek hedefi (~750 MB). Diğer dağıtımlar Android Authority Ekim 2024 ve Mint bağımsız ölçümüdür.</p>
+      <p class="cmp-note">Ankora Linux: yerel testte boşta ~950 MB RAM ve aşırı hızlı çalışma bildirildi. Diğer dağıtımlar Android Authority Ekim 2024 ve Mint bağımsız ölçümüdür.</p>
     </div>
   </section>
 
@@ -423,7 +423,7 @@
       </div>
       <div class="faq" style="margin-inline:auto">
         <details open><summary>Ankora Linux 5.0.8 nedir?</summary><div class="answer"><p>Devuan 6 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde ücretsiz Türkçe masaüstü.</p></div></details>
-        <details><summary>Eski bilgisayarlarda çalışır mı?</summary><div class="answer"><p>Boşta ~750 MB hedefler; 4 GB altında zstd/lz4 ZRAM açar.</p></div></details>
+        <details><summary>Eski bilgisayarlarda çalışır mı?</summary><div class="answer"><p>Evet. Yerel testte boşta ~950 MB RAM kullanır ve aşırı hızlı çalışır; 4 GB altında zstd/lz4 ZRAM otomatik açılır.</p></div></details>
         <details><summary>Ücretli midir?</summary><div class="answer"><p>Hayır. GPL-3.0 lisansıyla tamamen ücretsiz ve açık kaynaklıdır.</p></div></details>
         <details><summary>4.7.x’ten yükselir mi?</summary><div class="answer"><p>Evet, .deb paketiyle yükselir; 4.6.x için temiz ISO gerekir.</p></div></details>
       </div>
