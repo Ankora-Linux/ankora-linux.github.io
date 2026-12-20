@@ -8,8 +8,8 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f4f5ec" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141519" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ankora-linux.github.io/">
 <link rel="alternate" hreflang="tr" href="https://ankora-linux.github.io/">
 <link rel="alternate" hreflang="en" href="https://ankora-linux.github.io/en/">
@@ -17,12 +17,12 @@
 <link rel="alternate" hreflang="es" href="https://ankora-linux.github.io/es/">
 <link rel="alternate" hreflang="ru" href="https://ankora-linux.github.io/ru/">
 <link rel="alternate" hreflang="x-default" href="https://ankora-linux.github.io/">
-<script>(function(){var r=document.documentElement;function g(k){var v=null;try{v=localStorage.getItem(k)}catch(e){}if(!v){var m=(document.cookie||'').match(new RegExp('(?:^|; )'+k+'=([^;]*)'));if(m){try{v=decodeURIComponent(m[1])}catch(e){v=m[1]}}}return v}var t=g('ankora-theme')||'bostan';if(t==='light')t='bostan';if(t==='dark')t='bakir';if(['bostan','bakir','civata','arduvaz','auto'].indexOf(t)<0)t='bostan';r.dataset.themePref=t;r.dataset.theme=(t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'bakir':'bostan'):t);})();</script>
+<script>(function(){var r=document.documentElement;function g(k){var v=null;try{v=localStorage.getItem(k)}catch(e){}if(!v){var m=(document.cookie||'').match(new RegExp('(?:^|; )'+k+'=([^;]*)'));if(m){try{v=decodeURIComponent(m[1])}catch(e){v=m[1]}}}return v}var t=g('ankora-theme')||'auto';if(t==='bostan'||t==='civata')t='light';if(t==='bakir'||t==='arduvaz')t='dark';if(['light','dark','auto'].indexOf(t)<0)t='auto';r.dataset.themePref=t;r.dataset.theme=(t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t);})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=513">
-<link rel="stylesheet" href="assets/site-v5.css?v=513">
+<link rel="stylesheet" href="assets/site.css?v=514">
+<link rel="stylesheet" href="assets/site-v5.css?v=514">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -119,7 +119,7 @@
       "name": "Eski bilgisayarda çalışır mı?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Evet. Yerel testte boşta ~950 MB RAM kullanımı ölçüldü ve aşırı hızlı çalışıyor; 4 GB altında ZRAM (zstd/lz4) otomatik etkinleşir."
+        "text": "Evet. Yerel testte boşta ~950 MB RAM kullanımı ölçüldü ve hızlı tepki verdi; 4 GB altında ZRAM (zstd/lz4) otomatik etkinleşir."
       }
     },
     {
@@ -191,13 +191,13 @@
       </ul>
     </details>
     <div class="tools">
-      <button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Yüz / Tema" title="Yüz / Tema">
-        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-moon"></use></svg>
-        <span data-theme-label>Bostan</span>
+      <button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Tema" title="Tema">
+        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-sun"></use></svg>
+        <span data-theme-label>Sistem</span>
       </button>
       <div class="tpanel" id="theme-panel" hidden>
-        <h4>Site ve Masaüstü Yüzü</h4>
-        <div class="trow"><button class="tset" type="button" data-set-theme="bostan" aria-pressed="false">Bostan</button><button class="tset" type="button" data-set-theme="bakir" aria-pressed="false">Bakır</button><button class="tset" type="button" data-set-theme="civata" aria-pressed="false">Cıvata</button><button class="tset" type="button" data-set-theme="arduvaz" aria-pressed="false">Arduvaz</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="false">Sistem</button></div>
+        <h4>Görünüm teması</h4>
+        <div class="trow"><button class="tset" type="button" data-set-theme="light" aria-pressed="false">Aydınlık</button><button class="tset" type="button" data-set-theme="dark" aria-pressed="false">Karanlık</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="true">Sistem</button></div>
       </div>
     </div>
     <button class="menu-btn" type="button" data-menu-btn aria-expanded="false"
@@ -224,10 +224,10 @@
     <div class="wrap hero-grid">
       <div>
         <p class="hero-meta"><strong>Ankora Linux 5.0.8</strong><span>AyazDE 5.0</span><span>Devuan 6 Excalibur</span><span>Linux 6.12 LTS</span></p>
-        <h1>Sakin, systemd’siz <span class="hero-accent">Türkçe masaüstü.</span></h1>
-        <p class="lede">Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde çalışan AyazDE 5.0. Üst çubuktaki yüz seçiciyi kullanarak siteyi Bostan, Bakır, Cıvata ve Arduvaz temalarıyla deneyebilirsiniz.</p>
+        <h1>Sakin, systemd’siz <span class="hero-accent">Türkçe masaüstü</span></h1>
+        <p class="lede">Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde çalışan AyazDE 5.0. Üst çubuktaki tema anahtarından siteyi aydınlık veya karanlık görünümde kullanabilirsiniz.</p>
         <div class="hero-actions">
-          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>İndir</a>
+          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir</a>
           <a class="btn btn-2" href="ozellikler.html">Özellikler</a>
           <a class="btn btn-2" href="surum-gecmisi.html">Sürüm ve Destek</a>
         </div>
@@ -252,7 +252,7 @@
   <section class="stats-strip" aria-label="Güncel sürüm özeti">
     <div class="wrap">
       <div class="stats-row">
-        <div class="stat-box"><div class="stat-num">~950 MB</div><div class="stat-label">Boşta RAM (yerel test) · aşırı hızlı</div></div>
+        <div class="stat-box"><div class="stat-num">~950 MB</div><div class="stat-label">Boşta RAM (yerel test)</div></div>
         <div class="stat-box"><div class="stat-num">561</div><div class="stat-label">Doğrulanmış mağaza paketi</div></div>
         <div class="stat-box"><div class="stat-num">5.0.8</div><div class="stat-label">Site sürüm kaydı</div></div>
         <div class="stat-box"><div class="stat-num">5.1 · hazırlık</div><div class="stat-label">Yayın kapısı bekleniyor</div></div>
@@ -277,7 +277,7 @@
         <article class="decision-card">
           <span class="decision-tag">Önce ölçün</span>
           <h3>Eski dizüstü, akıllı tahta veya kısıtlı bellek</h3>
-          <p>Yerel testte boşta ~950 MB RAM kullanımı ve aşırı hızlı masaüstü tepkisi bildirildi. 4 GB altında ZRAM otomatik açılır.</p>
+          <p>Yerel testte boşta ~950 MB RAM ölçüldü ve masaüstü hızlı tepki verdi. 4 GB altında ZRAM otomatik açılır.</p>
           <a class="pillar-link" href="ozellikler.html">Donanım ve yüzleri inceleyin</a>
         </article>
         <article class="decision-card">
@@ -359,8 +359,8 @@
             <tr><th scope="col">Başlık</th><th scope="col">Durum</th><th scope="col">Kaynak veya kapsam</th></tr>
           </thead>
           <tbody>
-            <tr><td>5.1 boşta bellek</td><td><span class="status-pill">~950 MB</span></td><td>Yerel testte boşta ~950 MB RAM kullanımı ve aşırı hızlı performans bildirildi.</td></tr>
-            <tr><td>5.0.8 boşta bellek</td><td><span class="status-pill">~950 MB (yerel test)</span></td><td>İlk kullanıcı testinde ~950 MB boşta RAM ve aşırı hızlı çalışma gözlemlendi.</td></tr>
+            <tr><td>5.1 boşta bellek</td><td><span class="status-pill">~950 MB</span></td><td>Yerel testte boşta ~950 MB RAM ölçüldü ve masaüstü hızlı tepki verdi.</td></tr>
+            <tr><td>5.0.8 boşta bellek</td><td><span class="status-pill">~950 MB (yerel test)</span></td><td>İlk kullanıcı testinde ~950 MB boşta RAM gözlemlendi.</td></tr>
             <tr><td>5.1 sürüm dosyaları</td><td><span class="status-pill">Kapıda</span></td><td>Site verisi yeni sürüm doğrulaması tamamlandıktan sonra güncellenir.</td></tr>
             <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bayt</span></td><td>Önceki kararlı sürüm kaydı (data/version.json).</td></tr>
             <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bayt</span></td><td>Önceki kararlı sürüm kaydı (data/version.json).</td></tr>
@@ -372,9 +372,9 @@
           <h3>Bilinen açık noktalar</h3>
           <ul class="issue-list">
           <li>Yeni sürüm notları, ISO/.deb/SHA256SUMS doğrulama kapısı kapandıktan sonra 5 dilde toplu olarak eşitlenir.</li>
-          <li>Yerel testte boşta ~950 MB RAM ve aşırı hızlı performans bildirildi; ayrıntılı önyükleme süresi ve oyun kıyaslamaları henüz yayınlanmadı.</li>
+          <li>Yerel testte boşta ~950 MB RAM ölçüldü; ayrıntılı önyükleme süresi ve oyun kıyaslamaları henüz yayınlanmadı.</li>
           <li>4.6.x (Daedalus) tabanından 5.x’e yerinde .deb yükseltmesi desteklenmez; temiz ISO kurulumu gerekir.</li>
-          <li>4.7.x ve 5.0.x için resmi .deb paketi kullanılır; hata halinde güncelleyici önceki ikiliye döner.</li>
+          <li>4.7.x ve 5.0.x için resmî .deb paketi kullanılır; hata hâlinde güncelleyici önceki ikiliye döner.</li>
           <li>HARDWARE.md donanım tabloları destek hedefidir; fiziksel cihaz doğrulamaları ayrı sürüm notlarıyla eklenir.</li>
           </ul>
         </div>
@@ -407,7 +407,7 @@
           </tbody>
         </table>
       </div>
-      <p class="cmp-note">Ankora Linux: yerel testte boşta ~950 MB RAM ve aşırı hızlı çalışma bildirildi. Diğer dağıtımlar Android Authority Ekim 2024 ve Mint bağımsız ölçümüdür.</p>
+      <p class="cmp-note">Ankora Linux: yerel testte boşta ~950 MB RAM ölçüldü. Diğer dağıtımlar Android Authority Ekim 2024 ve Mint bağımsız ölçümüdür.</p>
     </div>
   </section>
 
@@ -423,7 +423,7 @@
         <li><h3>Başlatın veya yükseltin</h3><p>USB’den kurun; 4.7.x sistemlerde .deb ile yükselir.</p></li>
       </ol>
       <div class="btn-row" style="margin-top:32px">
-        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>İndir</a>
+        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir</a>
         <a class="btn btn-2" href="kurulum.html#first-10-minutes">İlk 10 dakika</a>
       </div>
     </div>
@@ -437,7 +437,7 @@
       </div>
       <div class="faq" style="margin-inline:auto">
         <details open><summary>Ankora Linux 5.0.8 nedir?</summary><div class="answer"><p>Devuan 6 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde ücretsiz Türkçe masaüstü.</p></div></details>
-        <details><summary>Eski bilgisayarlarda çalışır mı?</summary><div class="answer"><p>Evet. Yerel testte boşta ~950 MB RAM kullanır ve aşırı hızlı çalışır; 4 GB altında zstd/lz4 ZRAM otomatik açılır.</p></div></details>
+        <details><summary>Eski bilgisayarlarda çalışır mı?</summary><div class="answer"><p>Evet. Yerel testte boşta ~950 MB RAM ölçüldü; 4 GB altında zstd/lz4 ZRAM otomatik açılır.</p></div></details>
         <details><summary>Ücretli midir?</summary><div class="answer"><p>Hayır. GPL-3.0 lisansıyla tamamen ücretsiz ve açık kaynaklıdır.</p></div></details>
         <details><summary>4.7.x’ten yükselir mi?</summary><div class="answer"><p>Evet, .deb paketiyle yükselir; 4.6.x için temiz ISO gerekir.</p></div></details>
       </div>
@@ -495,7 +495,8 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=513" defer></script>
-<script src="assets/site-v5.js?v=513" defer></script>
+<script src="assets/site.js?v=514" defer></script>
+<script src="assets/site-v5.js?v=514" defer></script>
+<script src="assets/theme-switcher.js?v=514" defer></script>
 </body>
 </html>
