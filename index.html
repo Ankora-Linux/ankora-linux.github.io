@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ankora Linux 5.1.3: Windows’tan kolay geçiş, sade Türkçe masaüstü</title>
-<meta name="description" content="Ankora Linux 5.1.3; Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE masaüstü, dört görünüm, 561 mağaza paketi ve Windows’tan geçişi kolaylaştıran Türkçe araçlar sunar.">
+<meta name="description" content="Ankora Linux 5.1.3; Ubuntu, Pardus, Windows 10 ve Windows 11 ile dürüst karşılaştırma, AyazDE masaüstü, dört görünüm ve 561 mağaza paketi sunar.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
@@ -21,17 +21,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=515">
-<link rel="stylesheet" href="assets/site-v5.css?v=515">
-<link rel="stylesheet" href="assets/site-v513.css?v=515">
+<link rel="stylesheet" href="assets/site.css?v=516">
+<link rel="stylesheet" href="assets/site-v5.css?v=516">
+<link rel="stylesheet" href="assets/site-v513.css?v=516">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:locale:alternate" content="en_US">
-<meta property="og:locale:alternate" content="de_DE">
-<meta property="og:locale:alternate" content="es_ES">
-<meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:title" content="Ankora Linux 5.1.3: Windows’tan kolay geçiş, sade Türkçe masaüstü">
 <meta property="og:description" content="Tanıdık masaüstü düzeni, Türkçe ilk açılış sihirbazı ve 561 paketlik yazılım mağazası. USB belleğe yazıp diskinize dokunmadan deneyin.">
 <meta property="og:url" content="https://ankora-linux.github.io/">
@@ -39,99 +35,9 @@
 <meta property="og:image:width" content="1365">
 <meta property="og:image:height" content="650">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ankora Linux 5.1.3: Windows’tan kolay geçiş, sade Türkçe masaüstü">
-<meta name="twitter:description" content="Tanıdık masaüstü düzeni, Türkçe ilk açılış sihirbazı ve 561 paketlik yazılım mağazası. USB belleğe yazıp diskinize dokunmadan deneyin.">
-<meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-arduvaz-acik.jpg">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": "https://ankora-linux.github.io/#website",
-  "url": "https://ankora-linux.github.io/",
-  "name": "Ankora Linux",
-  "inLanguage": ["tr-TR", "en-US", "de-DE", "es-ES", "ru-RU"],
-  "publisher": { "@id": "https://ankora-linux.github.io/#org" }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://ankora-linux.github.io/#org",
-  "name": "Ankora Linux Projesi",
-  "url": "https://ankora-linux.github.io/",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "https://ankora-linux.github.io/assets/img/logo-512.png"
-  },
-  "email": "linuxankora@gmail.com",
-  "sameAs": [
-    "https://github.com/Ankora-Linux/Ankora",
-    "https://ankalab.flarum.cloud"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Ankora Linux",
-  "applicationCategory": "OperatingSystem",
-  "operatingSystem": "Linux",
-  "softwareVersion": "5.1.3",
-  "inLanguage": "tr-TR",
-  "isAccessibleForFree": true,
-  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-  "downloadUrl": "https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso",
-  "releaseNotes": "https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.3",
-  "codeRepository": "https://github.com/Ankora-Linux/Ankora",
-  "author": { "@id": "https://ankora-linux.github.io/#org" }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "tr-TR",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "USB’den denersem Windows’um veya dosyalarım silinir mi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Hayır. ISO dosyasını USB belleğe yazıp başlattığınızda sistem bellekte çalışır ve sabit diskinize dokunmaz."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Windows’taki programları nasıl bulurum?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yazılım Mağazası 561 paket sunar. Grafik .deb ve AppImage kurucular çift tıkla açılır; .exe dosyaları için yerleşik rehber uygun yolu gösterir."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Eski bilgisayarda çalışır mı?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Evet. Yerel testte boşta ~950 MB RAM ölçüldü; 4 GB altında ZRAM (zstd/lz4) otomatik etkinleşir."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Ücretli midir?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Hayır. GPL-3.0 lisansıyla tamamen ücretsiz ve açık kaynaklıdır."
-      }
-    }
-  ]
-}
-</script>
 </head>
 <body>
 <a class="skip" href="#main">İçeriğe geç</a>
@@ -139,59 +45,60 @@
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="index.html">
-      <img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
+      <img src="assets/img/logo-128.png" width="30" height="30" alt="Ankora Linux">
       <span>Ankora Linux</span>
     </a>
     <nav class="nav" aria-label="Ana gezinme">
       <ul>
-        <li><a href="index.html" aria-current="page">Ana sayfa</a></li>
-        <li><a href="#windows-gecis">Windows’tan geçiş</a></li>
+        <li><a href="#karsilastirma">Karşılaştırma</a></li>
+        <li><a href="#windows-gecis">Geçiş</a></li>
         <li><a href="ozellikler.html">Özellikler</a></li>
         <li><a href="guvenlik.html">Güvenlik</a></li>
-        <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
-        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="surum-gecmisi.html">Sürüm</a></li>
       </ul>
     </nav>
-    <a class="btn btn-1 head-cta" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir</a>
-    <details class="langmenu">
-      <summary aria-label="Dil" title="Dil">
-        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-globe"></use></svg>
-        <span>TR</span>
-      </summary>
-      <ul class="menu">
-        <li><a href="index.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li>
-        <li><a href="en/index.html" hreflang="en" lang="en">English</a></li>
-        <li><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></li>
-        <li><a href="es/index.html" hreflang="es" lang="es">Español</a></li>
-        <li><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
-      </ul>
-    </details>
-    <div class="tools">
-      <button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Tema" title="Tema">
-        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-sun"></use></svg>
-        <span data-theme-label>Sistem</span>
-      </button>
-      <div class="tpanel" id="theme-panel" hidden>
-        <h4>Görünüm teması</h4>
-        <div class="trow"><button class="tset" type="button" data-set-theme="light" aria-pressed="false">Aydınlık</button><button class="tset" type="button" data-set-theme="dark" aria-pressed="false">Karanlık</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="true">Sistem</button></div>
+    <div class="head-actions">
+      <details class="langmenu">
+        <summary aria-label="Dil" title="Dil">
+          <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-globe"></use></svg>
+          <span>TR</span>
+        </summary>
+        <ul class="menu">
+          <li><a href="index.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li>
+          <li><a href="en/index.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="es/index.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
+        </ul>
+      </details>
+      <div class="tools">
+        <button class="tbtn" type="button" data-theme-btn aria-expanded="false" aria-controls="theme-panel" aria-label="Tema" title="Tema">
+          <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-sun"></use></svg>
+          <span data-theme-label>Sistem</span>
+        </button>
+        <div class="tpanel" id="theme-panel" hidden>
+          <h4>Görünüm teması</h4>
+          <div class="trow"><button class="tset" type="button" data-set-theme="light" aria-pressed="false">Aydınlık</button><button class="tset" type="button" data-set-theme="dark" aria-pressed="false">Karanlık</button><button class="tset" type="button" data-set-theme="auto" aria-pressed="true">Sistem</button></div>
+        </div>
       </div>
+      <a class="btn btn-1 head-cta" href="#indir">İndir</a>
+      <button class="menu-btn" type="button" data-menu-btn aria-expanded="false"
+              aria-controls="menu-sheet" aria-label="Menüyü aç">
+        <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg>
+      </button>
     </div>
-    <button class="menu-btn" type="button" data-menu-btn aria-expanded="false"
-            aria-controls="menu-sheet" aria-label="Menüyü aç">
-      <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-menu"></use></svg>
-    </button>
   </div>
   <div class="sheet" id="menu-sheet">
     <nav class="wrap" aria-label="Ana gezinme (mobil)">
       <ul>
         <li><a href="index.html">Ana sayfa</a></li>
+        <li><a href="#karsilastirma">Karşılaştırma</a></li>
         <li><a href="#windows-gecis">Windows’tan geçiş</a></li>
         <li><a href="ozellikler.html">Özellikler</a></li>
         <li><a href="guvenlik.html">Güvenlik</a></li>
         <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
         <li><a href="iletisim.html">İletişim</a></li>
-        <li><a href="kurulum.html">Kurulum rehberi</a></li>
-        <li><a href="sss.html">SSS</a></li>
+        <li><a href="#indir">ISO İndir</a></li>
       </ul>
     </nav>
   </div>
@@ -203,15 +110,28 @@
       <div class="hero-v2-head">
         <p class="hero-v2-meta"><strong>Ankora Linux 5.1.3</strong><span>AyazDE masaüstü</span><span>Devuan 6 Excalibur</span><span>Linux 6.12 LTS</span></p>
         <h1>Windows’tan geçerken <span class="hero-accent">yabancılık çekmeyin</span></h1>
-        <p class="hero-v2-lede">Solda dosyalarınız, altta tanıdık uygulama çubuğu, sağda saat ve hava durumu. Türkçe ilk açılış sihirbazıyla birkaç dakikada kurulur. USB’ye yazıp sabit diskinize dokunmadan deneyebilirsiniz.</p>
+        <p class="hero-v2-lede">Solda dosyalarınız, altta tanıdık uygulama çubuğu, sağda saat ve hava durumu. Türkçe ilk açılış sihirbazıyla dakikalar içinde hazır olur. USB’den deneyin, sabit diskinize dokunmayın.</p>
         <div class="hero-v2-actions">
           <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir (1,12 GB)</a>
-          <a class="btn btn-2" href="#windows-gecis">Windows’tan geçiş rehberi</a>
+          <a class="btn btn-2" href="#karsilastirma">Ubuntu, Pardus ve Windows ile karşılaştır</a>
         </div>
-        <div class="hero-v2-facts">
-          <span><strong>~950 MB</strong> boşta RAM (yerel test)</span>
-          <span><strong>561</strong> mağaza paketi</span>
-          <span><strong>GPL-3.0</strong> ücretsiz ve açık kaynak</span>
+        <div class="hero-strip" aria-label="Temel bilgiler">
+          <div class="hero-strip-item">
+            <span class="hero-strip-val">~950 MB</span>
+            <span class="hero-strip-lbl">Boşta RAM (yerel test)</span>
+          </div>
+          <div class="hero-strip-item">
+            <span class="hero-strip-val">561</span>
+            <span class="hero-strip-lbl">Mağaza paketi</span>
+          </div>
+          <div class="hero-strip-item">
+            <span class="hero-strip-val">TPM yok</span>
+            <span class="hero-strip-lbl">Eski bilgisayara uygun</span>
+          </div>
+          <div class="hero-strip-item">
+            <span class="hero-strip-val">GPL-3.0</span>
+            <span class="hero-strip-lbl">Ücretsiz ve açık kaynak</span>
+          </div>
         </div>
       </div>
 
@@ -230,6 +150,135 @@
           <button class="hero-mode-btn" type="button" data-toggle-mode>Gündüz / Gece önizle</button>
         </figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="why-now" aria-label="Neden Ankora Linux">
+    <div class="wrap">
+      <div class="why-now-grid">
+        <article class="why-card">
+          <span class="why-tag">Windows 10 sonrası</span>
+          <h3>Bilgisayarınızı çöpe atmayın</h3>
+          <p>Windows 10 güvenlik desteği Ekim 2025’te sona erdi. Ankora Linux, TPM 2.0 veya yeni işlemci şartı aramadan çalışır.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-tag">Sıfır riskli deneme</span>
+          <h3>Önce USB’den açıp görün</h3>
+          <p>ISO dosyasını USB belleğe yazıp başlattığınızda sistem bellekte çalışır. Windows’unuza ve dosyalarınıza dokunmaz.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-tag">Günlük rahatlık</span>
+          <h3>Hesap yok, reklam yok, zorlama yok</h3>
+          <p>Zorunlu çevrimiçi hesap veya masaüstü reklamları bulunmaz. 4 GB altında sıkıştırılmış bellek (ZRAM) otomatik açılır.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section os-compare-section" id="karsilastirma">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Açık karşılaştırma</p>
+        <h2>Ubuntu, Pardus ve Windows 10 / 11 ile yan yana</h2>
+        <p class="lede">Karar vermeden önce temel farklara bakın. Bilinmeyen veya cihaza göre değişen değerler aralık olarak belirtilir.</p>
+      </div>
+      <div class="os-compare-wrap" role="region" aria-label="İşletim sistemi karşılaştırma tablosu" tabindex="0">
+        <table class="os-compare">
+          <thead>
+            <tr>
+              <th scope="col">Kriter</th>
+              <th scope="col" class="col-ankora">Ankora Linux 5.1.3</th>
+              <th scope="col">Ubuntu 24.04</th>
+              <th scope="col">Pardus 23</th>
+              <th scope="col">Windows 10</th>
+              <th scope="col">Windows 11</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Ücret ve lisans</th>
+              <td class="col-ankora">Ücretsiz (GPL-3.0)</td>
+              <td>Ücretsiz (açık kaynak)</td>
+              <td>Ücretsiz (açık kaynak)</td>
+              <td>Ücretli lisans</td>
+              <td>Ücretli lisans</td>
+            </tr>
+            <tr>
+              <th scope="row">Temel yapı / init</th>
+              <td class="col-ankora">Devuan 6, SysVinit (systemd’siz)</td>
+              <td>Debian, systemd</td>
+              <td>Debian, systemd</td>
+              <td>Windows NT çekirdeği</td>
+              <td>Windows NT çekirdeği</td>
+            </tr>
+            <tr>
+              <th scope="row">Boşta RAM (yaklaşık)</th>
+              <td class="col-ankora">~950 MB (yerel test)</td>
+              <td>~830 MB (GNOME)</td>
+              <td>~700-950 MB*</td>
+              <td>~2,5-3,5 GB*</td>
+              <td>~3,5-4,5 GB*</td>
+            </tr>
+            <tr>
+              <th scope="row">TPM 2.0 / CPU şartı</th>
+              <td class="col-ankora">Yok (4 GB altı ZRAM)</td>
+              <td>Yok</td>
+              <td>Yok</td>
+              <td>Yok</td>
+              <td>TPM 2.0 ve destekli CPU</td>
+            </tr>
+            <tr>
+              <th scope="row">Güncelleme ve destek</th>
+              <td class="col-ankora">Geri dönüşlü güncelleyici</td>
+              <td>Standart APT / Snap</td>
+              <td>Standart APT</td>
+              <td>Standart destek Ekim 2025’te bitti</td>
+              <td>Windows Update</td>
+            </tr>
+            <tr>
+              <th scope="row">USB’den diski silmeden deneme</th>
+              <td class="col-ankora"><span class="ok">✓</span></td>
+              <td><span class="ok">✓</span></td>
+              <td><span class="ok">✓</span></td>
+              <td><span class="no">—</span></td>
+              <td><span class="no">—</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Türkçe odaklı ilk açılış</th>
+              <td class="col-ankora"><span class="ok">✓</span> (Klavye, Wi-Fi, PIN)</td>
+              <td>Dil paketiyle</td>
+              <td><span class="ok">✓</span></td>
+              <td><span class="ok">✓</span></td>
+              <td><span class="ok">✓</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Zorunlu çevrimiçi hesap</th>
+              <td class="col-ankora">Yok</td>
+              <td>Yok</td>
+              <td>Yok</td>
+              <td>Önerilir</td>
+              <td>Home kurulumunda zorunlu</td>
+            </tr>
+            <tr>
+              <th scope="row">Yerleşik AI aracı</th>
+              <td class="col-ankora">Beyaz liste + kullanıcı onayı</td>
+              <td>Varsayılan yok</td>
+              <td>Varsayılan yok</td>
+              <td>Copilot (bulut)</td>
+              <td>Copilot (bulut)</td>
+            </tr>
+            <tr>
+              <th scope="row">Uygulama kurulumu</th>
+              <td class="col-ankora">.deb, AppImage, Flathub (561)</td>
+              <td>.deb, Snap, Flatpak</td>
+              <td>.deb, Flatpak</td>
+              <td>.exe, .msi, Store</td>
+              <td>.exe, .msi, Store</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="os-compare-note">Kaynak notu: Ankora Linux değeri yerel testte ölçülen boşta RAM gözlemidir. Ubuntu 24.04 değeri Android Authority (Ekim 2024) ölçümüdür. (*) İşaretli Pardus ve Windows bellek aralıkları masaüstü ortamına ve başlangıç uygulamalarına göre değişen tipik kurulum gözlemleridir.</p>
     </div>
   </section>
 
@@ -286,7 +335,7 @@
     </div>
   </section>
 
-  <section class="section" id="yuzler">
+  <section class="section panel" id="yuzler">
     <div class="wrap">
       <div class="gallery-v2-head">
         <div class="section-head">
@@ -369,7 +418,7 @@
     </div>
   </section>
 
-  <section class="section panel">
+  <section class="section">
     <div class="wrap">
       <div class="onboarding-grid">
         <div>
@@ -405,44 +454,6 @@
           <figcaption>Aydınlık veya koyu mod, masaüstü yüzü ve kablosuz ağ bağlantısı aynı pencerede.</figcaption>
         </figure>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Bellek kullanımı</p>
-        <h2>Boşta RAM karşılaştırması</h2>
-        <p class="lede">Ankora Linux systemd barındırmaz; SysVinit üzerinde arka plan yükünü düşük tutar.</p>
-      </div>
-      <div class="ram-bars">
-        <div class="ram-row" data-self="true">
-          <span class="ram-name">Ankora Linux (AyazDE)</span>
-          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:76%"></div></div>
-          <span class="ram-val">~950 MB</span>
-        </div>
-        <div class="ram-row">
-          <span class="ram-name">Ubuntu 24.04 (GNOME)</span>
-          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:66%"></div></div>
-          <span class="ram-val">830 MB</span>
-        </div>
-        <div class="ram-row">
-          <span class="ram-name">Linux Mint 22.1 (Cinnamon)</span>
-          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:71%"></div></div>
-          <span class="ram-val">888 MB</span>
-        </div>
-        <div class="ram-row">
-          <span class="ram-name">Xubuntu 24.04 (Xfce)</span>
-          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:53%"></div></div>
-          <span class="ram-val">668 MB</span>
-        </div>
-        <div class="ram-row">
-          <span class="ram-name">Debian 12 (GNOME)</span>
-          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:84%"></div></div>
-          <span class="ram-val">1 GB+</span>
-        </div>
-      </div>
-      <p class="cmp-note">Ankora Linux değeri yerel testte ölçülen boşta RAM gözlemidir. Diğer dağıtımlar Android Authority (Ekim 2024) ve Mint bağımsız ölçümlerinden alınmıştır.</p>
     </div>
   </section>
 
@@ -542,9 +553,9 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=515" defer></script>
-<script src="assets/site-v5.js?v=515" defer></script>
-<script src="assets/theme-switcher.js?v=515" defer></script>
-<script src="assets/gallery-v513.js?v=515" defer></script>
+<script src="assets/site.js?v=516" defer></script>
+<script src="assets/site-v5.js?v=516" defer></script>
+<script src="assets/theme-switcher.js?v=516" defer></script>
+<script src="assets/gallery-v513.js?v=516" defer></script>
 </body>
 </html>
