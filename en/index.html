@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ankora Linux 5.0.8: calm, systemd-free Turkish desktop</title>
-<meta name="description" content="Ankora Linux 5.0.8 runs AyazDE 5.0 on Devuan 6 Excalibur and Linux 6.12 LTS with four desktop faces, 561 packages, a first 10 minutes guide, and a release and support center. 5.1 is in preparation.">
+<title>Ankora Linux 5.1.3: Easy switch from Windows, calm desktop</title>
+<meta name="description" content="Ankora Linux 5.1.3 pairs Devuan 6 Excalibur and Linux 6.12 LTS with the AyazDE desktop, four looks, 561 store packages, and a familiar layout for people switching from Windows.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="author" content="Ankora Linux Projesi">
+<meta name="author" content="Ankora Linux Project">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
@@ -21,142 +21,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=514">
-<link rel="stylesheet" href="../assets/site-v5.css?v=514">
+<link rel="stylesheet" href="../assets/site.css?v=515">
+<link rel="stylesheet" href="../assets/site-v5.css?v=515">
+<link rel="stylesheet" href="../assets/site-v513.css?v=515">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
 <meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="tr_TR">
-<meta property="og:locale:alternate" content="de_DE">
-<meta property="og:locale:alternate" content="es_ES">
-<meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Ankora Linux 5.0.8: calm, systemd-free Turkish desktop">
-<meta property="og:description" content="Ankora Linux 5.0.8 runs AyazDE 5.0 on Devuan 6 Excalibur and Linux 6.12 LTS with four desktop faces, 561 packages, a first 10 minutes guide, and a release and support center. 5.1 is in preparation.">
+<meta property="og:title" content="Ankora Linux 5.1.3: Easy switch from Windows, calm desktop">
+<meta property="og:description" content="Familiar layout, guided first boot, and a 561-package store. Try it from USB without touching your drive.">
 <meta property="og:url" content="https://ankora-linux.github.io/en/">
-<meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="800">
+<meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-arduvaz-acik.jpg">
+<meta property="og:image:width" content="1365">
+<meta property="og:image:height" content="650">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ankora Linux 5.0.8: calm, systemd-free Turkish desktop">
-<meta name="twitter:description" content="Ankora Linux 5.0.8 runs AyazDE 5.0 on Devuan 6 Excalibur and Linux 6.12 LTS with four desktop faces, 561 packages, a first 10 minutes guide, and a release and support center. 5.1 is in preparation.">
-<meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": "https://ankora-linux.github.io/#website",
-  "url": "https://ankora-linux.github.io/",
-  "name": "Ankora Linux",
-  "inLanguage": [
-    "tr-TR",
-    "en-US",
-    "de-DE",
-    "es-ES",
-    "ru-RU"
-  ],
-  "publisher": {
-    "@id": "https://ankora-linux.github.io/#org"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://ankora-linux.github.io/#org",
-  "name": "Ankora Linux Projesi",
-  "url": "https://ankora-linux.github.io/",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "https://ankora-linux.github.io/assets/img/logo-512.png"
-  },
-  "email": "linuxankora@gmail.com",
-  "sameAs": [
-    "https://github.com/Ankora-Linux/Ankora",
-    "https://ankalab.flarum.cloud"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Ankora Linux",
-  "applicationCategory": "OperatingSystem",
-  "operatingSystem": "Linux",
-  "softwareVersion": "5.0.8",
-  "inLanguage": "en-US",
-  "isAccessibleForFree": true,
-  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-  "downloadUrl": "https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso",
-  "releaseNotes": "https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8",
-  "codeRepository": "https://github.com/Ankora-Linux/Ankora",
-  "author": {
-    "@id": "https://ankora-linux.github.io/#org"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "inLanguage": "en-US",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is Ankora Linux 5.0.8?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A free, systemd-free Turkish distribution built on Devuan 6.0 Excalibur and Linux 6.12 LTS with the AyazDE 5.0 desktop."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does it work on older laptops?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Local testing reported ~950 MB idle RAM and responsive performance; ZRAM (zstd/lz4) enables automatically below 4 GB."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I test without wiping my disk?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Booting the Live USB leaves your existing partitions untouched."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I upgrade from 4.7.x to 5.0?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Use Ayaz Updater or install ayaz-de-latest-amd64.deb; 4.6.x users should perform a clean ISO install."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which keyboard layouts are included?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Turkish interface with Turkish, English, German, French, and UK English keyboard options."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can Ankora AI run arbitrary shell commands?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Only 18 predefined agent actions and 33 fixed commands are allowed with explicit user confirmation."
-      }
-    }
-  ]
-}
-</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -169,25 +50,26 @@
     </a>
     <nav class="nav" aria-label="Main navigation">
       <ul>
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="features.html">Features</a></li>
-          <li><a href="security.html">Security</a></li>
-          <li><a href="changelog.html">Releases &amp; Support</a></li>
-          <li><a href="contact.html">Contact</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="#windows-switch">From Windows</a></li>
+        <li><a href="ozellikler.html">Features</a></li>
+        <li><a href="guvenlik.html">Security</a></li>
+        <li><a href="surum-gecmisi.html">Releases &amp; Support</a></li>
+        <li><a href="iletisim.html">Contact</a></li>
       </ul>
     </nav>
-    <a class="btn btn-1 head-cta" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO</a>
+    <a class="btn btn-1 head-cta" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO</a>
     <details class="langmenu">
       <summary aria-label="Language" title="Language">
         <svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-globe"></use></svg>
         <span>EN</span>
       </summary>
       <ul class="menu">
-            <li><a href="../index.html" hreflang="tr" lang="tr">Türkçe</a></li>
-            <li><a href="index.html" hreflang="en" lang="en" aria-current="true">English</a></li>
-            <li><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a></li>
-            <li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li>
-            <li><a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
+        <li><a href="../index.html" hreflang="tr" lang="tr">Türkçe</a></li>
+        <li><a href="index.html" hreflang="en" lang="en" aria-current="true">English</a></li>
+        <li><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a></li>
+        <li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li>
+        <li><a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
       </ul>
     </details>
     <div class="tools">
@@ -208,310 +90,272 @@
   <div class="sheet" id="menu-sheet">
     <nav class="wrap" aria-label="Main navigation (mobile)">
       <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="features.html">Features</a></li>
-          <li><a href="security.html">Security</a></li>
-          <li><a href="changelog.html">Releases &amp; Support</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="install.html">Download</a></li>
-          <li><a href="faq.html">FAQ</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#windows-switch">From Windows</a></li>
+        <li><a href="ozellikler.html">Features</a></li>
+        <li><a href="guvenlik.html">Security</a></li>
+        <li><a href="surum-gecmisi.html">Releases &amp; Support</a></li>
+        <li><a href="iletisim.html">Contact</a></li>
+        <li><a href="kurulum.html">Install guide</a></li>
+        <li><a href="sss.html">FAQ</a></li>
       </ul>
     </nav>
   </div>
 </header>
+
 <main id="main">
-  <section class="hero-ankora">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="hero-meta"><strong>Ankora Linux 5.0.8</strong><span>AyazDE 5.0</span><span>Devuan 6 Excalibur</span><span>Linux 6.12 LTS</span></p>
-        <h1>Calm, systemd-free <span class="hero-accent">Turkish desktop</span></h1>
-        <p class="lede">AyazDE 5.0 built on Devuan 6 Excalibur and Linux 6.12 LTS. Use the theme switch in the top bar to view the site in light or dark mode.</p>
-        <div class="hero-actions">
-          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO</a>
-          <a class="btn btn-2" href="features.html">Features</a>
-          <a class="btn btn-2" href="changelog.html">Releases &amp; Support</a>
+  <section class="hero-v2">
+    <div class="wrap">
+      <div class="hero-v2-head">
+        <p class="hero-v2-meta"><strong>Ankora Linux 5.1.3</strong><span>AyazDE desktop</span><span>Devuan 6 Excalibur</span><span>Linux 6.12 LTS</span></p>
+        <h1>Switch from Windows <span class="hero-accent">without starting over</span></h1>
+        <p class="hero-v2-lede">Files on the left, a familiar dock at the bottom, clock and weather on the right. Set up keyboard, theme, and Wi-Fi in one guided window. Boot from USB to try it without touching your drive.</p>
+        <div class="hero-v2-actions">
+          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO (1.12 GB)</a>
+          <a class="btn btn-2" href="#windows-switch">Windows switch guide</a>
         </div>
-        <div class="hero-facts">
+        <div class="hero-v2-facts">
           <span><strong>~950 MB</strong> idle RAM (local test)</span>
           <span><strong>561</strong> store packages</span>
-          <span><strong>GPL-3.0</strong> open source</span>
+          <span><strong>GPL-3.0</strong> free and open source</span>
         </div>
       </div>
-      <figure class="hero-frame">
+
+      <figure class="hero-showcase">
         <div class="win-bar" aria-hidden="true">
-          <span class="win-bar-title">AyazDE · Desktop Session</span>
-          <span class="win-bar-meta">Xfce · AyazDE · KDE Plasma 6</span>
+          <span class="win-bar-title">AyazDE · Ankora Welcome</span>
+          <span class="win-bar-meta">1365 × 650 · Real screenshot</span>
           <span class="win-bar-ctls"><span></span><span></span><span></span></span>
         </div>
-        <img src="../assets/img/ankora-masaustuler.png" width="2400" height="940" fetchpriority="high" alt="Three monitors displaying Xfce, AyazDE, and KDE Plasma 6 desktops in Ankora Linux 5.0.8">
-        <figcaption class="hero-frame-cap"><strong>Ankora Linux 5.0.8</strong><span>Three desktop choices in one ISO</span></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="stats-strip" aria-label="Current release summary">
-    <div class="wrap">
-      <div class="stats-row">
-        <div class="stat-box"><div class="stat-num">~950 MB</div><div class="stat-label">Idle RAM (local test)</div></div>
-        <div class="stat-box"><div class="stat-num">561</div><div class="stat-label">Verified store packages</div></div>
-        <div class="stat-box"><div class="stat-num">5.0.8</div><div class="stat-label">Site version record</div></div>
-        <div class="stat-box"><div class="stat-num">5.1 · in preparation</div><div class="stat-label">Awaiting release gate</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="decision">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Quick check</p>
-        <h2>Is Ankora right for you?</h2>
-        <p class="lede">Three quick checks before installing. Booting a live USB session leaves your disk untouched.</p>
-      </div>
-      <div class="decision-grid">
-        <article class="decision-card">
-          <span class="decision-tag">Try it now</span>
-          <h3>Windows switchers, classrooms and workshops</h3>
-          <p>A familiar bottom panel, graphical .deb and AppImage installers, Turkish-first interface, and a 561-package store ship ready for daily work.</p>
-          <a class="pillar-link" href="install.html">Download and see the first 10 minutes</a>
-        </article>
-        <article class="decision-card">
-          <span class="decision-tag">Measure first</span>
-          <h3>Older laptops, smartboards or limited memory</h3>
-          <p>Local testing reported ~950 MB idle RAM and responsive performance. ZRAM enables automatically below 4 GB.</p>
-          <a class="pillar-link" href="features.html">Review hardware and faces</a>
-        </article>
-        <article class="decision-card">
-          <span class="decision-tag">Release gate</span>
-          <h3>Following the 5.1 release series</h3>
-          <p>Release notes and <code>data/version.json</code> update across all five languages after ISO, .deb, and SHA256SUMS files are verified.</p>
-          <a class="pillar-link" href="changelog.html">Read the release gate</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section panel" id="one-page-intro">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Overview</p>
-        <h2>Ankora Linux at a glance</h2>
-        <p class="lede">Ankora Linux is a free, Turkish-first desktop distribution built on Devuan 6 Excalibur with SysVinit and Linux 6.12 LTS. Its AyazDE 5.0 desktop is a Tauri 2.0 and Rust application with four switchable faces, a 561-package software store, classroom tools, and an allowlisted AI assistant.</p>
-      </div>
-      <ul class="checklist two-col">
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Current site record: 5.0.8, published on 2026-12-17 19:19:38 UTC. Verified ISO size: 1215168512 bytes.</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Next release sync: 5.1 stays behind the release gate until ISO, .deb, and SHA256SUMS are verified together.</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Performance: local testing reported ~950 MB idle RAM. Full boot-time and gaming benchmarks are not published yet.</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Upgrades: 4.7.x and 5.0.x use the official .deb package; 4.6.x requires a clean ISO install.</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Support: the Ankora Lab forum handles usage questions, GitHub Issues tracks reproducible bugs, and security reports go by private email.</span></li>
-      </ul>
-      <p class="cmp-note">This overview is a summary. Full release evidence and known issues are maintained in the Release and Support Center.</p>
-    </div>
-  </section>
-
-  <section class="section faces-section" id="yuzler">
-    <div class="wrap">
-      <div class="faces-head">
-        <div class="section-head">
-          <p class="eyebrow">AyazDE 5.0 faces</p>
-          <h2>Four desktop faces, one system</h2>
-          <p class="lede">Compare Bostan, Bakır, Cıvata, and Arduvaz with the tabs. Apps and settings stay the same.</p>
+        <div class="hero-showcase-media">
+          <img class="hero-img-light" src="../assets/img/ayaz-arduvaz-acik.jpg" width="1365" height="650" fetchpriority="high" alt="Ankora Linux light desktop showing the Welcome window, bottom dock, and clock, weather, and memory widgets">
+          <img class="hero-img-dark" src="../assets/img/ayaz-arduvaz-koyu.jpg" width="1366" height="645" alt="Ankora Linux dark desktop with misty pine wallpaper, dark dock, and translucent widgets">
         </div>
-        <div class="faces-tabs" role="tablist" aria-label="AyazDE 5.0 faces">
-          <button class="face-tab" type="button" role="tab" aria-selected="true" data-face-tab="bostan" data-face-src="../assets/img/ayaz-bostan.png" data-face-alt="AyazDE 5.0 Bostan desktop preview" data-face-title="Bostan" data-face-desc="Bright, high-readability linen palette with a spacious working surface" data-face-badge="Default face">Bostan</button><button class="face-tab" type="button" role="tab" aria-selected="false" data-face-tab="bakir" data-face-src="../assets/img/ayaz-bakir.png" data-face-alt="AyazDE 5.0 Bakır desktop preview" data-face-title="Bakır" data-face-desc="Warm copper accents on graphite surfaces for all-day focus" data-face-badge="Dark face">Bakır</button><button class="face-tab" type="button" role="tab" aria-selected="false" data-face-tab="civata" data-face-src="../assets/img/ayaz-civata.png" data-face-alt="AyazDE 5.0 Cıvata desktop preview" data-face-title="Cıvata" data-face-desc="Drafting-sheet surfaces and clear blue accents for an engineering layout" data-face-badge="Technical layout">Cıvata</button><button class="face-tab" type="button" role="tab" aria-selected="false" data-face-tab="arduvaz" data-face-src="../assets/img/ayaz-arduvaz.png" data-face-alt="AyazDE 5.0 Arduvaz desktop preview" data-face-title="Arduvaz" data-face-desc="A familiar bottom taskbar with a restrained matte desktop" data-face-badge="Classic bottom panel">Arduvaz</button>
-        </div>
-      </div>
-      <figure class="face-stage">
-        <div class="win-bar" aria-hidden="true">
-          <span class="win-bar-title">AyazDE · Face Preview</span>
-          <span class="win-bar-meta">1280 × 800</span>
-          <span class="win-bar-ctls"><span></span><span></span><span></span></span>
-        </div>
-        <img id="face-stage-img" src="../assets/img/ayaz-bostan.png" width="1280" height="800" alt="AyazDE 5.0 Bostan desktop preview">
-        <figcaption class="face-stage-cap">
-          <div>
-            <strong id="face-stage-title">Bostan</strong>
-            <span id="face-stage-desc"> · Bright, high-readability linen palette with a spacious working surface</span>
-          </div>
-          <span class="face-stage-badge" id="face-stage-badge">Default face</span>
+        <figcaption class="hero-showcase-bar">
+          <span><strong>Day and night in one click:</strong> Light and dark views switch together.</span>
+          <button class="hero-mode-btn" type="button" data-toggle-mode>Preview Light / Dark</button>
         </figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section win-switch" id="windows-switch">
     <div class="wrap">
-      <div class="split">
-        <div>
-          <p class="eyebrow">Included</p>
-          <h2>Built-in desktop tools</h2>
-          <p class="lede">Core desktop tools, classroom drivers, and safety checks ship ready.</p>
-          <ul class="checklist" style="margin-top:24px">
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>File Manager with USB automount and .deb/.AppImage installer</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>561-package Store merging Devuan APT, Flathub, and official Ankora</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Allowlisted Ankora AI connecting to local Ollama or cloud APIs</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Rollback-safe updater, removable USB guard, and pkexec</span></li>
-          </ul>
-        </div>
-        <figure class="shot">
+      <div class="section-head">
+        <p class="eyebrow">Coming from Windows</p>
+        <h2>Everything sits where you expect it</h2>
+        <p class="lede">Daily tasks work with a mouse, no terminal required. Here is how common Windows habits map to Ankora Linux.</p>
+      </div>
+      <div class="win-switch-grid">
+        <figure class="shot-frame">
           <div class="win-bar" aria-hidden="true">
-            <span class="win-bar-title">Ankora Software Store</span>
-            <span class="win-bar-meta">561 packages</span>
+            <span class="win-bar-title">AyazDE · Civata face and launcher</span>
+            <span class="win-bar-meta">Ctrl + Space</span>
             <span class="win-bar-ctls"><span></span><span></span><span></span></span>
           </div>
-          <img src="../assets/img/ankora-magaza.png" width="1280" height="800" loading="lazy" alt="Ankora Linux 5.0.8 Software Store and System Installer">
+          <img src="../assets/img/ayaz-civata-v51.jpg" width="1361" height="648" loading="lazy" alt="Civata desktop face showing the open app launcher with favorites on the left and Ankora Welcome on the right">
+          <figcaption>Press <kbd class="kbd">Ctrl</kbd> + <kbd class="kbd">Space</kbd> or click the launcher to search apps and files.</figcaption>
         </figure>
+        <ul class="win-map">
+          <li>
+            <span class="win-from">Start Menu</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Ayaz Launcher <small>Search apps and files with <kbd class="kbd">Ctrl</kbd> + <kbd class="kbd">Space</kbd></small></span>
+          </li>
+          <li>
+            <span class="win-from">File Explorer</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Files <small>One click on the desktop and bottom dock</small></span>
+          </li>
+          <li>
+            <span class="win-from">Installing apps (.exe)</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Software Store and GUI installer <small>561 packages; .deb and .AppImage open on double-click</small></span>
+          </li>
+          <li>
+            <span class="win-from">Taskbar and clock</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Bottom dock and widgets <small>Pinned apps, sound, network, clock, and memory summary</small></span>
+          </li>
+          <li>
+            <span class="win-from">Settings and Wi-Fi</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Ankora Welcome <small>Keyboard, theme, PIN lock, and Wi-Fi in one window</small></span>
+          </li>
+          <li>
+            <span class="win-from">Updates</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Rollback updater <small>Reverts to the previous build if something fails</small></span>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="section panel" id="olcum">
+  <section class="section" id="faces">
     <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Performance and verification</p>
-        <h2>Measurements and open points</h2>
-        <p class="lede">The table separates existing release records from reported local test observations (~950 MB idle RAM).</p>
-      </div>
-      <div class="cmp-wrap">
-        <table class="cmp">
-          <thead>
-            <tr><th scope="col">Item</th><th scope="col">Status</th><th scope="col">Source or scope</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>5.1 idle memory</td><td><span class="status-pill">~950 MB</span></td><td>Local testing reported ~950 MB idle RAM and responsive performance.</td></tr>
-            <tr><td>5.0.8 idle memory</td><td><span class="status-pill">~950 MB (local test)</span></td><td>Initial local user testing reported ~950 MB idle RAM.</td></tr>
-            <tr><td>5.1 release files</td><td><span class="status-pill">Release gate</span></td><td>Site metadata updates after the release artifacts are verified.</td></tr>
-            <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bytes</span></td><td>Prior stable release record (data/version.json).</td></tr>
-            <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bytes</span></td><td>Prior stable release record (data/version.json).</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="split perf-notes">
-        <div>
-          <h3>Known open points</h3>
-          <ul class="issue-list">
-          <li>New release notes sync across all 5 languages after ISO, .deb, and SHA256SUMS pass verification.</li>
-          <li>Local testing reported ~950 MB idle RAM; detailed boot time and gaming benchmarks are not published yet.</li>
-          <li>In-place .deb upgrades from 4.6.x (Daedalus) to 5.x are not supported; use a clean ISO install.</li>
-          <li>Official .deb packages cover 4.7.x and 5.0.x; the updater rolls back to the prior binary on failure.</li>
-          <li>HARDWARE.md tables are support targets; physical-device verification notes ship separately.</li>
-          </ul>
+      <div class="gallery-v2-head">
+        <div class="section-head">
+          <p class="eyebrow">Real screenshots</p>
+          <h2>One system, four desktop faces</h2>
+          <p class="lede">Switch the layout anytime while keeping your files and apps intact.</p>
         </div>
-        <div class="note">
-          <p>When a measurement is added, publish the device, kernel, desktop face, command, and raw output together.</p>
+        <div class="gallery-tabs" role="tablist" aria-label="Ankora Linux desktop faces">
+          <button class="gallery-tab" type="button" role="tab" aria-selected="true"
+            data-gallery-key="arduvaz-acik"
+            data-src="../assets/img/ayaz-arduvaz-acik.jpg"
+            data-alt="Arduvaz Light desktop with Ankora Welcome, floating dock, and desktop widgets"
+            data-title="Arduvaz Light"
+            data-desc="Bright matte workspace with floating bottom dock and clock/weather/memory widgets"
+            data-badge="Default daytime"
+            data-res="1365 × 650">Arduvaz Light</button>
+          <button class="gallery-tab" type="button" role="tab" aria-selected="false"
+            data-gallery-key="bostan"
+            data-src="../assets/img/ayaz-bostan-v51.jpg"
+            data-alt="Bostan desktop face with top bar, bottom dock, and Welcome appearance tab"
+            data-title="Bostan"
+            data-desc="Top menu bar, green accents, and unified Appearance &amp; Wi-Fi tab"
+            data-badge="Light green face"
+            data-res="1366 × 645">Bostan</button>
+          <button class="gallery-tab" type="button" role="tab" aria-selected="false"
+            data-gallery-key="civata"
+            data-src="../assets/img/ayaz-civata-v51.jpg"
+            data-alt="Civata desktop face with open app launcher, workspaces, and Ankora Welcome"
+            data-title="Civata"
+            data-desc="Numbered workspaces (1-4), crisp launcher, and instant search"
+            data-badge="Technical layout"
+            data-res="1361 × 648">Civata</button>
+          <button class="gallery-tab" type="button" role="tab" aria-selected="false"
+            data-gallery-key="arduvaz-koyu"
+            data-src="../assets/img/ayaz-arduvaz-koyu.jpg"
+            data-alt="Arduvaz Dark desktop with misty forest wallpaper, dark dock, and translucent widgets"
+            data-title="Arduvaz Dark"
+            data-desc="Low-glare dark workspace with misty forest backdrop and matte dock"
+            data-badge="Night mode"
+            data-res="1366 × 645">Arduvaz Dark</button>
         </div>
       </div>
-      <div class="btn-row" style="margin-top:24px"><a class="btn btn-2" href="changelog.html#olcum">Release and Support Center</a></div>
-    </div>
-  </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Idle memory</p>
-        <h2>Idle RAM alongside popular desktops</h2>
-        <p class="lede">Ankora 5.0.8 replaces systemd with SysVinit and unmounts closed WebKit window trees after 30 seconds.</p>
+      <figure class="gallery-stage">
+        <div class="win-bar" aria-hidden="true">
+          <span class="win-bar-title" id="gallery-win-title">AyazDE · Arduvaz Light</span>
+          <span class="win-bar-meta" id="gallery-win-meta">1365 × 650</span>
+          <span class="win-bar-ctls"><span></span><span></span><span></span></span>
+        </div>
+        <div class="gallery-stage-media">
+          <img id="gallery-stage-img" src="../assets/img/ayaz-arduvaz-acik.jpg" width="1365" height="650" loading="lazy" alt="Arduvaz Light desktop with Ankora Welcome, floating dock, and desktop widgets">
+        </div>
+        <figcaption class="gallery-stage-cap">
+          <div>
+            <strong id="gallery-stage-title">Arduvaz Light</strong>
+            <span id="gallery-stage-desc"> · Bright matte workspace with floating bottom dock and clock/weather/memory widgets</span>
+          </div>
+          <span class="gallery-badge" id="gallery-stage-badge">Default daytime</span>
+        </figcaption>
+      </figure>
+
+      <div class="gallery-thumbs" aria-label="Thumbnails">
+        <button class="gallery-thumb" type="button" aria-selected="true" data-gallery-key="arduvaz-acik">
+          <img src="../assets/img/ayaz-arduvaz-acik.jpg" width="1365" height="650" loading="lazy" alt="Arduvaz Light thumbnail">
+          <span>Arduvaz Light</span>
+        </button>
+        <button class="gallery-thumb" type="button" aria-selected="false" data-gallery-key="bostan">
+          <img src="../assets/img/ayaz-bostan-v51.jpg" width="1366" height="645" loading="lazy" alt="Bostan thumbnail">
+          <span>Bostan</span>
+        </button>
+        <button class="gallery-thumb" type="button" aria-selected="false" data-gallery-key="civata">
+          <img src="../assets/img/ayaz-civata-v51.jpg" width="1361" height="648" loading="lazy" alt="Civata thumbnail">
+          <span>Civata</span>
+        </button>
+        <button class="gallery-thumb" type="button" aria-selected="false" data-gallery-key="arduvaz-koyu">
+          <img src="../assets/img/ayaz-arduvaz-koyu.jpg" width="1366" height="645" loading="lazy" alt="Arduvaz Dark thumbnail">
+          <span>Arduvaz Dark</span>
+        </button>
       </div>
-      <div class="cmp-wrap">
-        <table class="cmp">
-          <thead>
-            <tr><th scope="col">Distribution</th><th scope="col">Idle RAM</th></tr>
-          </thead>
-          <tbody>
-          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~950 MB</td></tr>
-          <tr><td>Ubuntu 24.04 (GNOME)</td><td>830 MB</td></tr>
-          <tr><td>Linux Mint 22.1 (Cinnamon)</td><td>888 MB</td></tr>
-          <tr><td>Xubuntu 24.04 (Xfce)</td><td>668 MB</td></tr>
-          <tr><td>Debian 12 (GNOME)</td><td>over 1 GB</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="cmp-note">Ankora Linux: local testing reported ~950 MB idle RAM. Other distributions reference Android Authority (Oct 2024) and Mint independent benchmarks.</p>
     </div>
   </section>
 
   <section class="section panel">
     <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Setup</p>
-        <h2>Installation steps</h2>
-      </div>
-      <ol class="steps">
-        <li><h3>Download</h3><p>Fetch ISO and SHA256SUMS from GitHub Releases.</p></li>
-        <li><h3>Verify &amp; flash</h3><p>Check checksums and write to a removable USB drive.</p></li>
-        <li><h3>Boot or upgrade</h3><p>Boot from USB, or use the .deb package on 4.7.x.</p></li>
-      </ol>
-      <div class="btn-row" style="margin-top:32px">
-        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO</a>
-        <a class="btn btn-2" href="install.html#first-10-minutes">First 10 minutes</a>
+      <div class="onboarding-grid">
+        <div>
+          <p class="eyebrow">First boot</p>
+          <h2>Ready in five short steps</h2>
+          <p class="lede">Ankora Welcome groups keyboard layout, appearance, Wi-Fi, PIN lock, and apps into one window on first launch.</p>
+          <ul class="feature-rows">
+            <li>
+              <svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg>
+              <div><strong>Multiple keyboard layouts</strong><span>Switch between Turkish Q/F and English US in one click.</span></div>
+            </li>
+            <li>
+              <svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg>
+              <div><strong>Session PIN lock</strong><span>Set a 4+ digit PIN stored with atomic writes and restricted 0600 permissions.</span></div>
+            </li>
+            <li>
+              <svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg>
+              <div><strong>Everyday apps included</strong><span>Brave, Files, Notepad, Documents, Phone Link, and local AI assistant come ready.</span></div>
+            </li>
+            <li>
+              <svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg>
+              <div><strong>Kind to older hardware</strong><span>Systems with under 4 GB RAM enable compressed memory (ZRAM) automatically.</span></div>
+            </li>
+          </ul>
+        </div>
+        <figure class="shot-frame">
+          <div class="win-bar" aria-hidden="true">
+            <span class="win-bar-title">Ankora Welcome · 2 Appearance</span>
+            <span class="win-bar-meta">Bostan face</span>
+            <span class="win-bar-ctls"><span></span><span></span><span></span></span>
+          </div>
+          <img src="../assets/img/ayaz-bostan-v51.jpg" width="1366" height="645" loading="lazy" alt="Bostan desktop face with Ankora Welcome showing light/dark toggle, face selector, PIN lock, and Wi-Fi">
+          <figcaption>Light/dark mode, desktop face, PIN lock, and Wi-Fi sit in the same window.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section panel" id="download">
     <div class="wrap">
-      <div class="section-head center">
-        <p class="eyebrow">FAQ</p>
-        <h2>Key questions</h2>
+      <div class="download-card">
+        <div>
+          <p class="eyebrow">Verified release · 5.1.3</p>
+          <h2>Try from USB, install when ready</h2>
+          <p class="lede">Write the ISO to a USB stick and boot. Your existing Windows setup and files stay untouched until you choose to install.</p>
+          <div class="btn-row" style="margin-top:22px">
+            <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO (1.12 GB)</a>
+            <a class="btn btn-2" href="kurulum.html#first-10-minutes">First 10 minutes</a>
+          </div>
+          <div class="download-extra">
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ayaz-de-latest-amd64.deb" download>ayaz-de-latest-amd64.deb (11.4 MB)</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/SHA256SUMS" rel="noopener">SHA256SUMS</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.3" rel="noopener">Release notes</a>
+          </div>
+        </div>
+        <div class="sha-box">
+          <label for="iso-sha256">ISO SHA-256 checksum</label>
+          <div class="sha-row">
+            <input id="iso-sha256" type="text" readonly value="6ff2254dc889b7bb0d69b3ccaf0a96b4e8610afb4b1a0870040abc9e4cea8a60" aria-label="ankora-linux-5.1.3-ayaz-amd64.iso SHA-256">
+            <button class="sha-copy-btn" type="button" data-copy-sha="iso-sha256">Copy</button>
+          </div>
+          <p class="sha-status" id="sha-status" role="status" aria-live="polite">Published: Dec 20, 2026 · 1,199,702,016 bytes</p>
+        </div>
       </div>
-      <div class="faq" style="margin-inline:auto">
-        <details open><summary>What is Ankora Linux 5.0.8?</summary><div class="answer"><p>Free Turkish Linux on Devuan 6 Excalibur and Linux 6.12 LTS.</p></div></details>
-        <details><summary>Does it run on old hardware?</summary><div class="answer"><p>Yes. Local testing reported ~950 MB idle RAM; ZRAM enables under 4 GB.</p></div></details>
-        <details><summary>Does it cost anything?</summary><div class="answer"><p>No. Free and open source under GPL-3.0.</p></div></details>
-        <details><summary>Upgrade from 4.7.x?</summary><div class="answer"><p>Yes via .deb; 4.6.x requires a clean ISO install.</p></div></details>
-      </div>
-      <p style="text-align:center;margin-top:32px"><a class="btn btn-2" href="faq.html">All questions</a></p>
     </div>
   </section>
 </main>
+
 <footer class="foot">
   <div class="wrap">
-    <div class="foot-cols">
-      <div class="foot-about">
-        <a class="brand" href="index.html">
-          <img src="../assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
-          <span>Ankora Linux</span>
-        </a>
-        <p>Ankora Linux 5.0.8: AyazDE 5.0 on Devuan 6 Excalibur and Linux 6.12 LTS. Release updates publish after asset verification.</p>
-        <div class="soc"><a href="https://www.instagram.com/ankoralinux/" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-instagram"></use></svg></a>
-          <a href="https://x.com/ankoralinux" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-x"></use></svg></a>
-          <a href="https://www.youtube.com/@AnkoraLinux" rel="noopener" aria-label="YouTube" title="YouTube"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-youtube"></use></svg></a>
-        </div>
-      </div>
-      <div>
-        <h2>Distribution</h2>
-        <ul>
-          <li><a href="features.html">Features</a></li>
-          <li><a href="install.html">Download</a></li>
-          <li><a href="security.html">Security</a></li>
-          <li><a href="changelog.html">Releases &amp; Support</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Help</h2>
-        <ul>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="https://ankalab.flarum.cloud" rel="noopener">Ankora Lab forum</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Source</h2>
-        <ul>
-          <li><a href="https://github.com/Ankora-Linux/Ankora" rel="noopener">GitHub repository</a></li>
-          <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener">Releases</a></li>
-          <li><a href="https://github.com/Ankora-Linux/Ankora/blob/main/LICENSE" rel="noopener">GPL-3.0 license</a></li>
-        </ul>
-      </div>
-    </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
+      <span>Ankora Linux 5.1.3 (GPL-3.0)</span>
       <span><a href="../sitemap.xml">Sitemap</a></span>
     </div>
   </div>
 </footer>
 
-<script src="../assets/site.js?v=514" defer></script>
-<script src="../assets/site-v5.js?v=514" defer></script>
-<script src="../assets/theme-switcher.js?v=514" defer></script>
+<script src="../assets/site.js?v=515" defer></script>
+<script src="../assets/site-v5.js?v=515" defer></script>
+<script src="../assets/theme-switcher.js?v=515" defer></script>
+<script src="../assets/gallery-v513.js?v=515" defer></script>
 </body>
 </html>
