@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ankora Linux 5.0.8: systemd’siz Türkçe masaüstü</title>
-<meta name="description" content="Ankora Linux 5.0.8; Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0, dört masaüstü yüzü, 561 paket, ilk 10 dakika rehberi ve sürüm destek merkezi sunar. 5.1 hazırlık aşamasındadır.">
+<title>Ankora Linux 5.1.3: Windows’tan kolay geçiş, sade Türkçe masaüstü</title>
+<meta name="description" content="Ankora Linux 5.1.3; Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE masaüstü, dört görünüm, 561 mağaza paketi ve Windows’tan geçişi kolaylaştıran Türkçe araçlar sunar.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
@@ -21,8 +21,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=514">
-<link rel="stylesheet" href="assets/site-v5.css?v=514">
+<link rel="stylesheet" href="assets/site.css?v=515">
+<link rel="stylesheet" href="assets/site-v5.css?v=515">
+<link rel="stylesheet" href="assets/site-v513.css?v=515">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -31,16 +32,16 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Ankora Linux 5.0.8: systemd’siz Türkçe masaüstü">
-<meta property="og:description" content="Ankora Linux 5.0.8; Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0, dört masaüstü yüzü, 561 paket, ilk 10 dakika rehberi ve sürüm destek merkezi sunar. 5.1 hazırlık aşamasındadır.">
+<meta property="og:title" content="Ankora Linux 5.1.3: Windows’tan kolay geçiş, sade Türkçe masaüstü">
+<meta property="og:description" content="Tanıdık masaüstü düzeni, Türkçe ilk açılış sihirbazı ve 561 paketlik yazılım mağazası. USB belleğe yazıp diskinize dokunmadan deneyin.">
 <meta property="og:url" content="https://ankora-linux.github.io/">
-<meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="800">
+<meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-arduvaz-acik.jpg">
+<meta property="og:image:width" content="1365">
+<meta property="og:image:height" content="650">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ankora Linux 5.0.8: systemd’siz Türkçe masaüstü">
-<meta name="twitter:description" content="Ankora Linux 5.0.8; Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0, dört masaüstü yüzü, 561 paket, ilk 10 dakika rehberi ve sürüm destek merkezi sunar. 5.1 hazırlık aşamasındadır.">
-<meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
+<meta name="twitter:title" content="Ankora Linux 5.1.3: Windows’tan kolay geçiş, sade Türkçe masaüstü">
+<meta name="twitter:description" content="Tanıdık masaüstü düzeni, Türkçe ilk açılış sihirbazı ve 561 paketlik yazılım mağazası. USB belleğe yazıp diskinize dokunmadan deneyin.">
+<meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-arduvaz-acik.jpg">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
@@ -51,16 +52,8 @@
   "@id": "https://ankora-linux.github.io/#website",
   "url": "https://ankora-linux.github.io/",
   "name": "Ankora Linux",
-  "inLanguage": [
-    "tr-TR",
-    "en-US",
-    "de-DE",
-    "es-ES",
-    "ru-RU"
-  ],
-  "publisher": {
-    "@id": "https://ankora-linux.github.io/#org"
-  }
+  "inLanguage": ["tr-TR", "en-US", "de-DE", "es-ES", "ru-RU"],
+  "publisher": { "@id": "https://ankora-linux.github.io/#org" }
 }
 </script>
 <script type="application/ld+json">
@@ -88,16 +81,14 @@
   "name": "Ankora Linux",
   "applicationCategory": "OperatingSystem",
   "operatingSystem": "Linux",
-  "softwareVersion": "5.0.8",
+  "softwareVersion": "5.1.3",
   "inLanguage": "tr-TR",
   "isAccessibleForFree": true,
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-  "downloadUrl": "https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso",
-  "releaseNotes": "https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8",
+  "downloadUrl": "https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso",
+  "releaseNotes": "https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.3",
   "codeRepository": "https://github.com/Ankora-Linux/Ankora",
-  "author": {
-    "@id": "https://ankora-linux.github.io/#org"
-  }
+  "author": { "@id": "https://ankora-linux.github.io/#org" }
 }
 </script>
 <script type="application/ld+json">
@@ -108,10 +99,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Ankora Linux 5.0.8 nedir?",
+      "name": "USB’den denersem Windows’um veya dosyalarım silinir mi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Devuan 6.0 Excalibur ve Linux 6.12 LTS üzerinde çalışan, systemd içermeyen Türkçe bir masaüstü dağıtımıdır."
+        "text": "Hayır. ISO dosyasını USB belleğe yazıp başlattığınızda sistem bellekte çalışır ve sabit diskinize dokunmaz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Windows’taki programları nasıl bulurum?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yazılım Mağazası 561 paket sunar. Grafik .deb ve AppImage kurucular çift tıkla açılır; .exe dosyaları için yerleşik rehber uygun yolu gösterir."
       }
     },
     {
@@ -119,39 +118,15 @@
       "name": "Eski bilgisayarda çalışır mı?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Evet. Yerel testte boşta ~950 MB RAM kullanımı ölçüldü ve hızlı tepki verdi; 4 GB altında ZRAM (zstd/lz4) otomatik etkinleşir."
+        "text": "Evet. Yerel testte boşta ~950 MB RAM ölçüldü; 4 GB altında ZRAM (zstd/lz4) otomatik etkinleşir."
       }
     },
     {
       "@type": "Question",
-      "name": "Diskimi silmeden deneyebilir miyim?",
+      "name": "Ücretli midir?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Evet. ISO dosyasını USB belleğe yazıp başlattığınızda sabit diskinize dokunulmaz."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "4.7.x’ten 5.0’a nasıl yükseltilir?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ayaz Güncelleyici veya ayaz-de-latest-amd64.deb paketiyle sürüm içi geçiş yapılır; 4.6.x için temiz ISO gerekir."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Klavye dilleri nelerdir?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sistem arayüzü Türkçedir; klavyede Türkçe, İngilizce, Almanca, Fransızca ve İngiliz (GB) seçilebilir."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Ankora AI istediği komutu çalıştırabilir mi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Hayır. Yalnızca Rust çekirdeğindeki 18 izinli eylem ve 33 sabit komut kullanıcı onayıyla çalışır."
+        "text": "Hayır. GPL-3.0 lisansıyla tamamen ücretsiz ve açık kaynaklıdır."
       }
     }
   ]
@@ -169,25 +144,26 @@
     </a>
     <nav class="nav" aria-label="Ana gezinme">
       <ul>
-          <li><a href="index.html" aria-current="page">Ana sayfa</a></li>
-          <li><a href="ozellikler.html">Özellikler</a></li>
-          <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
-          <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="index.html" aria-current="page">Ana sayfa</a></li>
+        <li><a href="#windows-gecis">Windows’tan geçiş</a></li>
+        <li><a href="ozellikler.html">Özellikler</a></li>
+        <li><a href="guvenlik.html">Güvenlik</a></li>
+        <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
       </ul>
     </nav>
-    <a class="btn btn-1 head-cta" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>İndir</a>
+    <a class="btn btn-1 head-cta" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir</a>
     <details class="langmenu">
       <summary aria-label="Dil" title="Dil">
         <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-globe"></use></svg>
         <span>TR</span>
       </summary>
       <ul class="menu">
-            <li><a href="index.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li>
-            <li><a href="en/index.html" hreflang="en" lang="en">English</a></li>
-            <li><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></li>
-            <li><a href="es/index.html" hreflang="es" lang="es">Español</a></li>
-            <li><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
+        <li><a href="index.html" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li>
+        <li><a href="en/index.html" hreflang="en" lang="en">English</a></li>
+        <li><a href="de/index.html" hreflang="de" lang="de">Deutsch</a></li>
+        <li><a href="es/index.html" hreflang="es" lang="es">Español</a></li>
+        <li><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
       </ul>
     </details>
     <div class="tools">
@@ -208,223 +184,293 @@
   <div class="sheet" id="menu-sheet">
     <nav class="wrap" aria-label="Ana gezinme (mobil)">
       <ul>
-          <li><a href="index.html">Ana sayfa</a></li>
-          <li><a href="ozellikler.html">Özellikler</a></li>
-          <li><a href="guvenlik.html">Güvenlik</a></li>
-          <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
-          <li><a href="iletisim.html">İletişim</a></li>
-          <li><a href="kurulum.html">İndir</a></li>
-          <li><a href="sss.html">SSS</a></li>
+        <li><a href="index.html">Ana sayfa</a></li>
+        <li><a href="#windows-gecis">Windows’tan geçiş</a></li>
+        <li><a href="ozellikler.html">Özellikler</a></li>
+        <li><a href="guvenlik.html">Güvenlik</a></li>
+        <li><a href="surum-gecmisi.html">Sürüm ve Destek</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="kurulum.html">Kurulum rehberi</a></li>
+        <li><a href="sss.html">SSS</a></li>
       </ul>
     </nav>
   </div>
 </header>
+
 <main id="main">
-  <section class="hero-ankora">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="hero-meta"><strong>Ankora Linux 5.0.8</strong><span>AyazDE 5.0</span><span>Devuan 6 Excalibur</span><span>Linux 6.12 LTS</span></p>
-        <h1>Sakin, systemd’siz <span class="hero-accent">Türkçe masaüstü</span></h1>
-        <p class="lede">Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde çalışan AyazDE 5.0. Üst çubuktaki tema anahtarından siteyi aydınlık veya karanlık görünümde kullanabilirsiniz.</p>
-        <div class="hero-actions">
-          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir</a>
-          <a class="btn btn-2" href="ozellikler.html">Özellikler</a>
-          <a class="btn btn-2" href="surum-gecmisi.html">Sürüm ve Destek</a>
+  <section class="hero-v2">
+    <div class="wrap">
+      <div class="hero-v2-head">
+        <p class="hero-v2-meta"><strong>Ankora Linux 5.1.3</strong><span>AyazDE masaüstü</span><span>Devuan 6 Excalibur</span><span>Linux 6.12 LTS</span></p>
+        <h1>Windows’tan geçerken <span class="hero-accent">yabancılık çekmeyin</span></h1>
+        <p class="hero-v2-lede">Solda dosyalarınız, altta tanıdık uygulama çubuğu, sağda saat ve hava durumu. Türkçe ilk açılış sihirbazıyla birkaç dakikada kurulur. USB’ye yazıp sabit diskinize dokunmadan deneyebilirsiniz.</p>
+        <div class="hero-v2-actions">
+          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir (1,12 GB)</a>
+          <a class="btn btn-2" href="#windows-gecis">Windows’tan geçiş rehberi</a>
         </div>
-        <div class="hero-facts">
+        <div class="hero-v2-facts">
           <span><strong>~950 MB</strong> boşta RAM (yerel test)</span>
           <span><strong>561</strong> mağaza paketi</span>
-          <span><strong>GPL-3.0</strong> açık kaynak</span>
+          <span><strong>GPL-3.0</strong> ücretsiz ve açık kaynak</span>
         </div>
       </div>
-      <figure class="hero-frame">
+
+      <figure class="hero-showcase">
         <div class="win-bar" aria-hidden="true">
-          <span class="win-bar-title">AyazDE · Masaüstü Oturumu</span>
-          <span class="win-bar-meta">Xfce · AyazDE · KDE Plasma 6</span>
+          <span class="win-bar-title">AyazDE · Ankora Karşılayıcı</span>
+          <span class="win-bar-meta">1365 × 650 · Gerçek ekran görüntüsü</span>
           <span class="win-bar-ctls"><span></span><span></span><span></span></span>
         </div>
-        <img src="assets/img/ankora-masaustuler.png" width="2400" height="940" fetchpriority="high" alt="Xfce, AyazDE ve KDE Plasma 6 masaüstü ortamlarını gösteren üç ekranlı Ankora Linux 5.0.8 görünümü">
-        <figcaption class="hero-frame-cap"><strong>Ankora Linux 5.0.8</strong><span>Tek ISO içinde üç masaüstü seçeneği</span></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="stats-strip" aria-label="Güncel sürüm özeti">
-    <div class="wrap">
-      <div class="stats-row">
-        <div class="stat-box"><div class="stat-num">~950 MB</div><div class="stat-label">Boşta RAM (yerel test)</div></div>
-        <div class="stat-box"><div class="stat-num">561</div><div class="stat-label">Doğrulanmış mağaza paketi</div></div>
-        <div class="stat-box"><div class="stat-num">5.0.8</div><div class="stat-label">Site sürüm kaydı</div></div>
-        <div class="stat-box"><div class="stat-num">5.1 · hazırlık</div><div class="stat-label">Yayın kapısı bekleniyor</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="decision">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Hızlı değerlendirme</p>
-        <h2>Kimler için uygun?</h2>
-        <p class="lede">Kuruluma geçmeden önce üç kısa duruma bakın. Canlı USB oturumu sabit diskinize dokunmaz.</p>
-      </div>
-      <div class="decision-grid">
-        <article class="decision-card">
-          <span class="decision-tag">Şimdi deneyin</span>
-          <h3>Windows’tan geçenler, okul ve atölye bilgisayarları</h3>
-          <p>Tanıdık alt panel, grafik .deb ve AppImage kurucular, Türkçe arayüz ve 561 paketlik mağaza günlük işe hazır gelir.</p>
-          <a class="pillar-link" href="kurulum.html">İndir ve ilk 10 dakikaya bak</a>
-        </article>
-        <article class="decision-card">
-          <span class="decision-tag">Önce ölçün</span>
-          <h3>Eski dizüstü, akıllı tahta veya kısıtlı bellek</h3>
-          <p>Yerel testte boşta ~950 MB RAM ölçüldü ve masaüstü hızlı tepki verdi. 4 GB altında ZRAM otomatik açılır.</p>
-          <a class="pillar-link" href="ozellikler.html">Donanım ve yüzleri inceleyin</a>
-        </article>
-        <article class="decision-card">
-          <span class="decision-tag">Yayın kapısı</span>
-          <h3>Güncel 5.1 sürüm serisini bekleyenler</h3>
-          <p>Sürüm notları ve <code>data/version.json</code>, ISO, .deb ve SHA256SUMS dosyaları tek tek doğrulandıktan sonra bu sitede eşitlenir.</p>
-          <a class="pillar-link" href="surum-gecmisi.html">Sürüm kapısını okuyun</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section faces-section" id="yuzler">
-    <div class="wrap">
-      <div class="faces-head">
-        <div class="section-head">
-          <p class="eyebrow">AyazDE 5.0 yüzleri</p>
-          <h2>Dört masaüstü yüzü, tek sistem</h2>
-          <p class="lede">Bostan, Bakır, Cıvata ve Arduvaz görünümlerini aşağıdan karşılaştırın. Uygulamalar ve ayarlar korunur.</p>
+        <div class="hero-showcase-media">
+          <img class="hero-img-light" src="assets/img/ayaz-arduvaz-acik.jpg" width="1365" height="650" fetchpriority="high" alt="Ankora Linux aydınlık masaüstü: Ankora Karşılayıcı penceresi, alt görev çubuğu ve sağda saat, hava durumu, bellek araçları">
+          <img class="hero-img-dark" src="assets/img/ayaz-arduvaz-koyu.jpg" width="1366" height="645" alt="Ankora Linux karanlık masaüstü: koyu orman duvar kâğıdı, koyu alt çubuk ve sağda saat, hava durumu, bellek araçları">
         </div>
-        <div class="faces-tabs" role="tablist" aria-label="AyazDE 5.0 yüzleri">
-          <button class="face-tab" type="button" role="tab" aria-selected="true" data-face-tab="bostan" data-face-src="assets/img/ayaz-bostan.png" data-face-alt="AyazDE 5.0 Bostan masaüstü görünümü" data-face-title="Bostan" data-face-desc="Açık, yüksek okunaklı keten paleti ve ferah çalışma yüzeyi" data-face-badge="Varsayılan yüz">Bostan</button><button class="face-tab" type="button" role="tab" aria-selected="false" data-face-tab="bakir" data-face-src="assets/img/ayaz-bakir.png" data-face-alt="AyazDE 5.0 Bakır masaüstü görünümü" data-face-title="Bakır" data-face-desc="Koyu grafit zemin üzerinde sıcak bakır vurgu ile gün boyu odak" data-face-badge="Koyu yüz">Bakır</button><button class="face-tab" type="button" role="tab" aria-selected="false" data-face-tab="civata" data-face-src="assets/img/ayaz-civata.png" data-face-alt="AyazDE 5.0 Cıvata masaüstü görünümü" data-face-title="Cıvata" data-face-desc="Teknik çizim yüzeyi ve net mavi vurgularla mühendislik düzeni" data-face-badge="Teknik düzen">Cıvata</button><button class="face-tab" type="button" role="tab" aria-selected="false" data-face-tab="arduvaz" data-face-src="assets/img/ayaz-arduvaz.png" data-face-alt="AyazDE 5.0 Arduvaz masaüstü görünümü" data-face-title="Arduvaz" data-face-desc="Tanıdık alt görev çubuğu ve sade mat masaüstü deneyimi" data-face-badge="Klasik alt panel">Arduvaz</button>
-        </div>
-      </div>
-      <figure class="face-stage">
-        <div class="win-bar" aria-hidden="true">
-          <span class="win-bar-title">AyazDE · Yüz Önizleme</span>
-          <span class="win-bar-meta">1280 × 800</span>
-          <span class="win-bar-ctls"><span></span><span></span><span></span></span>
-        </div>
-        <img id="face-stage-img" src="assets/img/ayaz-bostan.png" width="1280" height="800" alt="AyazDE 5.0 Bostan masaüstü görünümü">
-        <figcaption class="face-stage-cap">
-          <div>
-            <strong id="face-stage-title">Bostan</strong>
-            <span id="face-stage-desc"> · Açık, yüksek okunaklı keten paleti ve ferah çalışma yüzeyi</span>
-          </div>
-          <span class="face-stage-badge" id="face-stage-badge">Varsayılan yüz</span>
+        <figcaption class="hero-showcase-bar">
+          <span><strong>Gündüz ve gece tek masaüstü:</strong> Aydınlık ve karanlık görünüm tek düğmeyle değişir.</span>
+          <button class="hero-mode-btn" type="button" data-toggle-mode>Gündüz / Gece önizle</button>
         </figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section win-switch" id="windows-gecis">
     <div class="wrap">
-      <div class="split">
-        <div>
-          <p class="eyebrow">Sistem içeriği</p>
-          <h2>Kutudan çıktığı anda hazır araçlar</h2>
-          <p class="lede">Günlük işler, geliştirme ve sınıf donanımı AyazDE 5.0 içinde gelir.</p>
-          <ul class="checklist" style="margin-top:24px">
-            <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Dosyalar yöneticisi, grafik .deb/.AppImage kurucu ve tarayıcılar</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Devuan APT, Flathub ve Resmî havuzlu 561 paketli Yazılım Merkezi</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Yerel Ollama veya bulut uçlu beyaz liste denetimli Ankora AI</span></li>
-            <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Geri dönüşlü güncelleyici, USB diski kilidi ve pkexec onayı</span></li>
-          </ul>
-        </div>
-        <figure class="shot">
+      <div class="section-head">
+        <p class="eyebrow">Windows’tan geçiş</p>
+        <h2>Aradığınız her şey bildiğiniz yerde</h2>
+        <p class="lede">Terminale girmeden günlük işlerinizi fareyle halledersiniz. Windows’taki alışkanlıklarınızın Ankora’daki karşılığı aşağıda.</p>
+      </div>
+      <div class="win-switch-grid">
+        <figure class="shot-frame">
           <div class="win-bar" aria-hidden="true">
-            <span class="win-bar-title">Ankora Yazılım Merkezi</span>
-            <span class="win-bar-meta">561 paket</span>
+            <span class="win-bar-title">AyazDE · Cıvata yüzü ve uygulama başlatıcı</span>
+            <span class="win-bar-meta">Ctrl + Boşluk</span>
             <span class="win-bar-ctls"><span></span><span></span><span></span></span>
           </div>
-          <img src="assets/img/ankora-magaza.png" width="1280" height="800" loading="lazy" alt="Ankora Linux 5.0.8 Yazılım Merkezi ve Sistem Kurulum sihirbazı">
+          <img src="assets/img/ayaz-civata-v51.jpg" width="1361" height="648" loading="lazy" alt="Cıvata görünümünde sol tarafta açık uygulama başlatıcı, sık kullanılanlar ve sağda Ankora Karşılayıcı">
+          <figcaption>Sol üstteki başlatıcıdan veya <kbd class="kbd">Ctrl</kbd> + <kbd class="kbd">Boşluk</kbd> kısayoluyla uygulama ve dosya arayın.</figcaption>
         </figure>
+        <ul class="win-map">
+          <li>
+            <span class="win-from">Başlat menüsü</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Ayaz Başlatıcı <small><kbd class="kbd">Ctrl</kbd> + <kbd class="kbd">Boşluk</kbd> ile uygulama ve dosya arama</small></span>
+          </li>
+          <li>
+            <span class="win-from">Dosya Gezgini</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Dosyalar <small>Masaüstünde solda ve alt çubukta tek tık</small></span>
+          </li>
+          <li>
+            <span class="win-from">Program kurma (.exe)</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Yazılım Mağazası ve grafik kurucu <small>561 paket, .deb ve .AppImage çift tıkla açılır</small></span>
+          </li>
+          <li>
+            <span class="win-from">Görev çubuğu ve saat</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Alt çubuk ve masaüstü araçları <small>Sabit uygulamalar, ses, ağ, saat ve bellek özeti</small></span>
+          </li>
+          <li>
+            <span class="win-from">Ayarlar ve Wi-Fi</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Ankora Karşılayıcı <small>Klavye, tema, PIN kilidi ve kablosuz ağ tek pencerede</small></span>
+          </li>
+          <li>
+            <span class="win-from">Güncellemeler</span>
+            <span class="win-sep" aria-hidden="true">→</span>
+            <span class="win-to">Geri dönüşlü güncelleyici <small>Hata olursa önceki sürüme döner</small></span>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="section panel" id="olcum">
+  <section class="section" id="yuzler">
     <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Performans ve doğrulama</p>
-        <h2>Ölçümler ve açık noktalar</h2>
-        <p class="lede">Aşağıdaki tablo mevcut sürüm kayıtlarını ve paylaşılan yerel test gözlemini ayırarak gösterir.</p>
-      </div>
-      <div class="cmp-wrap">
-        <table class="cmp">
-          <thead>
-            <tr><th scope="col">Başlık</th><th scope="col">Durum</th><th scope="col">Kaynak veya kapsam</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>5.1 boşta bellek</td><td><span class="status-pill">~950 MB</span></td><td>Yerel testte boşta ~950 MB RAM ölçüldü ve masaüstü hızlı tepki verdi.</td></tr>
-            <tr><td>5.0.8 boşta bellek</td><td><span class="status-pill">~950 MB (yerel test)</span></td><td>İlk kullanıcı testinde ~950 MB boşta RAM gözlemlendi.</td></tr>
-            <tr><td>5.1 sürüm dosyaları</td><td><span class="status-pill">Kapıda</span></td><td>Site verisi yeni sürüm doğrulaması tamamlandıktan sonra güncellenir.</td></tr>
-            <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bayt</span></td><td>Önceki kararlı sürüm kaydı (data/version.json).</td></tr>
-            <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bayt</span></td><td>Önceki kararlı sürüm kaydı (data/version.json).</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="split perf-notes">
-        <div>
-          <h3>Bilinen açık noktalar</h3>
-          <ul class="issue-list">
-          <li>Yeni sürüm notları, ISO/.deb/SHA256SUMS doğrulama kapısı kapandıktan sonra 5 dilde toplu olarak eşitlenir.</li>
-          <li>Yerel testte boşta ~950 MB RAM ölçüldü; ayrıntılı önyükleme süresi ve oyun kıyaslamaları henüz yayınlanmadı.</li>
-          <li>4.6.x (Daedalus) tabanından 5.x’e yerinde .deb yükseltmesi desteklenmez; temiz ISO kurulumu gerekir.</li>
-          <li>4.7.x ve 5.0.x için resmî .deb paketi kullanılır; hata hâlinde güncelleyici önceki ikiliye döner.</li>
-          <li>HARDWARE.md donanım tabloları destek hedefidir; fiziksel cihaz doğrulamaları ayrı sürüm notlarıyla eklenir.</li>
-          </ul>
+      <div class="gallery-v2-head">
+        <div class="section-head">
+          <p class="eyebrow">Gerçek ekran görüntüleri</p>
+          <h2>Tek sistem, dört farklı masaüstü yüzü</h2>
+          <p class="lede">Görünümü değiştirdiğinizde dosyalarınız ve uygulamalarınız olduğu yerde kalır.</p>
         </div>
-        <div class="note">
-          <p>Yeni ölçüm eklendiğinde cihaz, çekirdek, masaüstü yüzü, ölçüm komutu ve ham çıktı birlikte yayınlanır.</p>
+        <div class="gallery-tabs" role="tablist" aria-label="Ankora Linux masaüstü yüzleri">
+          <button class="gallery-tab" type="button" role="tab" aria-selected="true"
+            data-gallery-key="arduvaz-acik"
+            data-src="assets/img/ayaz-arduvaz-acik.jpg"
+            data-alt="Arduvaz Açık görünümünde Ankora Karşılayıcı, alt çubuk ve sağda saat, hava durumu, bellek araçları"
+            data-title="Arduvaz Açık"
+            data-desc="Aydınlık masaüstü, yüzen alt çubuk ve sağda saat, hava durumu, bellek araçları"
+            data-badge="Varsayılan gündüz"
+            data-res="1365 × 650">Arduvaz Açık</button>
+          <button class="gallery-tab" type="button" role="tab" aria-selected="false"
+            data-gallery-key="bostan"
+            data-src="assets/img/ayaz-bostan-v51.jpg"
+            data-alt="Bostan görünümünde üst menü çubuğu, altta yüzen çubuk ve Ankora Karşılayıcı Görünüm sekmesi"
+            data-title="Bostan"
+            data-desc="Üst menü çubuğu, yeşil vurgular ve Görünüm ile Wi-Fi ayar ekranı"
+            data-badge="Açık yeşil yüz"
+            data-res="1366 × 645">Bostan</button>
+          <button class="gallery-tab" type="button" role="tab" aria-selected="false"
+            data-gallery-key="civata"
+            data-src="assets/img/ayaz-civata-v51.jpg"
+            data-alt="Cıvata görünümünde solda uygulama başlatıcı, çalışma alanları ve sağda Ankora Karşılayıcı"
+            data-title="Cıvata"
+            data-desc="Çalışma alanları (1-4), net çizgili başlatıcı ve hızlı arama"
+            data-badge="Teknik düzen"
+            data-res="1361 × 648">Cıvata</button>
+          <button class="gallery-tab" type="button" role="tab" aria-selected="false"
+            data-gallery-key="arduvaz-koyu"
+            data-src="assets/img/ayaz-arduvaz-koyu.jpg"
+            data-alt="Arduvaz Koyu görünümünde koyu orman duvar kâğıdı, koyu alt çubuk ve şeffaf masaüstü araçları"
+            data-title="Arduvaz Koyu"
+            data-desc="Gözü yormayan koyu zemin, sisli çam ormanı ve mat koyu alt çubuk"
+            data-badge="Gece modu"
+            data-res="1366 × 645">Arduvaz Koyu</button>
         </div>
       </div>
-      <div class="btn-row" style="margin-top:24px"><a class="btn btn-2" href="surum-gecmisi.html#olcum">Sürüm ve Destek Merkezi</a></div>
-    </div>
-  </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Bellek karşılaştırması</p>
-        <h2>Popüler dağıtımlarla boşta RAM</h2>
-        <p class="lede">Ankora 5.0.8 systemd barındırmaz; SysVinit ve tembel DOM bellek temizliğiyle arka plan yükünü düşük tutar.</p>
+      <figure class="gallery-stage">
+        <div class="win-bar" aria-hidden="true">
+          <span class="win-bar-title" id="gallery-win-title">AyazDE · Arduvaz Açık</span>
+          <span class="win-bar-meta" id="gallery-win-meta">1365 × 650</span>
+          <span class="win-bar-ctls"><span></span><span></span><span></span></span>
+        </div>
+        <div class="gallery-stage-media">
+          <img id="gallery-stage-img" src="assets/img/ayaz-arduvaz-acik.jpg" width="1365" height="650" loading="lazy" alt="Arduvaz Açık görünümünde Ankora Karşılayıcı, alt çubuk ve sağda saat, hava durumu, bellek araçları">
+        </div>
+        <figcaption class="gallery-stage-cap">
+          <div>
+            <strong id="gallery-stage-title">Arduvaz Açık</strong>
+            <span id="gallery-stage-desc"> · Aydınlık masaüstü, yüzen alt çubuk ve sağda saat, hava durumu, bellek araçları</span>
+          </div>
+          <span class="gallery-badge" id="gallery-stage-badge">Varsayılan gündüz</span>
+        </figcaption>
+      </figure>
+
+      <div class="gallery-thumbs" aria-label="Küçük önizlemeler">
+        <button class="gallery-thumb" type="button" aria-selected="true" data-gallery-key="arduvaz-acik">
+          <img src="assets/img/ayaz-arduvaz-acik.jpg" width="1365" height="650" loading="lazy" alt="Arduvaz Açık küçük önizleme">
+          <span>Arduvaz Açık</span>
+        </button>
+        <button class="gallery-thumb" type="button" aria-selected="false" data-gallery-key="bostan">
+          <img src="assets/img/ayaz-bostan-v51.jpg" width="1366" height="645" loading="lazy" alt="Bostan küçük önizleme">
+          <span>Bostan</span>
+        </button>
+        <button class="gallery-thumb" type="button" aria-selected="false" data-gallery-key="civata">
+          <img src="assets/img/ayaz-civata-v51.jpg" width="1361" height="648" loading="lazy" alt="Cıvata küçük önizleme">
+          <span>Cıvata</span>
+        </button>
+        <button class="gallery-thumb" type="button" aria-selected="false" data-gallery-key="arduvaz-koyu">
+          <img src="assets/img/ayaz-arduvaz-koyu.jpg" width="1366" height="645" loading="lazy" alt="Arduvaz Koyu küçük önizleme">
+          <span>Arduvaz Koyu</span>
+        </button>
       </div>
-      <div class="cmp-wrap">
-        <table class="cmp">
-          <thead>
-            <tr><th scope="col">Dağıtım</th><th scope="col">Boşta RAM</th></tr>
-          </thead>
-          <tbody>
-          <tr data-self="true"><td>Ankora Linux 5.0.8 (AyazDE)</td><td>~950 MB</td></tr>
-          <tr><td>Ubuntu 24.04 (GNOME)</td><td>830 MB</td></tr>
-          <tr><td>Linux Mint 22.1 (Cinnamon)</td><td>888 MB</td></tr>
-          <tr><td>Xubuntu 24.04 (Xfce)</td><td>668 MB</td></tr>
-          <tr><td>Debian 12 (GNOME)</td><td>1 GB üzeri</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="cmp-note">Ankora Linux: yerel testte boşta ~950 MB RAM ölçüldü. Diğer dağıtımlar Android Authority Ekim 2024 ve Mint bağımsız ölçümüdür.</p>
     </div>
   </section>
 
   <section class="section panel">
     <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Kurulum</p>
-        <h2>Kurulum adımları</h2>
+      <div class="onboarding-grid">
+        <div>
+          <p class="eyebrow">İlk açılış</p>
+          <h2>Beş kısa adımda kullanıma hazır</h2>
+          <p class="lede">Ankora Karşılayıcı sistemi ilk kez açtığınızda klavye, görünüm, Wi-Fi, PIN kilidi ve uygulamaları tek pencerede toplar.</p>
+          <ul class="feature-rows">
+            <li>
+              <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg>
+              <div><strong>Türkçe Q / F ve İngilizce klavye</strong><span>Tek tıkla geçin, kurulumdan sonra ayar aramayın.</span></div>
+            </li>
+            <li>
+              <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg>
+              <div><strong>Oturum kilidi ve güvenlik</strong><span>4+ haneli PIN belirleyin; kilit dosyaları atomik ve kapalı izinlerle saklanır.</span></div>
+            </li>
+            <li>
+              <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg>
+              <div><strong>Tarayıcı ve günlük araçlar hazır</strong><span>Brave, Dosyalar, Not Defteri, Belgeler, Telefon Bağlantısı ve AI Asistan kurulu gelir.</span></div>
+            </li>
+            <li>
+              <svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg>
+              <div><strong>Eski bilgisayarda nefes alır</strong><span>4 GB RAM altında sıkıştırılmış bellek (ZRAM) otomatik açılır.</span></div>
+            </li>
+          </ul>
+        </div>
+        <figure class="shot-frame">
+          <div class="win-bar" aria-hidden="true">
+            <span class="win-bar-title">Ankora Karşılayıcı · 2 Görünüm</span>
+            <span class="win-bar-meta">Bostan yüzü</span>
+            <span class="win-bar-ctls"><span></span><span></span><span></span></span>
+          </div>
+          <img src="assets/img/ayaz-bostan-v51.jpg" width="1366" height="645" loading="lazy" alt="Bostan masaüstü yüzünde Ankora Karşılayıcı'nın Aydınlık/Koyu mod, yüz seçimi, PIN kilidi ve Wi-Fi ayar ekranı">
+          <figcaption>Aydınlık veya koyu mod, masaüstü yüzü ve kablosuz ağ bağlantısı aynı pencerede.</figcaption>
+        </figure>
       </div>
-      <ol class="steps">
-        <li><h3>İndirin</h3><p>GitHub Releases üzerinden ISO ve SHA256SUMS dosyalarını alın.</p></li>
-        <li><h3>USB belleğe yazın</h3><p>Doğruladıktan sonra çıkarılabilir USB diske yazın.</p></li>
-        <li><h3>Başlatın veya yükseltin</h3><p>USB’den kurun; 4.7.x sistemlerde .deb ile yükselir.</p></li>
-      </ol>
-      <div class="btn-row" style="margin-top:32px">
-        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.0.7/ankora-linux-5.0.7-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir</a>
-        <a class="btn btn-2" href="kurulum.html#first-10-minutes">İlk 10 dakika</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Bellek kullanımı</p>
+        <h2>Boşta RAM karşılaştırması</h2>
+        <p class="lede">Ankora Linux systemd barındırmaz; SysVinit üzerinde arka plan yükünü düşük tutar.</p>
+      </div>
+      <div class="ram-bars">
+        <div class="ram-row" data-self="true">
+          <span class="ram-name">Ankora Linux (AyazDE)</span>
+          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:76%"></div></div>
+          <span class="ram-val">~950 MB</span>
+        </div>
+        <div class="ram-row">
+          <span class="ram-name">Ubuntu 24.04 (GNOME)</span>
+          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:66%"></div></div>
+          <span class="ram-val">830 MB</span>
+        </div>
+        <div class="ram-row">
+          <span class="ram-name">Linux Mint 22.1 (Cinnamon)</span>
+          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:71%"></div></div>
+          <span class="ram-val">888 MB</span>
+        </div>
+        <div class="ram-row">
+          <span class="ram-name">Xubuntu 24.04 (Xfce)</span>
+          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:53%"></div></div>
+          <span class="ram-val">668 MB</span>
+        </div>
+        <div class="ram-row">
+          <span class="ram-name">Debian 12 (GNOME)</span>
+          <div class="ram-track" aria-hidden="true"><div class="ram-fill" style="width:84%"></div></div>
+          <span class="ram-val">1 GB+</span>
+        </div>
+      </div>
+      <p class="cmp-note">Ankora Linux değeri yerel testte ölçülen boşta RAM gözlemidir. Diğer dağıtımlar Android Authority (Ekim 2024) ve Mint bağımsız ölçümlerinden alınmıştır.</p>
+    </div>
+  </section>
+
+  <section class="section panel" id="indir">
+    <div class="wrap">
+      <div class="download-card">
+        <div>
+          <p class="eyebrow">Doğrulanmış sürüm · 5.1.3</p>
+          <h2>USB’den deneyin, isterseniz kurun</h2>
+          <p class="lede">ISO dosyasını indirip USB belleğe yazın. Bilgisayarınız USB’den açıldığında Windows’unuz veya dosyalarınız silinmez.</p>
+          <div class="btn-row" style="margin-top:22px">
+            <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ankora-linux-5.1.3-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir (1,12 GB)</a>
+            <a class="btn btn-2" href="kurulum.html#first-10-minutes">İlk 10 dakika rehberi</a>
+          </div>
+          <div class="download-extra">
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/ayaz-de-latest-amd64.deb" download>ayaz-de-latest-amd64.deb (11,4 MB)</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.1.3/SHA256SUMS" rel="noopener">SHA256SUMS</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.3" rel="noopener">Sürüm notları</a>
+          </div>
+        </div>
+        <div class="sha-box">
+          <label for="iso-sha256">ISO SHA-256 doğrulama özeti</label>
+          <div class="sha-row">
+            <input id="iso-sha256" type="text" readonly value="6ff2254dc889b7bb0d69b3ccaf0a96b4e8610afb4b1a0870040abc9e4cea8a60" aria-label="ankora-linux-5.1.3-ayaz-amd64.iso SHA-256">
+            <button class="sha-copy-btn" type="button" data-copy-sha="iso-sha256">Kopyala</button>
+          </div>
+          <p class="sha-status" id="sha-status" role="status" aria-live="polite">Yayın tarihi: 20 Aralık 2026 · 1.199.702.016 bayt</p>
+        </div>
       </div>
     </div>
   </section>
@@ -433,18 +479,19 @@
     <div class="wrap">
       <div class="section-head center">
         <p class="eyebrow">Sık sorulan sorular</p>
-        <h2>Temel sorular</h2>
+        <h2>Geçmeden önce merak edilenler</h2>
       </div>
       <div class="faq" style="margin-inline:auto">
-        <details open><summary>Ankora Linux 5.0.8 nedir?</summary><div class="answer"><p>Devuan 6 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde ücretsiz Türkçe masaüstü.</p></div></details>
-        <details><summary>Eski bilgisayarlarda çalışır mı?</summary><div class="answer"><p>Evet. Yerel testte boşta ~950 MB RAM ölçüldü; 4 GB altında zstd/lz4 ZRAM otomatik açılır.</p></div></details>
-        <details><summary>Ücretli midir?</summary><div class="answer"><p>Hayır. GPL-3.0 lisansıyla tamamen ücretsiz ve açık kaynaklıdır.</p></div></details>
-        <details><summary>4.7.x’ten yükselir mi?</summary><div class="answer"><p>Evet, .deb paketiyle yükselir; 4.6.x için temiz ISO gerekir.</p></div></details>
+        <details open><summary>USB’den denersem Windows’um veya dosyalarım silinir mi?</summary><div class="answer"><p>Hayır. Canlı USB oturumu sabit diskinize dokunmaz. Kurulumu yalnızca siz başlatırsanız diske yazılır.</p></div></details>
+        <details><summary>Windows’taki programları nasıl kullanırım?</summary><div class="answer"><p>Günlük uygulamaların çoğu Yazılım Mağazası’ndaki 561 paket arasında bulunur. .deb ve .AppImage dosyaları çift tıkla kurulur; .exe için yerleşik rehber uygun seçeneği gösterir.</p></div></details>
+        <details><summary>Eski bilgisayarda çalışır mı?</summary><div class="answer"><p>Evet. Yerel testte boşta ~950 MB RAM ölçüldü; 4 GB altında zstd/lz4 ZRAM otomatik açılır.</p></div></details>
+        <details><summary>4.7.x veya 5.0.x kullanıyorsam nasıl yükseltirim?</summary><div class="answer"><p>Resmî ayaz-de-latest-amd64.deb paketiyle yerinde güncellenir. 4.6.x (Daedalus) tabanı için temiz ISO kurulumu gerekir.</p></div></details>
       </div>
       <p style="text-align:center;margin-top:32px"><a class="btn btn-2" href="sss.html">Tüm sorular</a></p>
     </div>
   </section>
 </main>
+
 <footer class="foot">
   <div class="wrap">
     <div class="foot-cols">
@@ -453,7 +500,7 @@
           <img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
           <span>Ankora Linux</span>
         </a>
-        <p>Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0 masaüstü ile gelen Türkçe dağıtım.</p>
+        <p>Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE masaüstü ile gelen Türkçe dağıtım.</p>
         <div class="soc"><a href="https://www.instagram.com/ankoralinux/" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-instagram"></use></svg></a>
           <a href="https://x.com/ankoralinux" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-x"></use></svg></a>
           <a href="https://www.youtube.com/@AnkoraLinux" rel="noopener" aria-label="YouTube" title="YouTube"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-youtube"></use></svg></a>
@@ -489,14 +536,15 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
+      <span>Ankora Linux 5.1.3 (GPL-3.0)</span>
       <span><a href="sitemap.xml">Site haritası</a></span>
     </div>
   </div>
 </footer>
 
-<script src="assets/site.js?v=514" defer></script>
-<script src="assets/site-v5.js?v=514" defer></script>
-<script src="assets/theme-switcher.js?v=514" defer></script>
+<script src="assets/site.js?v=515" defer></script>
+<script src="assets/site-v5.js?v=515" defer></script>
+<script src="assets/theme-switcher.js?v=515" defer></script>
+<script src="assets/gallery-v513.js?v=515" defer></script>
 </body>
 </html>
