@@ -1,216 +1,117 @@
-/* Ankora Linux · AyazDE Tasarim Sistemi (Antislop / Unslop)
-   Dort masaustu yuzu (Bostan, Bakir, Civata, Arduvaz) site genelinde birebir uygulanir.
-   Sifir glow, sifir blur yigini, sifir hover ziplamasi; 4px ritim, 1px hairline cerceve, tabular sayilar. */
+/* Ankora Linux: Karanlik ve Aydinlik Tema Sistemi
+   unslop (by @heydamir, CC BY 4.0) + antislop (during) + TDK/dogal dil ilkeleriyle hazirlandi.
+   Iki ana tema: Aydinlik (light) ve Karanlik (dark) + Sistem secimi.
+   Eski bostan/civata tercihleri Aydinlik, bakir/arduvaz tercihleri Karanlik paletine eslenir. */
 
 /* --------------------------------------------------------------------------
-   1. AyazDE Yuz Paletleri (data-theme ile tum site donusur)
+   1. Iki Ana Tema: Aydinlik (varsayilan) ve Karanlik
    -------------------------------------------------------------------------- */
 :root,
-:root[data-theme="bostan"] {
-  color-scheme: light;
-  --bg: #f4f5ec;
-  --panel: #e9edde;
-  --surface: #f8f7ef;
-  --paper: #eef1e2;
-  --ink: #1b2217;
-  --ink-2: #3d4836;
-  --ink-3: #54614b;
-  --line: #c9d2b5;
-  --line-strong: #adb996;
-  --shadow: 0 2px 6px rgba(27, 34, 23, 0.06);
-  --win-shadow: 0 6px 20px rgba(27, 34, 23, 0.08);
-  --hard-shadow: none;
-
-  --accent: #2d5c24;
-  --accent-btn: #3b7230;
-  --accent-ink: #f8f7ef;
-  --accent-soft: #e0e8cf;
-  --accent-cover: #2c5723;
-  --accent-bright: #3b7230;
-
-  --hero-bg: #f4f5ec;
-  --hero-bg-2: #e9edde;
-  --hero-muted: #46533e;
-  --hero-chip-bg: #e0e8cf;
-  --hero-chip-line: #b8c59e;
-  --hero-line: #c9d2b5;
-  --hero-soft: #eef1e2;
-  --hero-soft-line: #b8c59e;
-
-  --ok-bg: #e4ecd6;
-  --ok-ink: #244a1d;
-  --ok-border: #b6c89a;
-  --deny-bg: #f6e7e4;
-  --deny-ink: #84261c;
-  --deny-border: #d9b2ab;
-
-  --footer-bg: #e9edde;
-  --footer-ink: #1b2217;
-  --footer-muted: #46533e;
-  --footer-line: #c9d2b5;
-  --footer-btn-line: #adb996;
-
-  --win-bar-bg: #ecefe2;
-  --win-bar-ink: #2b3526;
-  --win-bw: 1px;
-  --r-win: 10px;
-  --r-ctl: 8px;
-  --r-tag: 6px;
-}
-
-:root[data-theme="bakir"] {
-  color-scheme: dark;
-  --bg: #141519;
-  --panel: #1b1d22;
-  --surface: #1c1e23;
-  --paper: #22242b;
-  --ink: #f3efe9;
-  --ink-2: #cfc7bc;
-  --ink-3: #a89f93;
-  --line: #2d3038;
-  --line-strong: #414652;
-  --shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
-  --win-shadow: 0 8px 24px rgba(0, 0, 0, 0.36);
-  --hard-shadow: none;
-
-  --accent: #e08d62;
-  --accent-btn: #b84f29;
-  --accent-ink: #ffffff;
-  --accent-soft: #2b211c;
-  --accent-cover: #cc5d35;
-  --accent-bright: #e08d62;
-
-  --hero-bg: #141519;
-  --hero-bg-2: #1c1e23;
-  --hero-muted: #b8afa3;
-  --hero-chip-bg: #2b211c;
-  --hero-chip-line: #4d362b;
-  --hero-line: #2d3038;
-  --hero-soft: #1c1e23;
-  --hero-soft-line: #3d424d;
-
-  --ok-bg: #18251e;
-  --ok-ink: #a2e2b5;
-  --ok-border: #2e563d;
-  --deny-bg: #2c1919;
-  --deny-ink: #ffb6ad;
-  --deny-border: #663232;
-
-  --footer-bg: #101114;
-  --footer-ink: #f3efe9;
-  --footer-muted: #b8afa3;
-  --footer-line: #282b33;
-  --footer-btn-line: #3f4450;
-
-  --win-bar-bg: #202229;
-  --win-bar-ink: #cfc7bc;
-  --win-bw: 1px;
-  --r-win: 10px;
-  --r-ctl: 8px;
-  --r-tag: 6px;
-}
-
+:root[data-theme="light"],
+:root[data-theme="bostan"],
 :root[data-theme="civata"] {
   color-scheme: light;
-  --bg: #f6f5ef;
-  --panel: #ecebe3;
-  --surface: #fcfcf9;
-  --paper: #fffef9;
-  --ink: #14120a;
-  --ink-2: #333026;
-  --ink-3: #575243;
-  --line: #cfc9b8;
-  --line-strong: #161309;
-  --shadow: none;
-  --win-shadow: none;
+  --bg: #f7f8fa;
+  --panel: #eff1f5;
+  --surface: #ffffff;
+  --paper: #f2f4f8;
+  --ink: #141820;
+  --ink-2: #3b4352;
+  --ink-3: #576070;
+  --line: #d7dce5;
+  --line-strong: #b4bcc9;
+  --shadow: 0 1px 2px rgba(20, 24, 32, 0.05);
+  --win-shadow: 0 8px 24px rgba(20, 24, 32, 0.08);
   --hard-shadow: none;
 
   --accent: #1d4ed8;
   --accent-btn: #1d4ed8;
   --accent-ink: #ffffff;
-  --accent-soft: #e8efff;
+  --accent-soft: #eaf0ff;
   --accent-cover: #1e40af;
   --accent-bright: #1d4ed8;
 
-  --hero-bg: #f6f5ef;
-  --hero-bg-2: #ecebe3;
-  --hero-muted: #454134;
-  --hero-chip-bg: #e8efff;
-  --hero-chip-line: #9cb8f3;
-  --hero-line: #cfc9b8;
-  --hero-soft: #fffef9;
-  --hero-soft-line: #161309;
+  --hero-bg: #f7f8fa;
+  --hero-bg-2: #eff1f5;
+  --hero-muted: #4a5363;
+  --hero-chip-bg: #eaf0ff;
+  --hero-chip-line: #bfd0fb;
+  --hero-line: #d7dce5;
+  --hero-soft: #f2f4f8;
+  --hero-soft-line: #b4bcc9;
 
-  --ok-bg: #e8efff;
-  --ok-ink: #1e3a8a;
-  --ok-border: #9cb8f3;
-  --deny-bg: #fef2f2;
-  --deny-ink: #991b1b;
-  --deny-border: #fca5a5;
+  --ok-bg: #e7f4ec;
+  --ok-ink: #14532d;
+  --ok-border: #b6d8c3;
+  --deny-bg: #fbeaea;
+  --deny-ink: #881c1c;
+  --deny-border: #e3b7b7;
 
-  --footer-bg: #ecebe3;
-  --footer-ink: #14120a;
-  --footer-muted: #454134;
-  --footer-line: #161309;
-  --footer-btn-line: #161309;
+  --footer-bg: #eff1f5;
+  --footer-ink: #141820;
+  --footer-muted: #4a5363;
+  --footer-line: #d7dce5;
+  --footer-btn-line: #b4bcc9;
 
-  --win-bar-bg: #ecebe3;
-  --win-bar-ink: #14120a;
-  --win-bw: 1.5px;
-  --r-win: 4px;
-  --r-ctl: 4px;
-  --r-tag: 4px;
+  --win-bar-bg: #eef0f4;
+  --win-bar-ink: #2f3745;
+  --win-bw: 1px;
+  --r-win: 10px;
+  --r-ctl: 8px;
+  --r-tag: 6px;
 }
 
+:root[data-theme="dark"],
+:root[data-theme="bakir"],
 :root[data-theme="arduvaz"] {
   color-scheme: dark;
-  --bg: #15171a;
-  --panel: #1b1e23;
-  --surface: #22252b;
-  --paper: #1d2026;
-  --ink: #f1f5f9;
-  --ink-2: #cbd5e1;
-  --ink-3: #9aa7b5;
-  --line: #2e343e;
-  --line-strong: #434c5a;
+  --bg: #111317;
+  --panel: #15181e;
+  --surface: #181c23;
+  --paper: #1e222b;
+  --ink: #eef1f5;
+  --ink-2: #c2cbd6;
+  --ink-3: #93a0b0;
+  --line: #282e38;
+  --line-strong: #3c4554;
   --shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
-  --win-shadow: 0 8px 24px rgba(0, 0, 0, 0.36);
+  --win-shadow: 0 10px 28px rgba(0, 0, 0, 0.42);
   --hard-shadow: none;
 
   --accent: #7ab8ff;
   --accent-btn: #2563eb;
   --accent-ink: #ffffff;
-  --accent-soft: #1b283a;
+  --accent-soft: #1a273c;
   --accent-cover: #1d4ed8;
   --accent-bright: #7ab8ff;
 
-  --hero-bg: #15171a;
-  --hero-bg-2: #1b1e23;
-  --hero-muted: #a6b4c3;
-  --hero-chip-bg: #1b283a;
-  --hero-chip-line: #314b6e;
-  --hero-line: #2e343e;
-  --hero-soft: #22252b;
-  --hero-soft-line: #434c5a;
+  --hero-bg: #111317;
+  --hero-bg-2: #181c23;
+  --hero-muted: #a6b2c2;
+  --hero-chip-bg: #1a273c;
+  --hero-chip-line: #2d466b;
+  --hero-line: #282e38;
+  --hero-soft: #181c23;
+  --hero-soft-line: #3c4554;
 
-  --ok-bg: #13251f;
-  --ok-ink: #9ae6c1;
-  --ok-border: #255447;
-  --deny-bg: #2c1619;
-  --deny-ink: #ffb4b4;
-  --deny-border: #6b2d33;
+  --ok-bg: #13251d;
+  --ok-ink: #9be3b9;
+  --ok-border: #25523d;
+  --deny-bg: #2c1718;
+  --deny-ink: #ffb5b5;
+  --deny-border: #6b2d30;
 
-  --footer-bg: #111316;
-  --footer-ink: #f1f5f9;
-  --footer-muted: #a6b4c3;
-  --footer-line: #2a3039;
-  --footer-btn-line: #434c5a;
+  --footer-bg: #0d0f12;
+  --footer-ink: #eef1f5;
+  --footer-muted: #a6b2c2;
+  --footer-line: #252b35;
+  --footer-btn-line: #3c4554;
 
-  --win-bar-bg: #1c1f25;
-  --win-bar-ink: #cbd5e1;
+  --win-bar-bg: #1c2028;
+  --win-bar-ink: #c2cbd6;
   --win-bw: 1px;
-  --r-win: 8px;
-  --r-ctl: 6px;
+  --r-win: 10px;
+  --r-ctl: 8px;
   --r-tag: 6px;
 }
 
@@ -230,8 +131,27 @@
   --ank-accent-soft: var(--accent-soft);
 }
 
+/* Temel etkilesim imleci (R-39) */
+a[href],
+button,
+summary,
+select,
+label[for] {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
 /* --------------------------------------------------------------------------
-   2. Ust Bar (AyazDE Panel Hissi - aktif yuz ile uyumlu mat yuzey)
+   2. Ust Bar ve Karanlik/Aydinlik Secici
    -------------------------------------------------------------------------- */
 .site-head {
   background: var(--surface);
@@ -252,6 +172,7 @@
   border-radius: var(--r-ctl);
   padding-inline: 12px;
   font-weight: 500;
+  transition: color 150ms ease, background-color 150ms ease;
 }
 
 .site-head .nav a:hover {
@@ -274,6 +195,7 @@
   border-radius: var(--r-ctl);
   min-height: 44px;
   padding-inline: 18px;
+  transition: background-color 150ms ease, border-color 150ms ease;
 }
 
 .site-head .head-cta:hover {
@@ -291,6 +213,7 @@
   border: 1px solid var(--line);
   border-radius: var(--r-ctl);
   color: var(--ink);
+  transition: border-color 150ms ease, background-color 150ms ease;
 }
 
 .site-head .langmenu summary:hover,
@@ -306,6 +229,35 @@
   border-radius: var(--r-win);
   color: var(--ink);
   box-shadow: var(--win-shadow);
+}
+
+.site-head .tpanel .trow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.site-head .tpanel .tset {
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: var(--r-ctl);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink-2);
+  font-weight: 500;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.site-head .tpanel .tset:hover {
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.site-head .tpanel .tset[aria-pressed="true"] {
+  background: var(--accent-btn);
+  border-color: var(--accent-btn);
+  color: var(--accent-ink);
+  font-weight: 600;
 }
 
 .site-head .langmenu .menu a {
@@ -337,14 +289,14 @@
 }
 
 /* --------------------------------------------------------------------------
-   3. Ortak AyazDE Pencere Basligi (Signature Motif)
+   3. AyazDE Pencere Basligi (imza motif)
    -------------------------------------------------------------------------- */
 .win-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 8px 14px;
+  padding: 8px 16px;
   background: var(--win-bar-bg);
   border-bottom: var(--win-bw) solid var(--line);
   font-family: var(--fm);
@@ -384,7 +336,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   4. Hero: AyazDE Masaustu Kanvasi (Sakin, mat, yuz temali)
+   4. Hero: Sakin, net, aktif temaya duyarli
    -------------------------------------------------------------------------- */
 .hero-ankora {
   background: var(--bg);
@@ -452,6 +404,7 @@
   border: 1px solid var(--accent-btn);
   color: var(--accent-ink);
   font-weight: 600;
+  transition: background-color 150ms ease, border-color 150ms ease;
 }
 
 .hero-ankora .btn-1:hover {
@@ -467,6 +420,7 @@
   border: var(--win-bw) solid var(--line-strong);
   color: var(--ink);
   font-weight: 500;
+  transition: border-color 150ms ease, color 150ms ease;
 }
 
 .hero-ankora .btn-2:hover {
@@ -525,7 +479,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   5. Telemetri Seridi (AyazDE ust durum cubugu ritmi)
+   5. Ozet Seridi
    -------------------------------------------------------------------------- */
 .stats-strip {
   background: var(--surface);
@@ -574,7 +528,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   6. Section Ust Baslik (eyebrow sade metin, uppercase takibi yok)
+   6. Bolum Basliklari
    -------------------------------------------------------------------------- */
 .eyebrow {
   font-family: var(--fm);
@@ -589,10 +543,17 @@
 .section-head h2 {
   font-weight: 600;
   letter-spacing: -0.022em;
+  color: var(--ink);
+}
+
+.section.panel {
+  background: var(--panel);
+  border-top: var(--win-bw) solid var(--line);
+  border-bottom: var(--win-bw) solid var(--line);
 }
 
 /* --------------------------------------------------------------------------
-   7. Etkilesimli 4 Yuz Galerisi
+   7. Masaustu Gorunum Galerisi
    -------------------------------------------------------------------------- */
 .faces-section {
   background: var(--panel);
@@ -624,7 +585,6 @@
   font-family: var(--fb);
   font-size: 14px;
   font-weight: 500;
-  cursor: pointer;
   transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
 }
 
@@ -684,7 +644,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   8. Kart Gruplari (Pillars, Decision, Support, News)
+   8. Kart Gruplari ve Etiketler
    -------------------------------------------------------------------------- */
 .pillars-grid,
 .decision-grid,
@@ -780,7 +740,6 @@
   white-space: nowrap;
 }
 
-/* Surum ve Destek Merkezi */
 .support-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -905,7 +864,7 @@
   font-family: var(--fb);
   font-size: 13.5px;
   font-weight: 500;
-  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
 }
 
 .news-tab:hover,
@@ -950,7 +909,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   9. Ekran Goruntuleri, Tablolar, Zaman Cizelgesi ve Footer
+   9. Gorseller, Tablolar, Zaman Cizelgesi ve Footer
    -------------------------------------------------------------------------- */
 figure.shot {
   margin: 0;
@@ -1016,7 +975,6 @@ figure.shot img {
   border-bottom: var(--win-bw) solid var(--line);
 }
 
-/* Footer: aktif yuzle butunlesen mat alt bilgi */
 .foot {
   background: var(--footer-bg);
   color: var(--footer-ink);
@@ -1052,6 +1010,7 @@ figure.shot img {
   border-color: var(--footer-btn-line);
   color: var(--footer-ink);
   background: var(--surface);
+  transition: border-color 150ms ease, color 150ms ease;
 }
 
 .soc a:hover {
@@ -1064,11 +1023,22 @@ figure.shot img {
 }
 
 /* --------------------------------------------------------------------------
-   10. Erişilebilirlik, Odak ve Mobil Kirilmalar
+   10. Erisilebilirlik, Hareket Azaltma ve Mobil
    -------------------------------------------------------------------------- */
 :is(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @media (max-width: 960px) {
