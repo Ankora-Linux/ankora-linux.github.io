@@ -134,28 +134,21 @@
 }
 
 .hero-meta {
-  display: inline-flex;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  padding: 5px 12px;
-  border-radius: 999px;
-  background: var(--hero-chip-bg);
-  border: 1px solid var(--hero-chip-line);
+  gap: 6px 14px;
   font-family: var(--fm);
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 500;
-  color: var(--accent-bright);
-  margin-bottom: 18px;
+  color: var(--hero-muted);
+  margin-bottom: 16px;
   justify-content: flex-start;
 }
 
-.hero-meta::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 999px;
-  background: var(--accent-bright);
-  flex-shrink: 0;
+.hero-meta strong {
+  color: #ffffff;
+  font-weight: 600;
 }
 
 .hero-ankora h1 {
@@ -231,7 +224,7 @@
   border-top: 2px solid var(--ank-accent-bright);
   background: var(--ank-black-2);
   overflow: hidden;
-  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
 }
 
 .hero-frame img {
@@ -326,9 +319,9 @@
 }
 
 .face-tab {
-  min-height: 40px;
+  min-height: 44px;
   padding: 0 16px;
-  border-radius: 999px;
+  border-radius: var(--r-s, 8px);
   border: 1px solid var(--ank-line-strong);
   background: var(--ank-bg);
   color: var(--ank-ink-2);
@@ -408,12 +401,11 @@
   flex-direction: column;
   justify-content: space-between;
   gap: 16px;
-  transition: border-color 150ms ease, transform 150ms ease;
+  transition: border-color 150ms ease;
 }
 
 .pillar-card:hover {
   border-color: var(--ank-accent);
-  transform: translateY(-2px);
 }
 
 .pillar-num {
@@ -622,7 +614,7 @@
 }
 
 .news-tab {
-  min-height: 36px;
+  min-height: 44px;
   padding: 0 14px;
   border-radius: 8px;
   border: 1px solid var(--ank-line);
@@ -783,7 +775,7 @@
 }
 
 .chip {
-  min-height: 36px;
+  min-height: 44px;
   padding: 0 14px;
   border-radius: 8px;
   border: 1px solid var(--ank-line-strong);
@@ -823,4 +815,10 @@
   .faces-head { align-items: flex-start; }
   .decision-grid, .support-grid, .checklist.two-col { grid-template-columns: minmax(0, 1fr); }
   .asset-row { flex-direction: column; }
+}
+
+/* Erisilebilir odak gostergesi (R-32, tum yuz temalari) */
+:is(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--ank-accent);
+  outline-offset: 2px;
 }
