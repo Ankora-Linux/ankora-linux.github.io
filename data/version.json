@@ -11,5 +11,8 @@
   "deb_bytes": 11915686,
   "deb_sha256": "c3b6947ebb55090d83133ed9b45336ef3e56d9303448e71a758b659c4eca915e",
   "checksums_name": "SHA256SUMS",
+  "latest_release_tag": "v5.1.4",
+  "latest_release_status": "hold_grub_regression",
+  "latest_release_note": "5.1.4 imajinda ilk GRUB acilis hatasi ve gorev cubugu yenileme gecikmesi bildirildi; duzeltme surumu hazirlanana kadar kararli indirme 5.1.3 olarak korunur.",
   "site_content_version_source": "data/version.json"
 }
