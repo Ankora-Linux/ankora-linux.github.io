@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "ankora-5-1-5-surumu",
+      "title": "Ankora Linux 5.1.5 yayımlandı",
+      "date": "2026-12-21",
+      "category": "Surum",
+      "author": "Ankora Linux Ekibi",
+      "summary": "5.1.5 kararlı sürümü GitHub Releases üzerinde yayınlandı; ilk GRUB açılış hatası, Arduvaz görev çubuğu ve dock yenilemesi, wm_class ikon eşleşmesi ve mağaza APT güvenlik engeli düzeltildi.",
+      "body": "Doğrulanmış Ankora Linux 5.1.5 sürüm dosyaları (ISO, ayaz-de-latest-amd64.deb ve SHA256SUMS) GitHub Releases üzerinden indirilebilir. Bu sürüm; 5.1.4'te bildirilen ilk GRUB açılış hatasını, mağaza açılışı sonrası görev çubuğu/dock yenileme sorununu, Arduvaz taskbar ve wm_class ikon eşleşmesini ve yazılım mağazası APT güvenlik engeli hatasını düzeltir."
+    },
+    {
       "id": "ankora-5-0-8-surumu",
       "title": "Ankora Linux 5.0.8 yayımlandı",
       "date": "2026-12-17",

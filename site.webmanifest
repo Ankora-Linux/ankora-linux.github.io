@@ -1,7 +1,7 @@
 {
-  "name": "Ankora Linux 5.0.8",
+  "name": "Ankora Linux 5.1.5",
   "short_name": "Ankora",
-  "description": "Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0 masaüstü ile Türkçe Linux dağıtımı. Güncel kararlı sürüm 5.0.8.",
+  "description": "Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0 masaüstü ile Türkçe Linux dağıtımı. Güncel kararlı sürüm 5.1.5.",
   "lang": "tr",
   "dir": "ltr",
   "start_url": "./",

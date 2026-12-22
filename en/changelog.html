@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Release and Support Center: Ankora Linux 5.0.8 and 5.1 preparation</title>
-<meta name="description" content="Verified Ankora Linux 5.0.8 release files, measured performance and known issues, support channels, and the release gate for 5.1 that is not released yet.">
+<title>Release and Support Center: Ankora Linux 5.1.5</title>
+<meta name="description" content="Verified Ankora Linux 5.1.5 release files, SHA-256 checksums, highlights, measured performance, and support channels.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
@@ -21,8 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=508">
-<link rel="stylesheet" href="../assets/site-v5.css?v=508">
+<link rel="stylesheet" href="../assets/site.css?v=515">
+<link rel="stylesheet" href="../assets/site-v5.css?v=515">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -31,15 +31,15 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Release and Support Center: Ankora Linux 5.0.8 and 5.1 preparation">
-<meta property="og:description" content="Verified Ankora Linux 5.0.8 release files, measured performance and known issues, support channels, and the release gate for 5.1 that is not released yet.">
+<meta property="og:title" content="Release and Support Center: Ankora Linux 5.1.5">
+<meta property="og:description" content="Verified Ankora Linux 5.1.5 release files, SHA-256 checksums, highlights, measured performance, and support channels.">
 <meta property="og:url" content="https://ankora-linux.github.io/en/changelog.html">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Release and Support Center: Ankora Linux 5.0.8 and 5.1 preparation">
-<meta name="twitter:description" content="Verified Ankora Linux 5.0.8 release files, measured performance and known issues, support channels, and the release gate for 5.1 that is not released yet.">
+<meta name="twitter:title" content="Release and Support Center: Ankora Linux 5.1.5">
+<meta name="twitter:description" content="Verified Ankora Linux 5.1.5 release files, SHA-256 checksums, highlights, measured performance, and support channels.">
 <meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -131,9 +131,9 @@
     <div class="page-top">
       <p class="eyebrow">Release and Support Center</p>
       <h1>Release and Support Center</h1>
-      <p class="lede">5.0.8 is the verified stable release. 5.1 is in preparation and is not shown as stable until the release gate closes.</p>
+      <p class="lede">5.1.5 is the verified current stable release. It fixes the first-boot GRUB issue, Arduvaz taskbar/dock refresh, and the Software Store APT security gate.</p>
       <div class="btn-row" style="margin-top:24px">
-        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8" rel="noopener">GitHub Releases</a>
+        <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.5" rel="noopener">GitHub Releases</a>
         <a class="btn btn-2" href="install.html">Download</a>
       </div>
     </div>
@@ -146,21 +146,21 @@
       </div>
       <div class="support-grid">
         <article class="support-card">
-          <span class="decision-tag">Ankora Linux 5.0.8 (GPL-3.0)</span>
-          <h3>Stable release: 5.0.8</h3>
-          <p>Published on GitHub Releases at 2026-12-17 19:19:38 UTC. The ISO, .deb and SHA256SUMS were verified under the same release tag.</p>
-          <p><a class="pillar-link" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8" rel="noopener">GitHub Releases &rarr;</a></p>
+          <span class="decision-tag">Ankora Linux 5.1.5 (GPL-3.0)</span>
+          <h3>Stable release: 5.1.5</h3>
+          <p>Published on GitHub Releases at 2026-12-21 18:05:46 UTC. The ISO, .deb and SHA256SUMS were verified under the same release tag.</p>
+          <p><a class="pillar-link" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.5" rel="noopener">GitHub Releases &rarr;</a></p>
         </article>
         <article class="support-card support-card-next">
-          <span class="decision-tag">5.1 · in preparation</span>
-          <h3>Next release: 5.1 · in preparation</h3>
-          <p>5.1 is not released yet. The v5.1.0 tag exists and the release build is running; ISO, .deb and SHA256SUMS are not published yet. No 5.1 download link is offered before the release gate completes.</p>
-          <h4>5.1 release gate</h4>
+          <span class="decision-tag">5.1.5 · release highlights</span>
+          <h3>What is fixed in v5.1.5</h3>
+          <p>Resolves the regressions reported in 5.1.4; ISO, .deb, and SHA256SUMS are published and verified.</p>
+          <h4>Key fixes</h4>
           <ul class="gate-list">
-            <li>The v5.1.0 tag exists; the release build must finish.</li>
-            <li>ISO, .deb and SHA256SUMS must be uploaded and verified.</li>
-            <li>Release notes must be published.</li>
-            <li>Idle memory and known issues must be updated with measurement evidence.</li>
+            <li>Fixed the first-boot GRUB error.</li>
+            <li>Fixed Arduvaz taskbar and post-store-launch taskbar/dock refresh.</li>
+            <li>Improved wm_class window icon matching.</li>
+            <li>Fixed the Software Store APT security gate block.</li>
           </ul>
         </article>
       </div>
@@ -181,11 +181,10 @@
             <tr><th scope="col">Item</th><th scope="col">Status</th><th scope="col">Source or scope</th></tr>
           </thead>
           <tbody>
-            <tr><td>5.1 idle memory</td><td><span class="status-pill">~950 MB</span></td><td>Local testing reported ~950 MB idle RAM and very fast responsiveness.</td></tr>
-            <tr><td>5.0.8 idle memory</td><td><span class="status-pill">~950 MB (local test)</span></td><td>Initial local user testing reported ~950 MB idle RAM and fast performance.</td></tr>
-            <tr><td>5.1 release files</td><td><span class="status-pill">Not ready</span></td><td>The v5.1.0 tag exists; ISO, .deb and SHA256SUMS are not published yet.</td></tr>
-            <tr><td>ankora-linux-5.0.8-ayaz-amd64.iso</td><td><span class="status-pill">1215168512 bytes</span></td><td>Published and verified on GitHub Releases.</td></tr>
-            <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11860180 bytes</span></td><td>Published and verified on GitHub Releases.</td></tr>
+            <tr><td>5.1.5 idle memory</td><td><span class="status-pill">~950 MB (local test)</span></td><td>Local testing reported ~950 MB idle RAM and responsive performance.</td></tr>
+            <tr><td>5.1.5 release files</td><td><span class="status-pill">Verified</span></td><td>ISO, .deb and SHA256SUMS are published and verified under v5.1.5.</td></tr>
+            <tr><td>ankora-linux-5.1.5-ayaz-amd64.iso</td><td><span class="status-pill">1202061312 bytes</span></td><td>Published and verified on GitHub Releases.</td></tr>
+            <tr><td>ayaz-de-latest-amd64.deb</td><td><span class="status-pill">11918452 bytes</span></td><td>Published and verified on GitHub Releases.</td></tr>
           </tbody>
         </table>
       </div>
@@ -193,11 +192,10 @@
         <div>
           <h3>Known open points</h3>
           <ul class="issue-list">
-          <li>5.1 is not released yet. The v5.1.0 tag exists and the release build is running; ISO, .deb and SHA256SUMS have not been published or verified.</li>
           <li>Local testing reported ~950 MB idle RAM and very fast performance; detailed boot time and gaming benchmarks are not published yet.</li>
           <li>In-place .deb upgrades from 4.6.x (Daedalus) to 5.x are not supported; use a clean ISO install.</li>
-          <li>Official .deb packages cover 4.7.x and 5.0.x; the updater rolls back to the prior binary on failure.</li>
-          <li>HARDWARE.md tables are support targets; no new physical-device verification is published for 5.1.</li>
+          <li>Official .deb packages cover 4.7.x, 5.0.x, and 5.1.x; the updater rolls back to the prior binary on failure.</li>
+          <li>HARDWARE.md tables are support targets; no new physical-device verification is published for 5.1.5.</li>
           </ul>
         </div>
         <div class="note">
@@ -211,14 +209,14 @@
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2>Verified 5.0.8 files</h2>
+        <h2>Verified 5.1.5 files</h2>
       </div>
       <div class="asset-list">
-          <div class="asset-row"><strong>ISO</strong><span>ankora-linux-5.0.8-ayaz-amd64.iso · 1215168512 bytes</span></div>
-          <div class="asset-row"><strong>Desktop package</strong><span>ayaz-de-latest-amd64.deb · 11860180 bytes</span></div>
+          <div class="asset-row"><strong>ISO</strong><span>ankora-linux-5.1.5-ayaz-amd64.iso · 1202061312 bytes</span></div>
+          <div class="asset-row"><strong>Desktop package</strong><span>ayaz-de-latest-amd64.deb · 11918452 bytes</span></div>
           <div class="asset-row"><strong>Checksums</strong><span>SHA256SUMS · ISO and .deb SHA-256 values</span></div>
       </div>
-      <p class="hash-note">ISO SHA-256: dc6838efe3e0de1630beca854f49939fffef72f69b96ddb7697ac274792eecaa · .deb SHA-256: d2580974de3db572aed5ed4d580e8050e891b9bd94edb78ad586f5c2ffaf0b48</p>
+      <p class="hash-note">ISO SHA-256: 535a396f2008aaea1ab2bd7a24e8012ffad78ac5a15425ea7465b9530e830ffd · .deb SHA-256: 7f868e05849d23e29bfb2d8143c30013fa12dffa3318c51cf15c31e4b652382c</p>
     </div>
   </section>
 
@@ -239,9 +237,11 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Release history (archive)</h2>
-        <p class="lede">Rows below are the historical record of previous releases. The current stable release is 5.0.8; the next target is 5.1 in preparation.</p>
+        <p class="lede">Rows below are the historical record of previous releases. The current stable release is 5.1.5.</p>
       </div>
       <ul class="rows">
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.5" rel="noopener"><span><b>5.1.5: AyazDE 5.1</b><small>first-boot GRUB fix, Arduvaz taskbar and post-store dock refresh, wm_class icon matching, and Software Store APT security gate fix.</small></span><span class="go">get</span></a></li>
+        <li><a href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.3" rel="noopener"><span><b>5.1.3: AyazDE 5.1</b><small>X11 error-handler guard, Calamares launcher wrapper, IPC/NSS/sudoers/Polkit security hardening, and UI focus-ring fixes.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>5.0.8: AyazDE 5.0</b><small>login box and X11 window focus fixes, Light Mode for 4 GB and lower devices, developer tools, and store updates.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.7.0: Bora</b><small>Devuan 6.0 Excalibur and Tauri 2.0 (WebKitGTK 4.1) migration, unified /usr/bin/ayaz-de binary, rollback-safe hardened updater, 4 photographic wallpapers, pinned GPG checks, and QEMU CI smoke tests.</small></span><span class="go">get</span></a></li>
         <li><a href="https://github.com/Ankora-Linux/Ankora/releases" rel="noopener"><span><b>4.6.0: Karayel</b><small>ZRAM compression tuning, 561-package store growth, polkit privilege fixes, synced desktop clock, and light-theme contrast fixes.</small></span><span class="go">get</span></a></li>
@@ -265,7 +265,7 @@
           <img src="../assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
           <span>Ankora Linux</span>
         </a>
-        <p>Ankora Linux 5.0.8: AyazDE 5.0 on Devuan 6 Excalibur and Linux 6.12 LTS. 5.1 is in preparation; the stable release is signed by verified GitHub assets.</p>
+        <p>Ankora Linux 5.1.5: AyazDE 5.1 on Devuan 6 Excalibur and Linux 6.12 LTS. Verified ISO, .deb, and SHA256SUMS are published on GitHub Releases.</p>
         <div class="soc"><a href="https://www.instagram.com/ankoralinux/" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-instagram"></use></svg></a>
           <a href="https://x.com/ankoralinux" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-x"></use></svg></a>
           <a href="https://www.youtube.com/@AnkoraLinux" rel="noopener" aria-label="YouTube" title="YouTube"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-youtube"></use></svg></a>
@@ -298,13 +298,13 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.0.8 (GPL-3.0)</span>
+      <span>Ankora Linux 5.1.5 (GPL-3.0)</span>
       <span><a href="../sitemap.xml">Sitemap</a></span>
     </div>
   </div>
 </footer>
 
-<script src="../assets/site.js?v=508" defer></script>
-<script src="../assets/site-v5.js?v=508" defer></script>
+<script src="../assets/site.js?v=515" defer></script>
+<script src="../assets/site-v5.js?v=515" defer></script>
 </body>
 </html>
