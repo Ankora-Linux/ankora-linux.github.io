@@ -1,10 +1,9 @@
-# Ankora Linux 5.0.8
+# Ankora Linux 5.1.5
 
-> Ankora Linux 5.0.8; Devuan 6 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde çalışan,
+> Ankora Linux 5.1.5; Devuan 6 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde çalışan,
 > ücretsiz ve Türkçe bir masaüstü dağıtımıdır. Tauri 2.0 / Rust tabanlı AyazDE 5.0 masaüstü
 > ortamıyla gelir ve GPL-3.0 lisanslıdır.
-> Güncel kararlı sürüm: 5.0.8 (https://github.com/Ankora-Linux/Ankora/releases/tag/v5.0.8)
-> Sonraki sürüm: 5.1 hazırlık aşamasında, henüz yayınlanmadı.
+> Güncel kararlı sürüm: 5.1.5 (https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.5)
 > Depo: https://github.com/Ankora-Linux/Ankora
 > Forum: https://ankalab.flarum.cloud
 > Güvenlik: linuxankora@gmail.com
@@ -20,12 +19,12 @@ CUPS/SANE dahil), 24 sistem teması, ZRAM (zstd/lz4) bellek sıkıştırma, yere
 
 ## Sayfalar (Türkçe)
 
-- [Ankora Linux 5.0.8: systemd’siz Türkçe Linux dağıtımı](https://ankora-linux.github.io/)
-- [('Özellikler: Ankora Linux 5.0.8', 'AyazDE 5.0 özellikleri: Bostan, Bakır, Cıvata, Arduvaz yüzleri, her yüze uyumlu Ankora AI balonu, 561 paketli mağaza ve FAZ 1/2/3 okul desteği.')](https://ankora-linux.github.io/ozellikler.html)
-- [İndir, kur ve ilk 10 dakika: Ankora Linux 5.0.8](https://ankora-linux.github.io/kurulum.html)
-- [Güvenlik: Ankora Linux 5.0.8](https://ankora-linux.github.io/guvenlik.html)
-- [Sürüm ve Destek Merkezi: Ankora Linux 5.0.8 ve 5.1 hazırlık](https://ankora-linux.github.io/surum-gecmisi.html)
-- [Sık sorulan sorular: Ankora Linux 5.0.8](https://ankora-linux.github.io/sss.html)
+- [Ankora Linux 5.1.5: systemd’siz Türkçe Linux dağıtımı](https://ankora-linux.github.io/)
+- [Özellikler: Ankora Linux 5.1.5](https://ankora-linux.github.io/ozellikler.html)
+- [İndir, kur ve ilk 10 dakika: Ankora Linux 5.1.5](https://ankora-linux.github.io/kurulum.html)
+- [Güvenlik: Ankora Linux 5.1.5](https://ankora-linux.github.io/guvenlik.html)
+- [Sürüm ve Destek Merkezi: Ankora Linux 5.1.5](https://ankora-linux.github.io/surum-gecmisi.html)
+- [Sık sorulan sorular: Ankora Linux 5.1.5](https://ankora-linux.github.io/sss.html)
 - [İletişim: Ankora Linux](https://ankora-linux.github.io/iletisim.html)
 - [Bilgi Bankası](https://ankora-linux.github.io/bilgi-bankasi.html)
 - [Haberler](https://ankora-linux.github.io/haberler.html)
@@ -33,10 +32,10 @@ CUPS/SANE dahil), 24 sistem teması, ZRAM (zstd/lz4) bellek sıkıştırma, yere
 
 ## Pages (English)
 
-- [Ankora Linux 5.0.8: calm, systemd-free Turkish desktop](https://ankora-linux.github.io/en/)
-- [Features: Ankora Linux 5.0.8](https://ankora-linux.github.io/en/features.html)
-- [Download, install and first 10 minutes: Ankora Linux 5.0.8](https://ankora-linux.github.io/en/install.html)
-- [Security: Ankora Linux 5.0.8](https://ankora-linux.github.io/en/security.html)
-- [Release and Support Center: Ankora Linux 5.0.8 and 5.1 preparation](https://ankora-linux.github.io/en/changelog.html)
-- [Frequently asked questions: Ankora Linux 5.0.8](https://ankora-linux.github.io/en/faq.html)
+- [Ankora Linux 5.1.5: calm, systemd-free Turkish desktop](https://ankora-linux.github.io/en/)
+- [Features: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/features.html)
+- [Download, install and first 10 minutes: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/install.html)
+- [Security: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/security.html)
+- [Release and Support Center: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/changelog.html)
+- [Frequently asked questions: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/faq.html)
 - [Contact: Ankora Linux](https://ankora-linux.github.io/en/contact.html)
