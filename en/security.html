@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Security: Ankora Linux 5.1.5</title>
-<meta name="description" content="Rust security boundaries: 33 exact terminal commands, 59 forbidden binaries, 18 AI actions with one-time tokens, pkexec, and WebKit bwrap sandbox.">
+<title>Security &amp; Live Verification: Ankora Linux 5.1.5</title>
+<meta name="description" content="Ankora Linux 5.1.5 live QEMU and security checks: SEC-01, SEC-02, SEC-04, SEC-06 (0 High/Critical across 473 Rust + 12 npm packages), 0 exposed ports, ankora-doctor 7/7.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
@@ -130,7 +130,7 @@
   <div class="wrap">
     <div class="page-top">
       <h1>Ankora Linux 5.1.5 Security Architecture</h1>
-      <p class="lede">193 Rust Tauri IPC commands isolate UI actions from the host. AI commands pass strict allowlists and consume 60-second tokens.</p>
+      <p class="lede">209 Rust Tauri IPC commands isolate UI actions from the host. Live QEMU checks verified 0 exposed network ports, SEC-01/02/04/06 pass results, and ankora-doctor 7/7.</p>
     </div>
   </div>
 
@@ -140,9 +140,9 @@
         <h2>Enforced in compiled Rust</h2>
       </div>
       <div class="grid">
-        <div class="card"><h3>Allowlisted Terminal Execution</h3><p>Built-in terminal checks 33 exact commands and 26 utilities while blocking 59 sensitive binaries from direct execution.</p></div>
-        <div class="card"><h3>60-Second One-Time AI Token</h3><p>The AI agent may propose only 18 predefined actions, requiring manual confirmation and a fresh SHA-256 token.</p></div>
-        <div class="card"><h3>Least Privilege &amp; Pinned GPG</h3><p>Package installs, updates, and USB writes require pkexec; vendor GPG keys are verified against pinned fingerprints.</p></div>
+        <div class="card"><h3>SEC-01 &amp; SEC-02 (Passed)</h3><p>Passwordless package install blocked for standard user (<code>exit 1</code>). Out-of-allowlist <code>set-keyboard "../../etc/passwd"</code> blocked by both <code>sudo</code> (<code>exit 1</code>) and helper script (<code>exit 2</code>).</p></div>
+        <div class="card"><h3>SEC-04 &amp; SEC-06 (Passed)</h3><p>ISO and <code>.deb</code> SHA-256 checksums matched. OSV.dev scan found <strong>0 High/Critical</strong> vulnerabilities across 473 Rust crates and 12 npm packages.</p></div>
+        <div class="card"><h3>0 Open Ports &amp; Doctor 7/7</h3><p>Live QEMU <code>ss -tulpn</code> showed 0 externally listening ports (no <code>sshd</code>). <code>ankora-doctor</code> passed 7/7 checks.</p></div>
       </div>
     </div>
   </section>
@@ -157,7 +157,8 @@
         <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>FORBIDDEN_LAUNCH_BINARIES blocks direct launch of 59 network and administrative binaries.</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>ALLOWED_AGENT_ACTIONS restricts the AI agent to 18 actions guarded by 60-second single-use tokens.</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Document viewer validates 20 safe extensions and denies access to 19 sensitive path patterns such as .vault_secret.</span></li>
-        <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>193 Tauri IPC commands and 31 automated Rust unit tests protect the host bridge alongside bwrap WebKit sandboxing.</span></li>
+        <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>209 Tauri IPC commands and 43 automated Rust unit tests protect the host bridge alongside WebKit sandboxing.</span></li>
+        <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Live QEMU (2048 MB RAM / 2 vCPU) verified 0 exposed ports, <code>ankora-doctor</code> 7/7, and SEC-01/02/04/06 pass status.</span></li>
       </ul>
       <p style="margin-top:28px">Found a security issue? Email <a href="mailto:linuxankora@gmail.com">linuxankora@gmail.com</a> privately rather than filing a public issue (48-hour response target).</p>
     </div>
