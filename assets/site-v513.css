@@ -180,6 +180,10 @@
     min-height: 44px;
     min-width: 44px;
   }
+  .site-head .tbtn {
+    padding: 0;
+    justify-content: center;
+  }
 }
 
 /* --------------------------------------------------------------------------
