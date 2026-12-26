@@ -353,16 +353,16 @@ for label, V in COMBOS:
 corpus = "\n".join((ROOT / p).read_text("utf-8") for p in ALL_PAGES)
 corpus += (ROOT / "llms.txt").read_text("utf-8")
 
-for stale in ("450 MB", "Tauri 1.5", "Devuan 5.0", "Linux 6.1 LTS", "31 fixed commands", "31 sabit komut"):
+for stale in ("450 MB", "Tauri 1.5", "Devuan 5.0", "Linux 6.1 LTS", "~950 MB", "~750 MB"):
     if stale in corpus and stale not in ("450 MB", "Tauri 1.5", "Devuan 5.0"):
         fail("check-site.py", f"eski surum iddiasi kalmis: {stale}")
 
 for Lg in LANGS:
     hpages = (ROOT / page_path(Lg, "home")).read_text("utf-8")
-    if 'class="cmp"' not in hpages:
+    if 'class="os-compare"' not in hpages and 'class="cmp"' not in hpages:
         fail(page_path(Lg, "home"), f"ana sayfada karsilastirma tablosu yok: {Lg}")
-    if "750" not in hpages:
-        fail(page_path(Lg, "home"), f"ana sayfada 750 MB degeri yok: {Lg}")
+    if "491,5" not in hpages and "491.5" not in hpages:
+        fail(page_path(Lg, "home"), f"ana sayfada 491,5 MB degeri yok: {Lg}")
 
 # --------------------------------------------------------------------- rapor
 

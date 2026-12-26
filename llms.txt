@@ -12,9 +12,9 @@
 
 ## Temel Bileşenler
 
-20 yerleşik pencere, 561 paketli yazılım mağazası (FAZ 1/2/3 eta-touchdrv, MEB sertifikası,
+20 yerleşik pencere, 565 doğrulanmış paketli yazılım mağazası (FAZ 1/2/3 eta-touchdrv, MEB sertifikası,
 CUPS/SANE dahil), 24 sistem teması, ZRAM (zstd/lz4) bellek sıkıştırma, yerel testte boşta
-~950 MB RAM ve aşırı hızlı performans, yerel Ollama ve bulut uçlu beyaz liste denetimli Ankora AI (33 sabit komut,
+491,5 MB boşta RAM (QEMU 2 GB / 2 vCPU canlı ölçümü), yerel Ollama ve bulut uçlu beyaz liste denetimli Ankora AI (31 sabit komut,
 26 yardımcı araç, 18 ajan eylemi, 193 Tauri IPC komutu, 31 Rust birim testi).
 
 ## Sayfalar (Türkçe)
