@@ -1,9 +1,12 @@
-/* Ankora Linux 5.1.5: Sekmeli ekran goruntusu galerisi, hizli tema gecisi ve SHA256 kopyalama. */
+/* Ankora Linux 5.2.0 Spark: Sekmeli ekran goruntusu galerisi, hizli tema gecisi ve SHA256 kopyalama. */
 (function () {
   var lang = (document.documentElement.getAttribute('lang') || 'tr').slice(0, 2).toLowerCase();
   var COPY = {
     tr: { ok: 'Kopyalandı.', fail: 'Otomatik kopyalanamadı; kutudan seçip kopyalayın.' },
-    en: { ok: 'Copied.', fail: 'Could not copy automatically; select from the box.' }
+    en: { ok: 'Copied.', fail: 'Could not copy automatically; select from the box.' },
+    de: { ok: 'Kopiert.', fail: 'Automatisches Kopieren fehlgeschlagen; bitte aus dem Feld kopieren.' },
+    es: { ok: 'Copiado.', fail: 'No se pudo copiar automáticamente; seleccione desde el recuadro.' },
+    ru: { ok: 'Скопировано.', fail: 'Не удалось скопировать автоматически; выделите текст в поле.' }
   };
   var msg = COPY[lang] || COPY.tr;
 
@@ -28,6 +31,10 @@
     if (!chosen || !img) return;
     img.src = chosen.getAttribute('data-src');
     img.alt = chosen.getAttribute('data-alt') || '';
+    var w = chosen.getAttribute('data-w');
+    var h = chosen.getAttribute('data-h');
+    if (w) img.setAttribute('width', w);
+    if (h) img.setAttribute('height', h);
     if (titleEl) titleEl.textContent = chosen.getAttribute('data-title') || '';
     if (descEl) descEl.textContent = ' · ' + (chosen.getAttribute('data-desc') || '');
     if (badgeEl) badgeEl.textContent = chosen.getAttribute('data-badge') || '';

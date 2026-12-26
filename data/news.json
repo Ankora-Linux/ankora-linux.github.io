@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "ankora-5-2-0-spark-surumu",
+      "title": "Ankora Linux 5.2.0 Spark yayımlandı",
+      "date": "2026-12-26",
+      "category": "Surum",
+      "author": "Ankora Linux Ekibi",
+      "summary": "5.2.0 Spark (4af63529) sürümü GitHub Releases üzerinde yayında. 2 GB QEMU testinde net boşta RAM 341 MB seviyesine indi (-%30,6); Komut Merkezi, Snap Layouts, Quick Look, tek kart Dinamik Ada, Calamares Btrfs ve FATİH/ETAP eta-touchdrv desteği eklendi.",
+      "body": "Ankora Linux 5.2.0 Spark sürüm dosyaları (1,17 GiB ISO, ayaz-de-latest-amd64.deb ve SHA256SUMS) GitHub Releases üzerinden indirilebilir. Aynı 2 GB / 2 vCPU QEMU profilinde önbellek hariç free -m boşta RAM kullanımı 491,5 MB değerinden 341 MB değerine düştü (-150,5 MB, -%30,6). Sürümde Alt+Space / Super+R Komut Merkezi, Alt+Shift+S / Super+Ok Snap Layouts, güvenli protokol korumalı Quick Look, tek kart Dinamik Ada, çalışma zamanı TR/EN geçişi, 44 px dokunmatik hedefler, zram0 (zstd), earlyoom, Calamares 3.3.14 (Btrfs /@ ve /@home) ile FATİH/ETAP eta-touchdrv 0.5.1 desteği yer alıyor. Canlı oturumda 0 dış açık port ve ankora-doctor 7/7 sonucu doğrulandı. Varsayılan oturum X11 + Openbox (ayaz) olarak kilitlidir; deneysel Wayland oturumu sonraki sürümlere bırakılmıştır ve grub-btrfs paketi Devuan 6 / Debian 13 ana depolarında bulunmadığı için isteğe bağlıdır."
+    },
+    {
       "id": "ankora-5-1-5-surumu",
       "title": "Ankora Linux 5.1.5 yayımlandı",
       "date": "2026-12-21",

@@ -348,21 +348,51 @@ for label, V in COMBOS:
             fail("assets/site.css",
                  f"{label}: {fgk} / {bgk} kontrast {r:.2f}, AA icin 4.5 gerekli")
 
-# ------------------------------------------------- kaynak kodla sayi dogrulama (5.0.0)
+# ------------------------------------------------- kaynak kodla sayi dogrulama (5.2.0 Spark)
 
-corpus = "\n".join((ROOT / p).read_text("utf-8") for p in ALL_PAGES)
-corpus += (ROOT / "llms.txt").read_text("utf-8")
+EXTRA_PAGES = ["haberler.html", "bilgi-bankasi.html", "hakkimizda.html"]
+for ep in EXTRA_PAGES:
+    ep_path = ROOT / ep
+    if not ep_path.exists():
+        fail(ep, "ek sayfa eksik")
+        continue
+    esrc = ep_path.read_text("utf-8")
+    if "\u2014" in esrc:
+        fail(ep, "R-02 em dash bulundu")
+    for raw in HREF.findall(esrc):
+        if EXTERNAL.match(raw) or raw.startswith("#") or raw.startswith("//"):
+            continue
+        rpath = raw.split("#")[0].split("?")[0]
+        if rpath and not ((ep_path.parent / rpath).exists() if not rpath.startswith("/") else (ROOT / rpath.lstrip("/")).exists()):
+            fail(ep, f"kirik baglanti: {raw}")
+    for block_ in JSONLD.findall(esrc):
+        try:
+            json.loads(block_)
+        except json.JSONDecodeError as exc:
+            fail(ep, f"gecersiz JSON-LD: {exc}")
 
-for stale in ("450 MB", "Tauri 1.5", "Devuan 5.0", "Linux 6.1 LTS", "~950 MB", "~750 MB"):
+corpus = "\n".join((ROOT / p).read_text("utf-8") for p in ALL_PAGES + EXTRA_PAGES)
+corpus += "\n" + (ROOT / "llms.txt").read_text("utf-8")
+corpus += "\n" + (ROOT / "data/version.json").read_text("utf-8")
+corpus += "\n" + (ROOT / "data/news.json").read_text("utf-8")
+corpus += "\n" + (ROOT / "site.webmanifest").read_text("utf-8")
+
+for stale in (
+    "450 MB", "Tauri 1.5", "Devuan 5.0", "Linux 6.1 LTS", "~950 MB", "~750 MB",
+    "~950 МБ", "e631ac90", "1ab3cbef", "1210384384", "12001896", "382 MB",
+    "535a396f", "7f868e05", "1202061312", "11918452", "24 Systemthemen",
+    "24 themes", "24 temas", "24 системные темы", "24 sistem teması",
+    "download/v5.1.5",
+):
     if stale in corpus and stale not in ("450 MB", "Tauri 1.5", "Devuan 5.0"):
-        fail("check-site.py", f"eski surum iddiasi kalmis: {stale}")
+        fail("check-site.py", f"eski veya geri cekilmis veri kalmis: {stale}")
 
 for Lg in LANGS:
     hpages = (ROOT / page_path(Lg, "home")).read_text("utf-8")
     if 'class="os-compare"' not in hpages and 'class="cmp"' not in hpages:
         fail(page_path(Lg, "home"), f"ana sayfada karsilastirma tablosu yok: {Lg}")
-    if "491,5" not in hpages and "491.5" not in hpages:
-        fail(page_path(Lg, "home"), f"ana sayfada 491,5 MB degeri yok: {Lg}")
+    if "341" not in hpages:
+        fail(page_path(Lg, "home"), f"ana sayfada 341 MB degeri yok: {Lg}")
 
 # --------------------------------------------------------------------- rapor
 
