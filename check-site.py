@@ -361,8 +361,8 @@ for Lg in LANGS:
     hpages = (ROOT / page_path(Lg, "home")).read_text("utf-8")
     if 'class="os-compare"' not in hpages and 'class="cmp"' not in hpages:
         fail(page_path(Lg, "home"), f"ana sayfada karsilastirma tablosu yok: {Lg}")
-    if "491,5" not in hpages and "491.5" not in hpages:
-        fail(page_path(Lg, "home"), f"ana sayfada 491,5 MB degeri yok: {Lg}")
+    if "382 MB" not in hpages and "382 МБ" not in hpages:
+        fail(page_path(Lg, "home"), f"ana sayfada 382 MB degeri yok: {Lg}")
 
 # --------------------------------------------------------------------- rapor
 

@@ -1,9 +1,9 @@
-# Ankora Linux 5.1.5
+# Ankora Linux 5.2.0 (Spark)
 
-> Ankora Linux 5.1.5; Devuan 6 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde çalışan,
-> ücretsiz ve Türkçe bir masaüstü dağıtımıdır. Tauri 2.0 / Rust tabanlı AyazDE 5.0 masaüstü
+> Ankora Linux 5.2.0 (Spark); Devuan 6 Excalibur (SysVinit) ve Linux 6.12 LTS üzerinde çalışan,
+> ücretsiz ve Türkçe bir masaüstü dağıtımıdır. Tauri 2.0 / Rust tabanlı AyazDE 5.2 Spark masaüstü
 > ortamıyla gelir ve GPL-3.0 lisanslıdır.
-> Güncel kararlı sürüm: 5.1.5 (https://github.com/Ankora-Linux/Ankora/releases/tag/v5.1.5)
+> Güncel kararlı sürüm: 5.2.0 (https://github.com/Ankora-Linux/Ankora/releases/tag/v5.2.0)
 > Depo: https://github.com/Ankora-Linux/Ankora
 > Forum: https://ankalab.flarum.cloud
 > Güvenlik: linuxankora@gmail.com
@@ -13,18 +13,19 @@
 ## Temel Bileşenler
 
 20 yerleşik pencere, 565 doğrulanmış paketli yazılım mağazası (FAZ 1/2/3 eta-touchdrv, MEB sertifikası,
-CUPS/SANE dahil), 24 sistem teması, ZRAM (zstd/lz4) bellek sıkıştırma, yerel testte boşta
-491,5 MB boşta RAM (QEMU 2 GB / 2 vCPU canlı ölçümü), yerel Ollama ve bulut uçlu beyaz liste denetimli Ankora AI (31 sabit komut,
-26 yardımcı araç, 18 ajan eylemi, 193 Tauri IPC komutu, 31 Rust birim testi).
+CUPS/SANE dahil), 24 sistem teması, ZRAM (zstd/lz4) bellek sıkıştırma, THP madvise ve MGLRU ile
+canlı QEMU (2 GB / 2 vCPU) ölçümünde 382 MB boşta RAM (önbellek hariç free -m used), Btrfs Zaman Makinesi,
+UEFI Secure Boot (shim-signed), Alt+Space Komut Merkezi, yerel Ollama ve bulut uçlu beyaz liste denetimli
+Ankora AI (33 sabit komut, 26 yardımcı araç, 18 ajan eylemi, 228 Tauri IPC komutu, 0 dış açık port).
 
 ## Sayfalar (Türkçe)
 
-- [Ankora Linux 5.1.5: systemd’siz Türkçe Linux dağıtımı](https://ankora-linux.github.io/)
-- [Özellikler: Ankora Linux 5.1.5](https://ankora-linux.github.io/ozellikler.html)
-- [İndir, kur ve ilk 10 dakika: Ankora Linux 5.1.5](https://ankora-linux.github.io/kurulum.html)
-- [Güvenlik: Ankora Linux 5.1.5](https://ankora-linux.github.io/guvenlik.html)
-- [Sürüm ve Destek Merkezi: Ankora Linux 5.1.5](https://ankora-linux.github.io/surum-gecmisi.html)
-- [Sık sorulan sorular: Ankora Linux 5.1.5](https://ankora-linux.github.io/sss.html)
+- [Ankora Linux 5.2.0 Spark: systemd’siz Türkçe Linux dağıtımı](https://ankora-linux.github.io/)
+- [Özellikler: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/ozellikler.html)
+- [İndir, kur ve ilk 10 dakika: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/kurulum.html)
+- [Güvenlik: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/guvenlik.html)
+- [Sürüm ve Destek Merkezi: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/surum-gecmisi.html)
+- [Sık sorulan sorular: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/sss.html)
 - [İletişim: Ankora Linux](https://ankora-linux.github.io/iletisim.html)
 - [Bilgi Bankası](https://ankora-linux.github.io/bilgi-bankasi.html)
 - [Haberler](https://ankora-linux.github.io/haberler.html)
@@ -32,10 +33,10 @@ CUPS/SANE dahil), 24 sistem teması, ZRAM (zstd/lz4) bellek sıkıştırma, yere
 
 ## Pages (English)
 
-- [Ankora Linux 5.1.5: calm, systemd-free Turkish desktop](https://ankora-linux.github.io/en/)
-- [Features: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/features.html)
-- [Download, install and first 10 minutes: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/install.html)
-- [Security: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/security.html)
-- [Release and Support Center: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/changelog.html)
-- [Frequently asked questions: Ankora Linux 5.1.5](https://ankora-linux.github.io/en/faq.html)
+- [Ankora Linux 5.2.0 Spark: calm, systemd-free Turkish desktop](https://ankora-linux.github.io/en/)
+- [Features: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/en/features.html)
+- [Download, install and first 10 minutes: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/en/install.html)
+- [Security: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/en/security.html)
+- [Release and Support Center: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/en/changelog.html)
+- [Frequently asked questions: Ankora Linux 5.2.0 Spark](https://ankora-linux.github.io/en/faq.html)
 - [Contact: Ankora Linux](https://ankora-linux.github.io/en/contact.html)

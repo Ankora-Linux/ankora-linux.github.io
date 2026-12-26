@@ -1,4 +1,4 @@
-/* Ankora Linux 5.1.5: Sekmeli ekran goruntusu galerisi, hizli tema gecisi ve SHA256 kopyalama. */
+/* Ankora Linux 5.2.0 Spark: Sekmeli ekran goruntusu galerisi, hizli tema gecisi ve SHA256 kopyalama. */
 (function () {
   var lang = (document.documentElement.getAttribute('lang') || 'tr').slice(0, 2).toLowerCase();
   var COPY = {

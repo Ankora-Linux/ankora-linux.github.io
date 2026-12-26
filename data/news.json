@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "ankora-5-2-0-spark-surumu",
+      "title": "Ankora Linux 5.2.0 Spark yayımlandı",
+      "date": "2026-12-26",
+      "category": "Surum",
+      "author": "Ankora Linux Ekibi",
+      "summary": "5.2.0 Spark sürümü GitHub Releases üzerinde yayında. Canlı QEMU ölçümünde önbellek hariç boşta RAM 382 MB seviyesine indi; Komut Merkezi, Btrfs Zaman Makinesi, UEFI Secure Boot ve FATİH/ETAP eta-touchdrv desteği eklendi.",
+      "body": "Ankora Linux 5.2.0 Spark sürüm dosyaları (ISO, ayaz-de-latest-amd64.deb ve SHA256SUMS) GitHub Releases üzerinden indirilebilir. Performans kayıpsız düşük RAM motoru (THP madvise, MGLRU ve WebKitGTK 4.1 bellek baskısı) ile aynı QEMU 2 GB / 2 vCPU ölçümünde önbellek hariç free -m boşta RAM 491,5 MB değerinden 382 MB değerine geriledi (-109 MB, -%22). Sürümde Alt+Space Komut Merkezi, çalışma zamanı TR/EN geçişi, Btrfs @/@home Zaman Makinesi, shim-signed UEFI Secure Boot, FATİH/ETAP eta-touchdrv ve 228 Tauri IPC komutu yer alıyor. Canlı oturumda dış ağa açık port 0 olarak ölçüldü ve ankora-doctor 7/7 adımda geçti."
+    },
+    {
       "id": "ankora-5-1-5-surumu",
       "title": "Ankora Linux 5.1.5 yayımlandı",
       "date": "2026-12-21",

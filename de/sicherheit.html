@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sicherheit: Ankora Linux 5.1.5</title>
+<title>Sicherheit: Ankora Linux 5.2.0</title>
 <meta name="description" content="Sicherheitsarchitektur in Rust: 33 erlaubte Terminal-Befehle, 59 gesperrte Binärdateien, 18 KI-Aktionen mit Einmal-Token und pkexec.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
@@ -21,8 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=515">
-<link rel="stylesheet" href="../assets/site-v5.css?v=515">
+<link rel="stylesheet" href="../assets/site.css?v=520">
+<link rel="stylesheet" href="../assets/site-v5.css?v=520">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -31,14 +31,14 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Sicherheit: Ankora Linux 5.1.5">
+<meta property="og:title" content="Sicherheit: Ankora Linux 5.2.0">
 <meta property="og:description" content="Sicherheitsarchitektur in Rust: 33 erlaubte Terminal-Befehle, 59 gesperrte Binärdateien, 18 KI-Aktionen mit Einmal-Token und pkexec.">
 <meta property="og:url" content="https://ankora-linux.github.io/de/sicherheit.html">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sicherheit: Ankora Linux 5.1.5">
+<meta name="twitter:title" content="Sicherheit: Ankora Linux 5.2.0">
 <meta name="twitter:description" content="Sicherheitsarchitektur in Rust: 33 erlaubte Terminal-Befehle, 59 gesperrte Binärdateien, 18 KI-Aktionen mit Einmal-Token und pkexec.">
 <meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
@@ -129,8 +129,8 @@
 <main id="main">
   <div class="wrap">
     <div class="page-top">
-      <h1>Sicherheitsarchitektur in Ankora Linux 5.1.5</h1>
-      <p class="lede">193 Tauri-IPC-Befehle trennen Oberfläche und Systemkern strikt. KI-Aktionen laufen nur nach Positivlisten-Prüfung und Einmal-Token.</p>
+      <h1>Sicherheitsarchitektur in Ankora Linux 5.2.0</h1>
+      <p class="lede">228 Tauri-IPC-Befehle trennen Oberfläche und Systemkern strikt. KI-Aktionen laufen nur nach Positivlisten-Prüfung und Einmal-Token.</p>
     </div>
   </div>
 
@@ -157,7 +157,7 @@
         <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>FORBIDDEN_LAUNCH_BINARIES sperrt 59 Netzwerk- und Systemwerkzeuge gegen direkten Aufruf.</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>ALLOWED_AGENT_ACTIONS erlaubt genau 18 definierte KI-Aktionen mit 60-Sekunden-SHA-256-Token.</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>Der Dateischutz prüft 20 erlaubte Dokumentendungen und sperrt 19 sensible Muster wie .vault_secret.</span></li>
-        <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>193 Tauri-IPC-Befehle und 31 automatisierte Rust-Modultests sichern die Schnittstelle ab; WebKit läuft unter bwrap-Sandbox.</span></li>
+        <li><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-check"></use></svg><span>228 Tauri-IPC-Befehle und 31 automatisierte Rust-Modultests sichern die Schnittstelle ab; WebKit läuft unter bwrap-Sandbox.</span></li>
       </ul>
       <p style="margin-top:28px">Sicherheitsproblem entdeckt? Bitte direkt an <a href="mailto:linuxankora@gmail.com">linuxankora@gmail.com</a> melden (Antwort binnen 48 Stunden).</p>
     </div>
@@ -171,7 +171,7 @@
           <img src="../assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
           <span>Ankora Linux</span>
         </a>
-        <p>Türkische Desktop-Distribution auf Devuan 6 Excalibur, Linux 6.12 LTS und AyazDE 5.0.</p>
+        <p>Türkische Desktop-Distribution auf Devuan 6 Excalibur, Linux 6.12 LTS und AyazDE 5.2.</p>
         <div class="soc"><a href="https://www.instagram.com/ankoralinux/" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-instagram"></use></svg></a>
           <a href="https://x.com/ankoralinux" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-x"></use></svg></a>
           <a href="https://www.youtube.com/@AnkoraLinux" rel="noopener" aria-label="YouTube" title="YouTube"><svg aria-hidden="true" focusable="false"><use href="../assets/img/icons.svg#i-youtube"></use></svg></a>
@@ -204,13 +204,13 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.1.5 (GPL-3.0)</span>
+      <span>Ankora Linux 5.2.0 Spark (GPL-3.0)</span>
       <span><a href="../sitemap.xml">Sitemap</a></span>
     </div>
   </div>
 </footer>
 
-<script src="../assets/site.js?v=515" defer></script>
-<script src="../assets/site-v5.js?v=515" defer></script>
+<script src="../assets/site.js?v=520" defer></script>
+<script src="../assets/site-v5.js?v=520" defer></script>
 </body>
 </html>
