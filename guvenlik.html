@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Güvenlik ve Canlı Doğrulamalar: Ankora Linux 5.2.0</title>
-<meta name="description" content="Ankora Linux 5.2.0 güvenlik mimarisi ve canlı QEMU doğrulamaları: SEC-01, SEC-02, SEC-04, SEC-06 (473 Rust + 12 npm pakette 0 Yüksek/Kritik açık), dışa açık 0 ağ portu ve ankora-doctor 7/7.">
+<title>Güvenlik ve Canlı Doğrulamalar: Ankora Linux 5.1.5</title>
+<meta name="description" content="Ankora Linux 5.1.5 güvenlik mimarisi ve canlı QEMU doğrulamaları: SEC-01, SEC-02, SEC-04, SEC-06 (473 Rust + 12 npm pakette 0 Yüksek/Kritik açık), dışa açık 0 ağ portu ve ankora-doctor 7/7.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
@@ -21,8 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=520">
-<link rel="stylesheet" href="assets/site-v5.css?v=520">
+<link rel="stylesheet" href="assets/site.css?v=515">
+<link rel="stylesheet" href="assets/site-v5.css?v=515">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
@@ -31,14 +31,14 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="ru_RU">
-<meta property="og:title" content="Güvenlik ve Canlı Doğrulamalar: Ankora Linux 5.2.0">
+<meta property="og:title" content="Güvenlik ve Canlı Doğrulamalar: Ankora Linux 5.1.5">
 <meta property="og:description" content="SEC-01, SEC-02, SEC-04, SEC-06 (473 Rust + 12 npm pakette 0 Yüksek/Kritik açık), dışa açık 0 ağ portu ve ankora-doctor 7/7.">
 <meta property="og:url" content="https://ankora-linux.github.io/guvenlik.html">
 <meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Güvenlik ve Canlı Doğrulamalar: Ankora Linux 5.2.0">
+<meta name="twitter:title" content="Güvenlik ve Canlı Doğrulamalar: Ankora Linux 5.1.5">
 <meta name="twitter:description" content="SEC-01, SEC-02, SEC-04, SEC-06 (473 Rust + 12 npm pakette 0 Yüksek/Kritik açık), dışa açık 0 ağ portu ve ankora-doctor 7/7.">
 <meta name="twitter:image" content="https://ankora-linux.github.io/assets/img/ayaz-masaustu.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -129,8 +129,8 @@
 <main id="main">
   <div class="wrap">
     <div class="page-top">
-      <h1>Ankora Linux 5.2.0 Güvenlik Mimarisi</h1>
-      <p class="lede">228 Tauri IPC komutu arayüzle çekirdeği ayırır. AI ajanının önerdiği komutlar Rust beyaz listesi ve 60 saniyelik onay jetonuyla denetlenir; 5.2.0 Spark canlı QEMU oturumunda dış ağa açık 0 port ölçüldü; UEFI Secure Boot (shim-signed) ve SHA-256 doğrulamalı Gitleaks taraması eklendi.</p>
+      <h1>Ankora Linux 5.1.5 Güvenlik Mimarisi</h1>
+      <p class="lede">209 Tauri IPC komutu arayüzle çekirdeği ayırır. AI ajanının önerdiği komutlar Rust beyaz listesi ve 60 saniyelik onay jetonuyla denetlenir; canlı QEMU oturumunda dış ağa açık 0 port ölçüldü.</p>
     </div>
   </div>
 
@@ -153,8 +153,8 @@
         <h2>Kod tabanı ve beyaz liste sınırları</h2>
       </div>
       <div class="grid">
-        <div class="card"><h3>Beyaz Liste Denetimli Uçbirim</h3><p>Yerleşik uçbirim yalnızca 33 sabit komuta ve izinli tanı araçlarına izin verir; tehlikeli sistem ve ağ ikililerini engeller.</p></div>
-        <div class="card"><h3>60 Saniyelik Tek Kullanımlık AI Jetonu</h3><p>Ankora AI yalnızca önceden tanımlı 18 eylemi önerebilir ve yürütme öncesinde kullanıcı onaylı SHA-256 jetonu tüketir.</p></div>
+        <div class="card"><h3>Beyaz Liste Denetimli Uçbirim</h3><p>Yerleşik uçbirim yalnızca 31 sabit komuta ve izinli tanı araçlarına izin verir; tehlikeli sistem ve ağ ikililerini engeller.</p></div>
+        <div class="card"><h3>60 Saniyelik Tek Kullanımlık AI Jetonu</h3><p>Ankora AI yalnızca önceden tanımlı 15 eylemi önerebilir ve yürütme öncesinde kullanıcı onaylı SHA-256 jetonu tüketir.</p></div>
         <div class="card"><h3>Yalıtılmış Yetki ve Pinned GPG</h3><p>Güncelleme, paket kurma ve USB yazma pkexec onayı ister; vendor anahtarları sabitlenmiş GPG parmak iziyle doğrulanır.</p></div>
       </div>
     </div>
@@ -170,8 +170,8 @@
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>FORBIDDEN_LAUNCH_BINARIES listesi 59 ağ ve yönetim ikilisinin doğrudan başlatılmasını engeller.</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>ALLOWED_AGENT_ACTIONS listesi 18 izinli AI eylemiyle sınırlıdır ve her biri 60 saniyelik tek kullanımlık jeton gerektirir.</span></li>
         <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Belge görüntüleyici 20 güvenli uzantıyı açar ve 19 hassas dosya desenine (.vault_secret dahil) erişimi reddeder.</span></li>
-        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>228 Tauri IPC komutu, 43 Rust birim testi ve WebKit sandbox arayüz köprüsünü korur.</span></li>
-        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>5.2.0 Spark canlı QEMU (2048 MB RAM / 2 vCPU) ölçümünde dış ağa dinleyen 0 port ve <code>ankora-doctor</code> 7/7 adım doğrulandı; SEC-01/02/04/06 kontrolleri 5.1.5 tabanında geçti. Kapsül silme yolu sembolik bağ ve dizin aşımına karşı kilitlidir.</span></li>
+        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>209 Tauri IPC komutu, 43 Rust birim testi ve WebKit sandbox arayüz köprüsünü korur.</span></li>
+        <li><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-check"></use></svg><span>Canlı QEMU (2048 MB RAM / 2 vCPU) ölçümünde dış ağa dinleyen 0 port, <code>ankora-doctor</code> 7/7 adım ve SEC-01/02/04/06 kontrolleri doğrulandı.</span></li>
       </ul>
       <p style="margin-top:28px">Güvenlik açığı bulursanız herkese açık kayıt açmadan <a href="mailto:linuxankora@gmail.com">linuxankora@gmail.com</a> adresine yazın (48 saat içinde yanıtlanır).</p>
     </div>
@@ -185,7 +185,7 @@
           <img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
           <span>Ankora Linux</span>
         </a>
-        <p>Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.2 masaüstü ile gelen Türkçe dağıtım.</p>
+        <p>Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.0 masaüstü ile gelen Türkçe dağıtım.</p>
         <div class="soc"><a href="https://www.instagram.com/ankoralinux/" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-instagram"></use></svg></a>
           <a href="https://x.com/ankoralinux" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-x"></use></svg></a>
           <a href="https://www.youtube.com/@AnkoraLinux" rel="noopener" aria-label="YouTube" title="YouTube"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-youtube"></use></svg></a>
@@ -221,13 +221,13 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.2.0 Spark (GPL-3.0)</span>
+      <span>Ankora Linux 5.1.5 (GPL-3.0)</span>
       <span><a href="sitemap.xml">Site haritası</a></span>
     </div>
   </div>
 </footer>
 
-<script src="assets/site.js?v=520" defer></script>
-<script src="assets/site-v5.js?v=520" defer></script>
+<script src="assets/site.js?v=515" defer></script>
+<script src="assets/site-v5.js?v=515" defer></script>
 </body>
 </html>
