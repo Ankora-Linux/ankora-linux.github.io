@@ -291,19 +291,26 @@
       });
     }
 
-  /* ------------------------------------------------------------------ Dogrudan ISO Indirme (Otomatik Son Surum) */
+  /* ------------------------------------------------------------------ Dogrudan ISO Indirme (Otomatik Kararli Son Surum) */
   var dlLinks = doc.querySelectorAll("a[data-ankora-iso-dl]");
   if (dlLinks.length && window.fetch) {
-    var CACHE_KEY = "ankora_latest_iso_v1";
+    var CACHE_KEY = "ankora_latest_iso_v2";
+    var EXP_RE = /(?:^|[\s._(-])(debian|exp|experimental|beta|alpha|rc\d*|preview|nightly|dev)(?:$|[\s._)-])/i;
+    var isExperimentalRelease = function (rel, assetName) {
+      if (!rel || rel.prerelease || rel.draft) return true;
+      var marker = String(rel.tag_name || "") + " " + String(rel.name || "") + " " + String(assetName || "");
+      return EXP_RE.test(marker);
+    };
     var applyIsoUrl = function (isoUrl) {
-      if (!isoUrl) return;
+      if (!isoUrl || isoUrl.indexOf("https://github.com/Ankora-Linux/Ankora/releases/download/") !== 0) return;
+      if (EXP_RE.test(isoUrl)) return;
       dlLinks.forEach(function (a) { a.setAttribute("href", isoUrl); });
     };
     try {
       var cachedRaw = sessionStorage.getItem(CACHE_KEY);
       if (cachedRaw) {
         var cached = JSON.parse(cachedRaw);
-        if (cached && cached.url && Date.now() - (cached.ts || 0) < 600000) {
+        if (cached && cached.url && !EXP_RE.test(cached.url) && Date.now() - (cached.ts || 0) < 600000) {
           applyIsoUrl(cached.url);
           return;
         }
@@ -314,10 +321,10 @@
     })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (rel) {
-        if (!rel || !Array.isArray(rel.assets)) return;
+        if (!rel || !Array.isArray(rel.assets) || isExperimentalRelease(rel, "")) return;
         for (var i = 0; i < rel.assets.length; i++) {
           var asset = rel.assets[i];
-          if (asset && asset.browser_download_url && /\.iso$/i.test(asset.name || "")) {
+          if (asset && asset.browser_download_url && /\.iso$/i.test(asset.name || "") && !isExperimentalRelease(rel, asset.name)) {
             applyIsoUrl(asset.browser_download_url);
             try {
               sessionStorage.setItem(CACHE_KEY, JSON.stringify({ url: asset.browser_download_url, ts: Date.now() }));
