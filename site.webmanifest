@@ -1,7 +1,7 @@
 {
-  "name": "Ankora Linux 5.2.0 Spark",
+  "name": "Ankora Linux 5.2 (Debian)",
   "short_name": "Ankora",
-  "description": "Devuan 6 Excalibur ve Linux 6.12 LTS üzerinde AyazDE 5.2 Spark masaüstü ile Türkçe Linux dağıtımı. Güncel kararlı sürüm 5.2.0.",
+  "description": "Debian 13 Trixie ve Linux 6.12 LTS üzerinde AyazDE 5.2 Spark masaüstü ile Türkçe Linux dağıtımı. Güncel kararlı sürüm 5.2.0.",
   "lang": "tr",
   "dir": "ltr",
   "start_url": "./",

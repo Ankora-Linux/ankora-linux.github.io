@@ -382,7 +382,7 @@ for stale in (
     "~950 МБ", "e631ac90", "1ab3cbef", "1210384384", "12001896", "382 MB",
     "535a396f", "7f868e05", "1202061312", "11918452", "24 Systemthemen",
     "24 themes", "24 temas", "24 системные темы", "24 sistem teması",
-    "download/v5.1.5",
+    "download/v5.1.5", "download/v5.2.0/", "9ffe4e4e", "41e8b512",
 ):
     if stale in corpus and stale not in ("450 MB", "Tauri 1.5", "Devuan 5.0"):
         fail("check-site.py", f"eski veya geri cekilmis veri kalmis: {stale}")
@@ -391,8 +391,8 @@ for Lg in LANGS:
     hpages = (ROOT / page_path(Lg, "home")).read_text("utf-8")
     if 'class="os-compare"' not in hpages and 'class="cmp"' not in hpages:
         fail(page_path(Lg, "home"), f"ana sayfada karsilastirma tablosu yok: {Lg}")
-    if "341" not in hpages:
-        fail(page_path(Lg, "home"), f"ana sayfada 341 MB degeri yok: {Lg}")
+    if "429" not in hpages:
+        fail(page_path(Lg, "home"), f"ana sayfada 429,3 MB degeri yok: {Lg}")
 
 # --------------------------------------------------------------------- rapor
 

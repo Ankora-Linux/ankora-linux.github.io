@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "ankora-5-2-debian-ana-surum",
+      "title": "Ankora Linux 5.2 (Debian) ana sürüm olarak yayımlandı",
+      "date": "2026-12-29",
+      "category": "Surum",
+      "author": "Ankora Linux Ekibi",
+      "summary": "Debian 13 Trixie ve systemd tabanlı Ankora Linux 5.2 (Debian) ana sürüm olarak yayında. Canlı 2 GB QEMU testinde 429,3 MB, Calamares ile kurulu diskte 450,0 MB net boşta RAM doğrulandı.",
+      "body": "Ankora Linux 5.2 (Debian) sürümü (1,18 GiB ISO, ayaz-de-latest-amd64.deb ve SHA256SUMS) GitHub Releases üzerinde ana sürüm olarak erişime açıldı. Debian 13 Trixie, systemd ve Linux 6.12 LTS çekirdeğiyle gelen sürüm; Calamares GPT+UEFI+Btrfs (/@ ve /@home) kurulumu sonrası LightDM oturum açma, unix_chkpwd parola doğrulama, ufw güvenlik duvarı, 983,8 MB ZRAM (zstd), earlyoom, PipeWire/WirePlumber düşük bellek profili ve Flatpak 1.16.6 + Flathub desteğini tek imajda topluyor. Arayüz tarafında CSS @layer mimarisi, yeni kilit ekranı, Kıyı rafı ve çoklu monitör haritası yer alıyor."
+    },
+    {
       "id": "ankora-5-2-0-spark-surumu",
       "title": "Ankora Linux 5.2.0 Spark yayımlandı",
       "date": "2026-12-26",
