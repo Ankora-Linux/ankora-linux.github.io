@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ankora Linux 5.2 (Debian): Built for modern and older PCs</title>
-<meta name="description" content="Ankora Linux 5.2 (Debian) runs efficiently on low-resource PCs and modern desktops. Live QEMU benchmark: 429.3 MB idle RAM (excluding cache), Btrfs Time Machine, UEFI Secure Boot, and 565 verified packages.">
+<title>Ankora Linux 5.3.0 (Spark) · 2027: Built for modern and older PCs</title>
+<meta name="description" content="Ankora Linux 5.3.0 (Spark) 2027 stable release is out. Debian 13 Trixie + systemd, Linux 6.12 LTS, monochrome GRUB and Plymouth, dark Arduvaz Calamares, ZRAM zstd, and 565 verified packages.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Project">
 <meta name="color-scheme" content="light dark">
@@ -24,16 +24,17 @@
 <link rel="stylesheet" href="../assets/site.css?v=520">
 <link rel="stylesheet" href="../assets/site-v5.css?v=520">
 <link rel="stylesheet" href="../assets/site-v513.css?v=521">
+<link rel="stylesheet" href="../assets/site-2027.css?v=530">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Ankora Linux 5.2 (Debian): Built for modern and older PCs">
-<meta property="og:description" content="Fast on older PCs and capable on modern hardware. Live QEMU benchmark: 429.3 MB idle RAM (excluding cache), 0 external open ports, and 565 verified packages.">
+<meta property="og:title" content="Ankora Linux 5.3.0 (Spark) · Jan 1, 2027 Stable Release">
+<meta property="og:description" content="Starting 2027 with Ankora Linux 5.3.0 (Spark). Debian 13 Trixie + systemd, Linux 6.12 LTS, 1.18 GiB ISO, 0 open ports, and 565 verified packages.">
 <meta property="og:url" content="https://ankora-linux.github.io/en/">
-<meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-spark-520.jpg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="800">
+<meta property="og:image" content="https://ankora-linux.github.io/assets/img/ankora-2027-launch.jpg">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -105,14 +106,27 @@
 </header>
 
 <main id="main">
+  <aside class="ny2027-bar" aria-label="2027 New Year Release Announcement">
+    <div class="wrap ny2027-bar-in">
+      <p class="ny2027-bar-copy">
+        <span class="ny2027-stamp">Jan 1, 2027</span>
+        <strong>Happy New Year: Ankora Linux 5.3.0 (Spark) stable is out now.</strong>
+      </p>
+      <div class="ny2027-bar-actions">
+        <a class="ny2027-link ny2027-link-primary" href="#download">Download 5.3.0 ISO</a>
+        <a class="ny2027-link" href="#compare">Compare</a>
+        <a class="ny2027-link" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.3.0" rel="noopener">Release notes</a>
+      </div>
+    </div>
+  </aside>
   <section class="hero-v2">
     <div class="wrap">
       <div class="hero-v2-head">
-        <p class="hero-v2-meta"><strong>Ankora Linux 5.2 (Debian)</strong><span>AyazDE 5.2 desktop</span><span>Debian 13 Trixie</span><span>Linux 6.12 LTS</span></p>
+        <p class="hero-v2-meta"><strong>Ankora Linux 5.3.0 (Spark)</strong><span>AyazDE 5.3 desktop</span><span>Debian 13 Trixie + systemd</span><span>Linux 6.12 LTS</span></p>
         <h1>Built for modern and <span class="hero-accent">older PCs alike</span></h1>
         <p class="hero-v2-lede">Efficient on older laptops and school hardware, and ready to use full hardware power on modern desktops with automatic GPU acceleration, multi-monitor support, gaming compatibility, and local Ollama AI.</p>
         <div class="hero-v2-actions">
-          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.2.0-debian/ankora-linux-5.2.0-debian-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO (1.18 GiB)</a>
+          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.3.0/ankora-linux-5.3.0-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO (1.18 GiB)</a>
           <a class="btn btn-2" href="#compare">Compare with Pardus, Ubuntu &amp; Windows</a>
         </div>
         <div class="hero-strip" aria-label="Key facts">
@@ -188,7 +202,7 @@
           <thead>
             <tr>
               <th scope="col">Criteria</th>
-              <th scope="col" class="col-ankora">Ankora Linux 5.2 (Debian)</th>
+              <th scope="col" class="col-ankora">Ankora Linux 5.3.0 (Spark)</th>
               <th scope="col">Pardus 23.5 (Xfce)</th>
               <th scope="col">Ubuntu 24.04.5.1 (GNOME)</th>
               <th scope="col">Windows 10 / 11</th>
@@ -211,7 +225,7 @@
             </tr>
             <tr>
               <th scope="row">Kernel / init</th>
-              <td class="col-ankora">Linux 6.12 + SysVinit</td>
+              <td class="col-ankora">Linux 6.12 LTS + systemd</td>
               <td>Linux 6.1 + systemd</td>
               <td>systemd + 12 Snaps</td>
               <td>Windows NT kernel</td>
@@ -416,26 +430,26 @@
     <div class="wrap">
       <div class="download-card">
         <div>
-          <p class="eyebrow">Verified release · 5.2 (Debian)</p>
+          <p class="eyebrow">Verified stable release · 5.3.0 (Spark)</p>
           <h2>Try from USB, install when ready</h2>
           <p class="lede">Write the ISO to a USB stick and boot. Your existing Windows setup and files stay untouched until you choose to install.</p>
           <div class="btn-row" style="margin-top:22px">
-            <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.2.0-debian/ankora-linux-5.2.0-debian-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO (1.18 GiB)</a>
+            <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.3.0/ankora-linux-5.3.0-ayaz-amd64.iso" data-direct-iso="1" download>Download ISO (1.18 GiB)</a>
             <a class="btn btn-2" href="install.html#first-10-minutes">First 10 minutes</a>
           </div>
           <div class="download-extra">
-            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.2.0-debian/ayaz-de-latest-amd64.deb" download>ayaz-de-latest-amd64.deb (11.56 MiB)</a>
-            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.2.0-debian/SHA256SUMS" rel="noopener">SHA256SUMS</a>
-            <a href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.2.0-debian" rel="noopener">Release notes</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.3.0/ayaz-de-latest-amd64.deb" download>ayaz-de-latest-amd64.deb (11.57 MiB)</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.3.0/SHA256SUMS" rel="noopener">SHA256SUMS</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.3.0" rel="noopener">Release notes</a>
           </div>
         </div>
         <div class="sha-box">
           <label for="iso-sha256">ISO SHA-256 checksum</label>
           <div class="sha-row">
-            <input id="iso-sha256" type="text" readonly value="0a36e9f456f8f23362ed34efee0da2afe516af697e893e32ae1c809d5fcda207" aria-label="ankora-linux-5.2.0-debian-ayaz-amd64.iso SHA-256">
+            <input id="iso-sha256" type="text" readonly value="64401f0a3f7a8b646692eda1ac951c9f63ee48da50ee4bcca6f987d568a519f5" aria-label="ankora-linux-5.3.0-ayaz-amd64.iso SHA-256">
             <button class="sha-copy-btn" type="button" data-copy-sha="iso-sha256">Copy</button>
           </div>
-          <p class="sha-status" id="sha-status" role="status" aria-live="polite">Published: Dec 29, 2026 · 1,257,062,400 bytes</p>
+          <p class="sha-status" id="sha-status" role="status" aria-live="polite">Published: Dec 31, 2026 / Jan 1, 2027 · 1,263,861,760 bytes</p>
         </div>
       </div>
     </div>
@@ -445,7 +459,7 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot-bar">
-      <span>Ankora Linux 5.2 (Debian) (GPL-3.0)</span>
+      <span>Ankora Linux 5.3.0 (Spark) (GPL-3.0)</span>
       <span><a href="../sitemap.xml">Sitemap</a></span>
     </div>
   </div>

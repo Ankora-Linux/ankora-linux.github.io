@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ankora Linux 5.2 (Debian): Eski ve yeni nesil bilgisayarlar için sade Türkçe masaüstü</title>
-<meta name="description" content="Ankora Linux 5.2 (Debian); hem düşük kaynaklı bilgisayarlarda hem yeni nesil modern masaüstü ve dizüstülerde çalışan Türkçe Linux dağıtımı. Canlı QEMU ölçümünde 429,3 MB boşta RAM (önbellek hariç), Btrfs Zaman Makinesi, UEFI Secure Boot, otomatik GPU hızlandırma ve 565 paket.">
+<title>Ankora Linux 5.3.0 (Spark) · 2027: Eski ve yeni nesil bilgisayarlar için sade Türkçe masaüstü</title>
+<meta name="description" content="Ankora Linux 5.3.0 (Spark) 2027 kararlı sürümü yayında. Debian 13 Trixie + systemd, Linux 6.12 LTS, monokrom GRUB ve Plymouth, koyu Arduvaz Calamares, ZRAM zstd ve 565 doğrulanmış paket.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ankora Linux Projesi">
 <meta name="color-scheme" content="light dark">
@@ -24,16 +24,17 @@
 <link rel="stylesheet" href="assets/site.css?v=520">
 <link rel="stylesheet" href="assets/site-v5.css?v=520">
 <link rel="stylesheet" href="assets/site-v513.css?v=521">
+<link rel="stylesheet" href="assets/site-2027.css?v=530">
 <script>document.documentElement.classList.remove('no-js');</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ankora Linux">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="Ankora Linux 5.2 (Debian): Eski ve yeni nesil bilgisayarlar için sade Türkçe masaüstü">
-<meta property="og:description" content="Hem düşük kaynaklı/eski cihazlarda hem yeni nesil modern PC'lerde verimli çalışan Türkçe masaüstü. Canlı QEMU ölçümünde 429,3 MB boşta RAM (önbellek hariç), 0 dış açık port ve 565 doğrulanmış paket.">
+<meta property="og:title" content="Ankora Linux 5.3.0 (Spark) · 1 Ocak 2027 Kararlı Sürümü Yayında">
+<meta property="og:description" content="Yeni yıla Ankora Linux 5.3.0 (Spark) ile giriyoruz. Debian 13 Trixie + systemd, Linux 6.12 LTS, 1,18 GiB ISO, 0 dış açık port ve 565 doğrulanmış paket.">
 <meta property="og:url" content="https://ankora-linux.github.io/">
-<meta property="og:image" content="https://ankora-linux.github.io/assets/img/ayaz-spark-520.jpg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="800">
+<meta property="og:image" content="https://ankora-linux.github.io/assets/img/ankora-2027-launch.jpg">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -105,14 +106,27 @@
 </header>
 
 <main id="main">
+  <aside class="ny2027-bar" aria-label="2027 Yılbaşı Sürüm Duyurusu">
+    <div class="wrap ny2027-bar-in">
+      <p class="ny2027-bar-copy">
+        <span class="ny2027-stamp">1 Ocak 2027</span>
+        <strong>Yeni yılınız kutlu olsun: Ankora Linux 5.3.0 (Spark) kararlı sürümü yayında.</strong>
+      </p>
+      <div class="ny2027-bar-actions">
+        <a class="ny2027-link ny2027-link-primary" href="#indir">5.3.0 ISO İndir</a>
+        <a class="ny2027-link" href="#karsilastirma">Karşılaştırma</a>
+        <a class="ny2027-link" href="haberler.html">Duyuru</a>
+      </div>
+    </div>
+  </aside>
   <section class="hero-v2">
     <div class="wrap">
       <div class="hero-v2-head">
-        <p class="hero-v2-meta"><strong>Ankora Linux 5.2 (Debian)</strong><span>AyazDE 5.2 masaüstü</span><span>Debian 13 Trixie</span><span>Linux 6.12 LTS</span></p>
+        <p class="hero-v2-meta"><strong>Ankora Linux 5.3.0 (Spark)</strong><span>AyazDE 5.3 masaüstü</span><span>Debian 13 Trixie + systemd</span><span>Linux 6.12 LTS</span></p>
         <h1>Eski ve yeni nesil PC'ler için <span class="hero-accent">hafif, güçlü</span> Türkçe masaüstü</h1>
         <p class="hero-v2-lede">Düşük kaynaklı bilgisayarlarda ve okul donanımlarında yüksek verimlilikle çalışır; yeni nesil masaüstü ve dizüstü sistemlerde GPU hızlandırma, çoklu monitör ve yerel yapay zekâyla donanımın gücünü kullanır. USB’den deneyin, sabit diskinize dokunmayın.</p>
         <div class="hero-v2-actions">
-          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.2.0-debian/ankora-linux-5.2.0-debian-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir (1,18 GiB)</a>
+          <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.3.0/ankora-linux-5.3.0-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir (1,18 GiB)</a>
           <a class="btn btn-2" href="#karsilastirma">Pardus, Ubuntu ve Windows ile karşılaştır</a>
         </div>
         <div class="hero-strip" aria-label="Temel bilgiler">
@@ -153,6 +167,30 @@
     </div>
   </section>
 
+  <section class="ny2027-release" id="duyuru-2027" aria-label="Ankora Linux 2027 Yılbaşı Sürümü">
+    <div class="wrap">
+      <div class="ny2027-card">
+        <figure class="ny2027-media">
+          <img src="assets/img/ankora-2027-launch.jpg" width="1344" height="756" loading="lazy" alt="1 Ocak 2027 Ankora Linux 5.3 Spark kararlı sürüm afişi">
+        </figure>
+        <div class="ny2027-body">
+          <p class="ny2027-eyebrow">1 OCAK 2027 · YENİ YIL SÜRÜMÜ (v5.3.0)</p>
+          <h2>2027’ye Ankora Linux 5.3.0 (Spark) ile başlıyoruz</h2>
+          <p>Debian 13 Trixie + systemd ve Linux 6.12 LTS tabanı üzerinde yenilenen açılış, kurulum ve masaüstü deneyimi tek ISO dosyasında kararlı sürüme geçti.</p>
+          <ul class="ny2027-points">
+            <li>Monokrom GRUB, siyah-beyaz Plymouth açılışı ve koyu Arduvaz Calamares kurulum ekranı</li>
+            <li>Komut Paleti, Sır Filtreli Pano, Odak Sayacı ve 12 px yuvarlatılmış pencere düzeni</li>
+            <li>ZRAM (zstd), earlyoom, güç profili yardımcısı ve çevrimdışı Btrfs güncelleme desteği</li>
+          </ul>
+          <div class="ny2027-card-actions">
+            <a class="btn btn-1" href="#indir">5.3.0 ISO İndir (1,18 GiB)</a>
+            <a class="btn btn-2" href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.3.0" rel="noopener">GitHub Sürüm Notları</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="why-now" aria-label="Neden Ankora Linux">
     <div class="wrap">
       <h2 class="sr-only">Öne çıkan özellikler</h2>
@@ -188,7 +226,7 @@
           <thead>
             <tr>
               <th scope="col">Kriter</th>
-              <th scope="col" class="col-ankora">Ankora Linux 5.2 (Debian)</th>
+              <th scope="col" class="col-ankora">Ankora Linux 5.3.0 (Spark)</th>
               <th scope="col">Pardus 23.5 (Xfce)</th>
               <th scope="col">Ubuntu 24.04.5.1 (GNOME)</th>
               <th scope="col">Windows 10 / 11</th>
@@ -211,7 +249,7 @@
             </tr>
             <tr>
               <th scope="row">Çekirdek ve init</th>
-              <td class="col-ankora">Linux 6.12 + SysVinit</td>
+              <td class="col-ankora">Linux 6.12 LTS + systemd</td>
               <td>Linux 6.1 + systemd</td>
               <td>systemd + 12 Snap</td>
               <td>Windows NT çekirdeği</td>
@@ -459,26 +497,26 @@
     <div class="wrap">
       <div class="download-card">
         <div>
-          <p class="eyebrow">Doğrulanmış sürüm · 5.2 (Debian)</p>
+          <p class="eyebrow">Doğrulanmış kararlı sürüm · 5.3.0 (Spark)</p>
           <h2>USB’den deneyin, isterseniz kurun</h2>
           <p class="lede">ISO dosyasını indirip USB belleğe yazın. Bilgisayarınız USB’den açıldığında Windows’unuz veya dosyalarınız silinmez.</p>
           <div class="btn-row" style="margin-top:22px">
-            <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.2.0-debian/ankora-linux-5.2.0-debian-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir (1,18 GiB)</a>
+            <a class="btn btn-1" href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.3.0/ankora-linux-5.3.0-ayaz-amd64.iso" data-direct-iso="1" download>ISO İndir (1,18 GiB)</a>
             <a class="btn btn-2" href="kurulum.html#first-10-minutes">İlk 10 dakika rehberi</a>
           </div>
           <div class="download-extra">
-            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.2.0-debian/ayaz-de-latest-amd64.deb" download>ayaz-de-latest-amd64.deb (11,56 MiB)</a>
-            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.2.0-debian/SHA256SUMS" rel="noopener">SHA256SUMS</a>
-            <a href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.2.0-debian" rel="noopener">Sürüm notları</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.3.0/ayaz-de-latest-amd64.deb" download>ayaz-de-latest-amd64.deb (11,57 MiB)</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/download/v5.3.0/SHA256SUMS" rel="noopener">SHA256SUMS</a>
+            <a href="https://github.com/Ankora-Linux/Ankora/releases/tag/v5.3.0" rel="noopener">Sürüm notları</a>
           </div>
         </div>
         <div class="sha-box">
           <label for="iso-sha256">ISO SHA-256 doğrulama özeti</label>
           <div class="sha-row">
-            <input id="iso-sha256" type="text" readonly value="0a36e9f456f8f23362ed34efee0da2afe516af697e893e32ae1c809d5fcda207" aria-label="ankora-linux-5.2.0-debian-ayaz-amd64.iso SHA-256">
+            <input id="iso-sha256" type="text" readonly value="64401f0a3f7a8b646692eda1ac951c9f63ee48da50ee4bcca6f987d568a519f5" aria-label="ankora-linux-5.3.0-ayaz-amd64.iso SHA-256">
             <button class="sha-copy-btn" type="button" data-copy-sha="iso-sha256">Kopyala</button>
           </div>
-          <p class="sha-status" id="sha-status" role="status" aria-live="polite">Yayın tarihi: 29 Aralık 2026 · 1.257.062.400 bayt</p>
+          <p class="sha-status" id="sha-status" role="status" aria-live="polite">Yayın tarihi: 31 Aralık 2026 / 1 Ocak 2027 · 1.263.861.760 bayt</p>
         </div>
       </div>
     </div>
@@ -509,7 +547,7 @@
           <img src="assets/img/logo-128.png" width="32" height="32" alt="Ankora Linux">
           <span>Ankora Linux</span>
         </a>
-        <p>Debian 13 Trixie ve Linux 6.12 LTS üzerinde AyazDE 5.2 Spark masaüstü ile gelen Türkçe dağıtım.</p>
+        <p>Debian 13 Trixie ve Linux 6.12 LTS üzerinde AyazDE 5.3 Spark masaüstü ile gelen Türkçe dağıtım.</p>
         <div class="soc"><a href="https://www.instagram.com/ankoralinux/" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-instagram"></use></svg></a>
           <a href="https://x.com/ankoralinux" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-x"></use></svg></a>
           <a href="https://www.youtube.com/@AnkoraLinux" rel="noopener" aria-label="YouTube" title="YouTube"><svg aria-hidden="true" focusable="false"><use href="assets/img/icons.svg#i-youtube"></use></svg></a>
@@ -545,7 +583,7 @@
       </div>
     </div>
     <div class="foot-bar">
-      <span>Ankora Linux 5.2 (Debian) (GPL-3.0)</span>
+      <span>Ankora Linux 5.3.0 (Spark) (GPL-3.0)</span>
       <span><a href="sitemap.xml">Site haritası</a></span>
     </div>
   </div>
